@@ -1,0 +1,434 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Souselo, 1776–1858",
+  "freguesia": "Souselo",
+  "concelho": "Cinfães",
+  "distrito": "Viseu",
+  "tipo": "casamento",
+  "anos": [
+   1776,
+   1858
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVIS/PRQ/PCNF14/002/0001",
+  "docId": "9082cbb3e2be429382d24837d265ce27",
+  "url": "https://digitarq.arquivos.pt/fileViewer/9082cbb3e2be429382d24837d265ce27?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1776,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    2
+   ],
+   "pessoas": [
+    "Manoel de Azevedo",
+    "Anna Maria",
+    "Antonio Fernandes",
+    "Jozefa Maria",
+    "José do Couto",
+    "João Fernandes",
+    "Izabel Fernandes",
+    "Antonio Pereira Pinto",
+    "Silvestre da Silveira Bulhoyssa"
+   ],
+   "resumo": "Casamento de Serafim, enjeitado, criado em São João de Alpendorada e morador no lugar do Couto, Sozelo, com Anna Maria, da freguesia de Escamarão, a 12 de junho de 1776.",
+   "texto": "Aos doze dias do mês de Junho de mil e setecentos e setenta e seis, nesta igreja paroquial de Nossa Senhora da Natividade de Escamarão, se receberam, na forma do sagrado Concílio Tridentino e Constituição deste Bispado, Serafim José [?], enjeitado da roda e criado do leite em casa de Manoel de Azevedo e sua mulher, do lugar de Santa [...] [?], freguesia de São João de Alpendorada, Bispado do Porto, onde assistiu muitos [?] anos, e de presente no lugar do Couto, freguesia de Santo André de Sozelo, concelho de São Fins, Bispado de Lamego, com Anna Maria, filha legítima do segundo matrimónio de Antonio Fernandes e de Jozefa Maria, do lugar de Vila Goura [?], freguesia de Nossa Senhora da Natividade do Escamarão, e neta pela paterna [de] José do Couto e de sua mulher Maria Francisca [?], digo, pela materna, e paterna de João Fernandes e sua mulher Izabel Fernandes, desta mesma freguesia, de que [foram] testemunhas Antonio Pereira Pinto, de Vila Boa de Quires, Bispado de Penafiel, e José, solteiro, do lugar de Escamarão, que todos aqui assinaram, era ut supra. José + solteiro. Antonio Pereira Pinto. O Reitor encomendado Silvestre da Silveira Bulhoyssa [?].",
+   "margem": "Serafim José [?] e Anna Maria",
+   "seguro": "média",
+   "aviso": "A igreja do assento é a de Nossa Senhora da Natividade de Escamarão. O segundo nome do noivo está muito emborratado e só se percebe pela margem. Um borrão tapa parte da palavra antes de «anos». Os nomes do lugar em Alpendorada e do lugar dos pais da noiva não são seguros. O padre trocou os avós e emendou com «digo». As palavras entre parênteses retos [de] e [foram] faltam no original. O lugar dos pais da noiva está escrito com «V.ª» abreviado, como em «Vila Boa de Quires», e uma segunda palavra que parece «goura» ou «gouva».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9082cbb3e2be429382d24837d265ce27?isRepresentation=false&selectedFile=54482893&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1776,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    2
+   ],
+   "pessoas": [
+    "Joze Pereira",
+    "Jironimo Pereira",
+    "Roza Maria",
+    "Maria Angelica",
+    "Antonio Barboza",
+    "Luiza Maria",
+    "Bernardino de Souza",
+    "Silvestre da Silveira Bulhoyssa"
+   ],
+   "resumo": "Casamento de Joze Pereira, do lugar da Bouça, com Maria Angelica, do lugar do Escamarão, a 5 de outubro de 1776.",
+   "texto": "Aos cinco dias do mês de Outubro de mil setecentos e setenta e seis, nesta igreja de Nossa Senhora da Natividade de Escamarão, se receberam, na forma do sagrado Concílio Tridentino e Constituição deste Bispado, Joze Pereira, filho legítimo de Jironimo Pereira e sua mulher Roza Maria, do lugar da Bouça, com Maria Angelica, filha legítima de Antonio Barboza e de sua mulher Luiza Maria, do dito [?] lugar do Escamarão, todos desta freguesia e Bispado de Lamego, de que foram testemunhas Bernardino de Souza, lugar de Escamarão, e Jironimo Pereira, da Bouça, [que] todos aqui assinaram, era ut supra. Jironimo + Pereira. Bernardino de Souza. O Reitor encomendado Silvestre da Silveira Bulhoyssa [?].",
+   "margem": "José Pereira e Maria Angelica",
+   "seguro": "média",
+   "aviso": "A igreja do assento é a de Nossa Senhora da Natividade de Escamarão. Antes de «lugar do Escamarão» há uma abreviatura que não se lê bem. A palavra [que] não está no original. O último apelido do padre pode ter outra leitura.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9082cbb3e2be429382d24837d265ce27?isRepresentation=false&selectedFile=54482893&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1777,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    2,
+    4
+   ],
+   "pessoas": [
+    "Gonçalo da Silva",
+    "Simam da Silva",
+    "Izabel da Silva",
+    "Maria Tereza",
+    "Tomás da Silva",
+    "Izabel Tereza de Jezus",
+    "Antonio Lopes",
+    "Bernardino de Souza Lobo",
+    "Silvestre da Silveira Bulhoyssa"
+   ],
+   "resumo": "Casamento de Gonçalo da Silva, morador no lugar da Cruz, com Maria Tereza, do lugar de Escamarão, a 20 de janeiro de 1777.",
+   "texto": "Aos vinte dias do mês de Janeiro de mil setecentos e setenta e sete, nesta igreja de Nossa Senhora da Natividade de Escamarão, se receberam, na forma do sagrado Concílio Tridentino e Constituição deste Bispado, Gonçalo da Silva, filho legítimo de Simam da Silva e de sua mulher Izabel da Silva, com Maria Tereza, filha legítima de Tomás da Silva e de sua mulher Izabel Tereza de Jezus, todos do lugar de Escamarão e ele no lugar da Cruz, todos desta freguesia e Bispado de Lamego, de que foram testemunhas Antonio Lopes, do lugar de Vila Meã, e Bernardino de Souza, que todos aqui assinaram, era ut supra. O Reitor encomendado, o Padre Silvestre da Silveira Bulhoyssa [?]. Antonio + Lopes. Bernardino de Souza Lobo.",
+   "margem": "Gonçalo da Silva e Maria Tereza",
+   "seguro": "alta",
+   "aviso": "A igreja do assento é a de Nossa Senhora da Natividade de Escamarão. O assento começa numa página e acaba no verso. O nome do lugar está escrito «V.ª miam».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9082cbb3e2be429382d24837d265ce27?isRepresentation=false&selectedFile=54482893&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1777,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Joze Pinto de Azevedo",
+    "Manoel Pinto de Azevedo",
+    "Michaella de Souza",
+    "Anna Maria",
+    "Gironimo Pereira",
+    "Roza Maria",
+    "Antonio Barboza",
+    "Silvestre da Silveira Bulhoys"
+   ],
+   "resumo": "Casamento de Joze Pinto de Azevedo, do lugar de Paços, freguesia de Santo André de Sozelo, com Anna Maria, do lugar da Bouça, freguesia de Escamarão, a 8 de fevereiro de 1777.",
+   "texto": "Aos oito dias do mês de Fevereiro de mil e sete e setenta e sete, nesta igreja de Nossa Senhora da Natividade de Escamarão, deste Bispado de Lamego, se receberam, na forma do sagrado Concílio Tridentino e Constituição deste Bispado, Joze Pinto de Azevedo, filho legítimo de Manoel Pinto de Azevedo e de sua mulher Michaella de Souza, do lugar de Paços, freguesia de Santo André de Sozelo, com Anna Maria, filha legítima de Gironimo Pereira e de sua mulher Roza Maria, do lugar da Bouça, freguesia de Nossa Senhora da Natividade de Escamarão, todos deste Bispado de Lamego, de [que] foram testemunhas Jironimo Pereira, da Bouça, e Antonio Barboza, de Escamarão, que aqui assinaram, era ut supra. O Reitor encomendado, o Padre Silvestre da Silveira Bulhoys [?]. Jironimo + Pereira. Antonio + Barboza.",
+   "margem": "José Pinto e Anna Maria",
+   "seguro": "alta",
+   "aviso": "A igreja do assento é a de Nossa Senhora da Natividade de Escamarão. No ano, o padre escreveu «mil e sete e setenta e sete», sem a palavra «centos». A palavra [que] falta no original.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9082cbb3e2be429382d24837d265ce27?isRepresentation=false&selectedFile=54482891&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1777,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Antonio da Silva",
+    "Antonio Lopes",
+    "Thereza da Silva",
+    "Anna Maria",
+    "Antonio Pinto",
+    "Maria Soarez",
+    "Silvestre da Silveira Bulhoys",
+    "Bernardino José da Cunha"
+   ],
+   "resumo": "Casamento de Antonio da Silva, do lugar de Vila Meã, com Anna Maria, do lugar da Fonte, a 11 de junho de 1777.",
+   "texto": "Aos onze dias do mês de Junho de mil setecentos e setenta e sete se receberam solenemente, conforme o Sagrado Concílio Tridentino e Constituição deste Bispado, em minha presença e das testemunhas abaixo assinadas, Antonio da Silva, filho legítimo de Antonio Lopes e Thereza da Silva, do lugar de Vila Meã, com Anna Maria, filha de Antonio Pinto e de Maria Soarez, do lugar da Fonte, ambos desta freguesia, de que fiz este assento. Escamarão, era ut supra. O Vigário Bernardino José da Cunha. O Padre Silvestre da Silveira Bulhoys [?]. Da testemunha Jeronimo + Pereira.",
+   "margem": "Antonio da Silva e Anna Maria",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9082cbb3e2be429382d24837d265ce27?isRepresentation=false&selectedFile=54482891&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1778,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Joze Barboza",
+    "Antonio Barboza",
+    "Luiza Maria",
+    "Maria Roza",
+    "Jeronimo Pereira",
+    "Roza Maria",
+    "José Pereira",
+    "José Pinto",
+    "Bernardino José da Cunha"
+   ],
+   "resumo": "Casamento de Joze Barboza, do lugar da Fonte, com Maria Roza, do lugar da Bouça, a 18 de agosto de 1778.",
+   "texto": "Aos dezoito dias de Agosto de mil setecentos e setenta e oito, nesta igreja de Escamarão, em minha presença e das testemunhas adiante nomeadas, receberam-se, conforme o Sagrado Concílio Tridentino e Constituição deste Bispado, Joze Barboza, filho legítimo de Antonio Barboza [riscado: do lugar da Fonte] e de Luiza Maria, do lugar da Fonte, e Maria Roza, filha legítima de Jeronimo Pereira e de Roza Maria, do lugar da Bouça, todos desta freguesia, de que foram testemunhas José Pereira, desta freguesia, e José Pinto, do lugar de Paços, da freguesia de Sozello, de que fiz este assento. Escamarão, era ut supra. O Vigário Bernardino José da Cunha. Da testemunha José + Pereira. Da testemunha José + Pinto.",
+   "margem": "José Barboza e Maria Roza",
+   "seguro": "alta",
+   "aviso": "Depois do nome do pai do noivo estão riscadas as palavras «do lugar da Fonte», repetidas mais à frente.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9082cbb3e2be429382d24837d265ce27?isRepresentation=false&selectedFile=54482891&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1778,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Joze de Oliveira",
+    "Alexandre de Oliveira",
+    "Lourença Maria",
+    "Thereza Maria",
+    "Manoel Barboza",
+    "Marianna Thereza",
+    "Bernardino de Souza Lobo",
+    "Bernardino José da Cunha"
+   ],
+   "resumo": "Casamento de Joze de Oliveira, do lugar do Castelo, freguesia de Várzea, bispado do Porto, com Thereza Maria, da freguesia de Escamarão, a 28 de novembro de 1778.",
+   "texto": "Aos vinte e oito de Novembro de mil setecentos e setenta e oito, nesta igreja de Escamarão, em minha presença e das testemunhas adiante nomeadas, celebraram o sacramento do matrimónio, conforme o Sagrado Concílio Tridentino e Constituição deste Bispado, Joze de Oliveira, filho legítimo de Alexandre de Oliveira e de Lourença Maria, do lugar do Castelo, freguesia de Várzea, Bispado do Porto, e Thereza Maria, filha legítima de Manoel Barboza e Marianna Thereza, desta freguesia, de que foram testemunhas Bernardino de Souza Lobo e Manoel Barboza, desta freguesia, de que fiz este assento. Escamarão, era ut supra. O Vigário Bernardino José da Cunha. Da testemunha Manoel + Barboza. Bernardino de Souza Lobo.",
+   "margem": "José de Oliveira e Thereza Maria",
+   "seguro": "alta",
+   "aviso": "As palavras «fiz este assento» estão escritas por cima da linha.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9082cbb3e2be429382d24837d265ce27?isRepresentation=false&selectedFile=54482890&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1780,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "João Barboza",
+    "Antonio Barboza",
+    "Luiza Maria",
+    "Maria Angelica",
+    "Gonçalo da Silva",
+    "Maria Vieira",
+    "Antonio Jorge",
+    "Antonio de Oliveira",
+    "Bernardino José da Cunha"
+   ],
+   "resumo": "Casamento de João Barboza com Maria Angelica, ambos da freguesia de Escamarão, a 12 de janeiro de 1780.",
+   "texto": "Aos doze dias de Janeiro de mil setecentos e oitenta, nesta igreja de Escamarão, em minha presença e das testemunhas abaixo nomeadas, celebraram o sacramento do matrimónio, conforme o Sagrado Concílio Tridentino e Constituição deste Bispado, João Barboza, filho de Antonio Barboza e de Luiza Maria, e Maria Angelica, filha de Gonçalo da Silva e de Maria Vieira, todos desta freguesia, de que foram testemunhas Antonio Jorge e Antonio de Oliveira, ambos desta mesma freguesia, de que fiz este assento. Escamarão, era ut supra. O Vigário Bernardino José da Cunha. Da testemunha Antonio + Jorge. Da testemunha Antonio + de Oliveira.",
+   "margem": "João Barboza e Maria Angelica",
+   "seguro": "alta",
+   "aviso": "O princípio da palavra «oitenta», no fim da linha, está emendado. O dia lê-se «doze»: o z é igual ao de «onze» e «Barboza» noutros assentos da mesma mão.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9082cbb3e2be429382d24837d265ce27?isRepresentation=false&selectedFile=54482890&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1780,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Antonio da Silva",
+    "Simão da Silva",
+    "Izabel da Silva",
+    "Maria Angelica",
+    "Antonio Ferreira Pinto",
+    "Clemencia Maria",
+    "Antonio Lopes",
+    "Diogo Jorge",
+    "Bernardino José da Cunha"
+   ],
+   "resumo": "Casamento de Antonio da Silva com Maria Angelica, ambos da freguesia de Escamarão, a 28 de maio de 1780.",
+   "texto": "Aos vinte e oito dias de Maio do ano de mil setecentos e oitenta, nesta igreja de Escamarão, em minha presença e das testemunhas adiante nomeadas, conforme o Sagrado Concílio Tridentino e Constituição deste Bispado, celebraram o sacramento do matrimónio Antonio da Silva, filho legítimo de Simão da Silva e de Izabel da Silva, e Maria Angelica, filha legítima de Antonio Ferreira Pinto e de Clemencia Maria, todos desta freguesia. Foram testemunhas Antonio Lopes e Diogo Jorge, desta mesma freguesia, de que fiz este assento. Escamarão, era ut supra. O Vigário Bernardino José da Cunha. Da testemunha Antonio + Lopes. Da testemunha Diogo + Jorge.",
+   "margem": "Antonio da Silva e Maria Angelica",
+   "seguro": "alta",
+   "aviso": "O apelido do pai da noiva está abreviado, «Frr.ª», que se lê Ferreira.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9082cbb3e2be429382d24837d265ce27?isRepresentation=false&selectedFile=54482890&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1783,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Joze Pereira",
+    "Manoel Barboza",
+    "Francisca Maria",
+    "Anna Joaquina",
+    "Sebastianna Maria",
+    "Francisco Pinto",
+    "Antonio Lopes",
+    "Bernardino José da Cunha"
+   ],
+   "resumo": "Casamento de Joze Pereira, da freguesia de Escamarão, com Anna Joaquina, filha natural, da freguesia de Romariz, bispado do Porto, a 21 de julho de 1783.",
+   "texto": "Aos vinte e um dias de Julho de mil setecentos e oitenta e três, nesta igreja de Escamarão, em minha presença e das testemunhas adiante nomeadas, conforme o Sagrado Concílio Tridentino e Constituição deste Bispado, celebraram o sacramento do matrimónio Joze Pereira, filho legítimo de Manoel Barboza e de Francisca Maria, desta freguesia, e Anna Joaquina, filha natural de Sebastianna Maria e João, solteiro, da freguesia de Romariz, do Bispado do Porto. Foram testemunhas Francisco Pinto, da freguesia de Várzea, e Antonio Lopes, desta, de que fiz este assento. Escamarão, era ut supra. O Vigário Bernardino José da Cunha. Da testemunha Antonio + Lopes. Francisco Pinto.",
+   "margem": "José Pereira e Anna Joaquina",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9082cbb3e2be429382d24837d265ce27?isRepresentation=false&selectedFile=54482890&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1785,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Caetano Pinheiro",
+    "Antonio Mendes",
+    "Luiza Pinheira",
+    "Maria Pereira",
+    "Antonio Pereira",
+    "Rafaela Barboza",
+    "Jeronimo Antonio de Abreu",
+    "Antonio Jorge",
+    "Bernardino José da Cunha"
+   ],
+   "resumo": "Casamento de Caetano Pinheiro, da freguesia de Sozelo, com Maria Pereira, da freguesia de Escamarão, a 29 de setembro de 1785.",
+   "texto": "Aos vinte e nove dias de Setembro de mil setecentos e oitenta e cinco, nesta igreja de Escamarão, em minha presença e das testemunhas adiante nomeadas, celebraram o sacramento do matrimónio Caetano Pinheiro, filho legítimo de Antonio Mendes e de Luiza Pinheira, da freguesia de Sozelo, com Maria Pereira, filha de Antonio Pereira e de Rafaela Barboza, desta freguesia. Foram testemunhas Jeronimo Antonio de Abreu, da cidade do Porto, e Antonio Jorge, desta freguesia, de que fiz este assento. Escamarão, era ut supra. O Vigário Bernardino José da Cunha. Da testemunha Antonio + Jorge. Jeronimo Antonio de Abreu.",
+   "margem": "Caetano Pinheiro e Maria Pereira",
+   "seguro": "alta",
+   "aviso": "No cimo da página há um visto de visitação de 30 de maio de 1784, assinado Pinto.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9082cbb3e2be429382d24837d265ce27?isRepresentation=false&selectedFile=54482889&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1786,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Luis Pinto Monteiro",
+    "Caetano Francisco Barboza",
+    "Joze Francisco",
+    "Felicia Barboza",
+    "Maria da Silva",
+    "Antonio da Silva",
+    "Rita Tereza",
+    "Manoel Barboza",
+    "Francisco José",
+    "Bernardino José da Cunha"
+   ],
+   "resumo": "Casamento de Caetano Francisco Barboza, da freguesia de Canedo, bispado do Porto, com Maria da Silva, da freguesia de Escamarão, a 22 de fevereiro de 1786.",
+   "texto": "Aos vinte e dois dias de Fevereiro de mil setecentos e oitenta e seis, nesta igreja de Escamarão, em presença do Reverendo Padre Luis Pinto Monteiro (de minha licença) e das testemunhas adiante nomeadas, celebraram o sacramento do matrimónio Caetano Francisco Barboza, filho legítimo de Joze Francisco e de Felicia Barboza, da freguesia de Canedo, Bispado do Porto, e Maria da Silva, filha legítima de Antonio da Silva e de Rita Tereza, desta freguesia. Foram testemunhas Manoel Barboza e Francisco José, desta mesma freguesia, de que fiz este assento. Escamarão, era ut supra. O Vigário Bernardino José da Cunha. Da testemunha Manoel + Barboza. Francisco José.",
+   "margem": "Caetano Francisco e Maria da Silva",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9082cbb3e2be429382d24837d265ce27?isRepresentation=false&selectedFile=54482889&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1786,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Luis Pinto Monteiro",
+    "João Jorge",
+    "Francisco Jorge",
+    "Elena Maria",
+    "Maria Jorge",
+    "Antonio Jorge",
+    "Anna Maria",
+    "Manoel Barboza",
+    "Joze Pereira",
+    "Bernardino José da Cunha"
+   ],
+   "resumo": "Casamento de João Jorge com Maria Jorge, ambos da freguesia de Escamarão, a 9 de novembro de 1786.",
+   "texto": "Aos nove dias de Novembro de mil setecentos e oitenta e seis, nesta igreja de Escamarão, na presença do Reverendo Padre Luis Pinto Monteiro (de minha expressa licença), desta mesma freguesia, e das testemunhas adiante nomeadas, se receberam por marido e mulher João Jorge, filho legítimo de Francisco Jorge e de Elena Maria, e Maria Jorge, filha legítima de Antonio Jorge e de Anna Maria, todos desta freguesia e Bispado. Foram testemunhas Manoel Barboza e Joze Pereira, desta mesma freguesia, de que fiz este assento. Escamarão, era ut supra. O Vigário Bernardino José da Cunha. Da testemunha Manoel + Barboza. Da testemunha José + Pereira.",
+   "margem": "João Jorge e Maria Jorge",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9082cbb3e2be429382d24837d265ce27?isRepresentation=false&selectedFile=54482889&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1787,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Antonio de Souza",
+    "Maria Gonçalves",
+    "Fernando Jorge",
+    "Antonio Jorge",
+    "Joze Gonçalves",
+    "Bernardino José da Cunha"
+   ],
+   "resumo": "Casamento de Antonio de Souza, enjeitado da roda do Porto, com Maria Gonçalves, da freguesia de Escamarão, a 7 de janeiro de 1787.",
+   "texto": "Aos sete dias de Janeiro de mil setecentos e oitenta e sete, nesta igreja de Escamarão, na minha presença e das testemunhas adiante nomeadas, receberam-se por marido e mulher Antonio de Souza, enjeitado da roda do Porto, e Maria Gonçalves, filha legítima de Fernando Jorge e de Maria Gonçalves, todos desta freguesia e Bispado. Foram testemunhas Antonio Jorge, desta mesma freguesia, e Joze Gonçalves, da de Sozelo, de que fiz este assento. Escamarão, era ut supra. O Vigário Bernardino José da Cunha. Da testemunha Antonio + Jorge. Da testemunha Joze + Gonçalves.",
+   "margem": "Antonio de Souza e Maria Gonçalves",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9082cbb3e2be429382d24837d265ce27?isRepresentation=false&selectedFile=54482889&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1787,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "João Pereira Cepeda Aires",
+    "Manoel Pereira",
+    "Roza Maria",
+    "Gertrudes Maria",
+    "Antonio Pinheiro",
+    "Joanna Tereza",
+    "Domingos da Silva",
+    "João Caetano",
+    "Bernardino José da Cunha"
+   ],
+   "resumo": "Casamento de João Pereira Cepeda Aires, da freguesia de Oliveira do Douro, com Gertrudes Maria, da freguesia de Escamarão, a 20 de janeiro de 1787.",
+   "texto": "Aos vinte dias de Janeiro de mil setecentos e oitenta e sete, nesta igreja de Escamarão, em minha presença e das testemunhas adiante nomeadas, receberam-se por marido e mulher João Pereira Cepeda Aires, filho legítimo de Manoel Pereira e de Roza Maria, da freguesia de Oliveira do Douro, deste Bispado, e Gertrudes Maria, filha legítima de Antonio Pinheiro e de Joanna Tereza, desta freguesia. Foram testemunhas Domingos da Silva e João Caetano, desta mesma freguesia, de que fiz este assento. Escamarão, era ut supra. O Vigário Bernardino José da Cunha. Da testemunha Domingos + da Silva. João Caetano.",
+   "margem": "João Pereira e Gertrudes Maria",
+   "seguro": "alta",
+   "aviso": "O nome da primeira testemunha está abreviado (Domingos).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9082cbb3e2be429382d24837d265ce27?isRepresentation=false&selectedFile=54482889&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

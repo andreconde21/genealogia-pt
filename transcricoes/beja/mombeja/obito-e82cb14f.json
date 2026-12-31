@@ -1,0 +1,364 @@
+{
+ "livro": {
+  "titulo": "Óbitos de Mombeja, 1750–1771",
+  "freguesia": "Mombeja",
+  "concelho": "Beja",
+  "distrito": "Beja",
+  "tipo": "obito",
+  "anos": [
+   1750,
+   1771
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBJA/PRQ/BJA05/002/0005",
+  "docId": "e82cb14feeef4cf19322aa3df49bb837",
+  "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1750,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    79
+   ],
+   "pessoas": [
+    "Antonio Pereira",
+    "Antonia dos Santos",
+    "João Rodrigues Callado"
+   ],
+   "resumo": "Enterro de uma menina batizada em casa, filha de Antonio Pereira e de Antonia dos Santos, a 29 de dezembro de 1750. O assento não lhe dá nome.",
+   "texto": "Aos vinte e nove dias do mês de Dezembro de mil e setecentos e cinquenta anos dei sepultura eclesiástica nesta igreja de Santa Suzanna de Mombeja, termo da cidade de Beja, a uma menor que foi batizada em casa, filha de Antonio Pereira e de Antonia dos Santos, de que fiz termo, era ut supra. João Rodrigues Callado. Cura.",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "É o primeiro assento desta parte do livro, que tem no cimo o título «Parte 3.ª dos defuntos». Há uma palavra riscada depois de «menor».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false&selectedFile=35358028&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1750,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    79
+   ],
+   "pessoas": [
+    "José",
+    "Manoel Rodrigues",
+    "Romanna da Comceipsão"
+   ],
+   "resumo": "Enterro de José, menor, filho de Manoel Rodrigues e de Romanna da Comceipsão, moradores no Monte da Oliveira, a 31 de dezembro de 1750.",
+   "texto": "Aos trinta e um dias do mês de Dezembro de mil e setecentos e cinquenta dei sepultura eclesiástica nesta igreja de Santa Suzanna de Mombeja a um menor por nome José, filho de Manoel Rodrigues e de Romanna da Comceipsão, moradores no Monte da Oliveira, de que fiz termo, dia, mês e era ut supra. João Rodrigues Callado.",
+   "margem": "José",
+   "seguro": "alta",
+   "aviso": "O fim da palavra «menor» está emendado.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false&selectedFile=35358028&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1751,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    79
+   ],
+   "pessoas": [
+    "Romazia Lopes",
+    "Sebastião Lopes",
+    "Maria Pires"
+   ],
+   "resumo": "Enterro de Romazia Lopes, solteira, filha de Sebastião Lopes e de Maria Pires, a 2 de fevereiro de 1751. A doença não deu tempo a receber todos os sacramentos.",
+   "texto": "Aos dois dias do mês de Fevereiro de mil e setecentos e cinquenta e um dei sepultura eclesiástica nesta igreja de Santa Suzanna de Mombeja a Romazia Lopes, solteira, filha de Sebastião Lopes e de Maria Pires. Levou o sacramento da penitência sub conditione e a extrema-unção, por não dar a doença lugar a todos os sacramentos, de que fiz termo, dia, mês e era ut supra. João Rodrigues Callado.",
+   "margem": "Romazia Lopes",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false&selectedFile=35358028&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1751,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    79
+   ],
+   "pessoas": [
+    "Pedro",
+    "Martinho Gonçalves",
+    "Anna Maria"
+   ],
+   "resumo": "Enterro de Pedro, menor, filho de Martinho Gonçalves e de Anna Maria, a 17 de fevereiro de 1751.",
+   "texto": "Aos dezassete dias do mês de Fevereiro de mil e setecentos e cinquenta e um dei sepultura eclesiástica nesta igreja de Santa Suzanna de Mombeja a Pedro, menor, filho de Martinho Gonçalves e de Anna Maria, moradores no Gilão [?], de que fiz termo, era ut supra. João Rodrigues Callado.",
+   "margem": "Pedro",
+   "seguro": "média",
+   "aviso": "O nome do lugar onde os pais moravam parece «Gilão», mas a primeira letra não é segura.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false&selectedFile=35358028&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1751,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    79,
+    80
+   ],
+   "pessoas": [
+    "José Guerreiro",
+    "Caetana de Jezus"
+   ],
+   "resumo": "Enterro de um menino batizado em casa, filho de José Guerreiro e de Caetana de Jezus, a 27 de agosto de 1751. O assento não lhe dá nome.",
+   "texto": "Aos vinte e sete dias do mês de Agosto de mil e setecentos e cinquenta e um dei sepultura eclesiástica nesta igreja de Santa Suzanna de Mombeja a um menor que foi batizado em casa, filho de José de José Guerreiro e de Caetana de Jezus, de que fiz termo, dia, mês e era ut supra. João Rodrigues Callado.",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "O assento começa no fundo de uma página e acaba no cimo da seguinte, onde repete «de José». No fim da primeira página só está «filho de José».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false&selectedFile=35358028&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1751,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    80
+   ],
+   "pessoas": [
+    "Santos Rapozo",
+    "Anna Cansada"
+   ],
+   "resumo": "Enterro de Santos Rapozo, marido de Anna Cansada, a 8 de novembro de 1751. Tinha 88 anos, segundo a nota da margem, e fez testamento.",
+   "texto": "Aos oito dias do mês de Novembro de mil e setecentos e cinquenta e um anos dei sepultura eclesiástica nesta igreja de Santa Suzanna de Mombeja a Santos Rapozo, marido de Anna Cansada. Fez testamento, recebeu os sacramentos da penitência e comunhão; não recebeu a extrema-unção por me não chamarem para o administrar, de que fiz termo, dia, mês e era ut supra. O Pároco João Rodrigues Callado.",
+   "margem": "Santos Rapozo, de 88 anos e [...] dias, com testamento",
+   "seguro": "alta",
+   "aviso": "A idade só está na nota da margem; o número de dias não se lê com segurança.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false&selectedFile=35358029&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1751,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    80
+   ],
+   "pessoas": [
+    "Bartholameu Mestre",
+    "Maria de Jezus"
+   ],
+   "resumo": "Enterro de Bartholameu Mestre, marido de Maria de Jezus, a 19 de novembro de 1751. Morreu sem testamento e só recebeu o sacramento da penitência.",
+   "texto": "Aos dezanove dias do mês de Novembro de mil e setecentos e cinquenta e um dei sepultura eclesiástica nesta igreja de Santa Suzanna de Mombeja a Bartholameu Mestre, marido de Maria de Jezus. Morreu abintestado e recebeu o sacramento da penitência; não recebeu os mais sacramentos por me não chamarem a tempo de os administrar, de que fiz termo, dia, mês e era ut supra. O Pároco João Rodrigues Callado.",
+   "margem": "Bartholameu Mestre, abintestado",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false&selectedFile=35358029&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1751,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    80
+   ],
+   "pessoas": [
+    "Romão",
+    "Antonio Ramos Franco",
+    "Francisca Marques"
+   ],
+   "resumo": "Enterro de Romão, menor, filho de Antonio Ramos Franco e de Francisca Marques, moradores no Monte do Pezo, a 10 de dezembro de 1751.",
+   "texto": "Aos dez dias do mês de Dezembro de mil e setecentos e cinquenta e um dei sepultura eclesiástica nesta igreja de Santa Suzanna de Mombeja a um menor por nome Romão, filho de Antonio Ramos Franco e de Francisca Marques, moradores no Monte do Pezo, de que fiz termo, dia, mês e era ut supra. O Pároco João Rodrigues Callado.",
+   "margem": "Romão [...] [cruz]",
+   "seguro": "alta",
+   "aviso": "Por baixo do nome, na margem, há um sinal ou abreviatura que não se decifrou, seguido de uma cruz.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false&selectedFile=35358029&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1751,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    80
+   ],
+   "pessoas": [
+    "Marianna da Conceipsão",
+    "Ambrozio dos Santos"
+   ],
+   "resumo": "Enterro de Marianna da Conceipsão, mulher de Ambrozio dos Santos, moradora numa herdade da freguesia, a 17 de dezembro de 1751. Morreu sem testamento, com todos os sacramentos.",
+   "texto": "Aos dezassete dias do mês de Dezembro da era de mil e setecentos e cinquenta e um anos dei sepultura eclesiástica nesta igreja de Santa Suzanna de Mombeja a Marianna da Conceipsão, mulher de Ambrozio dos Santos, moradora na herdade dos Baions [?], desta freguesia. Morreu abintestada e recebeu todos os sacramentos, de que fiz termo, dia, mês e era ut supra. O Pároco João Rodrigues Callado.",
+   "margem": "Marianna da Conceição, abintestada",
+   "seguro": "média",
+   "aviso": "O nome da herdade («Baions», talvez Baiões) não é seguro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false&selectedFile=35358029&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1751,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    80
+   ],
+   "pessoas": [
+    "João Ramos",
+    "Maria Pereira"
+   ],
+   "resumo": "Enterro de João Ramos, viúvo de Maria Pereira, a 20 de dezembro de 1751. Morreu sem testamento, com todos os sacramentos.",
+   "texto": "Aos vinte dias do mês de Dezembro de mil e setecentos e cinquenta e um anos dei sepultura eclesiástica nesta igreja de Santa Suzanna de Mombeja, termo da cidade de Beja, a João Ramos, viúvo de Maria Pereira. Morreu abintestado e recebeu todos os sacramentos, de que fiz termo, dia, mês e era ut supra. O Pároco João Rodrigues Callado.",
+   "margem": "João Ramos, de 81 [?] anos, abintestado",
+   "seguro": "alta",
+   "aviso": "A idade só está na nota da margem: o primeiro algarismo é 8, o segundo é duvidoso.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false&selectedFile=35358029&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1751,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    80
+   ],
+   "pessoas": [
+    "Maria Antonia do Esprito Santo",
+    "Antonio Ramos Franco"
+   ],
+   "resumo": "Enterro de Maria Antonia do Esprito Santo, escrava de Antonio Ramos Franco, a 20 de dezembro de 1751.",
+   "texto": "Aos vinte dias do mês de Dezembro da era de mil e setecentos e cinquenta e um anos dei sepultura eclesiástica nesta igreja de Santa Suzanna de Mombeja a Maria Antonia do Esprito Santo, escrava de Antonio Ramos Franco, do Pezo. Recebeu o sacramento da penitência sub conditione e a extrema-unção; não recebeu o sacramento da comunhão por não dar a doença lugar, de que fiz termo, dia, mês e era ut supra. O Pároco João Rodrigues Callado.",
+   "margem": "Maria Antonia",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false&selectedFile=35358029&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1752,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    80
+   ],
+   "pessoas": [
+    "Noutel Fernandes",
+    "Margarida da Concupsão"
+   ],
+   "resumo": "Enterro de uma menina batizada em casa, filha de Noutel Fernandes e de Margarida da Concupsão, moradores na aldeia, a 4 de janeiro de 1752. O assento não lhe dá nome.",
+   "texto": "Aos quatro dias do mês de Janeiro de mil e setecentos e cinquenta e dois anos dei sepultura eclesiástica nesta igreja de Mombeja a uma menor que foi batizada em casa, filha de Noutel Fernandes [?] e de Margarida da Concupsão, moradores nesta aldeia, de que fiz termo, dia, mês e era ut supra. O Pároco João Rodrigues Callado.",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "O apelido do pai está abreviado, «Friz», com a primeira letra igual à de «Franco» e «Francisca» noutros assentos da página; o desdobramento em Fernandes é provável, não seguro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false&selectedFile=35358029&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1752,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    80
+   ],
+   "pessoas": [
+    "Bernarda",
+    "João Rodrigues Callado"
+   ],
+   "resumo": "Enterro de Bernarda, menor, exposta, a 1 de agosto de 1752.",
+   "texto": "Ao primeiro dia do mês de Agosto de mil e setecentos e cinquenta e dois dei sepultura eclesiástica nesta igreja de Santa Suzanna de Mombeja, termo da cidade de Beja, a Bernarda, menor, exposta, de que fiz termo, dia, mês e era ut supra. João Rodrigues Callado.",
+   "margem": "Bernarda",
+   "seguro": "alta",
+   "aviso": "«Exposta» quer dizer que a criança tinha sido abandonada à nascença; o assento não indica pais.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false&selectedFile=35358029&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1752,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    80,
+    81
+   ],
+   "pessoas": [
+    "Maria",
+    "Felipe Bayam",
+    "Romanna Matoza"
+   ],
+   "resumo": "Enterro de Maria, menor, filha de Felipe Bayam e de Romanna Matoza, a 8 de agosto de 1752.",
+   "texto": "Aos oito dias do mês de Agosto de mil e setecentos e cinquenta e dois dei sepultura eclesiástica nesta igreja de Mombeja a Maria, menor, filha de Felipe Bayam e de Romanna Matoza, de que fiz termo, dia, mês e era ut supra. João Rodrigues Callado.",
+   "margem": "Maria",
+   "seguro": "alta",
+   "aviso": "O assento começa no fundo de uma página e acaba no cimo da seguinte, onde se repete a palavra «de».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false&selectedFile=35358029&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1752,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    81
+   ],
+   "pessoas": [
+    "Romanna",
+    "Margarida Rodrigues"
+   ],
+   "resumo": "Enterro de Romanna, menor, filha de um homem de apelido Calvo e de Margarida Rodrigues, a 6 de setembro de 1752.",
+   "texto": "Aos seis dias do mês de Setembro de mil e setecentos e cinquenta e dois anos dei sepultura eclesiástica nesta igreja de Mombeja a Romanna, menor, filha de M[...]el [?] Fernandes [?] Calvo e de Margarida Rodrigues, de que fiz termo, dia, mês e era ut supra. João Rodrigues Callado.",
+   "margem": "Romanna",
+   "seguro": "média",
+   "aviso": "O nome do pai lê-se mal: o primeiro nome acaba em «el» (talvez Manoel, talvez Miguel) e o apelido do meio está abreviado, «Friz», provavelmente Fernandes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false&selectedFile=35358030&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1752,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    81
+   ],
+   "pessoas": [
+    "Francisco",
+    "Andre Pereira",
+    "Domingas Bayoa"
+   ],
+   "resumo": "Enterro de Francisco, menor, filho de Andre Pereira e de Domingas Bayoa, da Sorte da Negra, a 13 de outubro de 1752.",
+   "texto": "Aos treze dias do mês de Outubro de mil e setecentos e cinquenta e dois anos dei sepultura eclesiástica nesta igreja de Mombeja a Francisco, menor, filho de Andre Pereira e de Domingas Bayoa, da Sorte da Negra, de que fiz termo, dia, mês e era ut supra. João Rodrigues Callado.",
+   "margem": "Francisco [...] [cruz]",
+   "seguro": "média",
+   "aviso": "O nome da criança está abreviado («Fran.co»), no texto e na margem, onde o fim da palavra foi emendado; a letra é igual à do assento seguinte, em que o nome vem por extenso. O nome do lugar, «Sorte da Negra», começa por um s comprido.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e82cb14feeef4cf19322aa3df49bb837?isRepresentation=false&selectedFile=35358030&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

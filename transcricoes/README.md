@@ -7,7 +7,7 @@ Um assento de 1607 leva uma hora a ler, e depois de lido fica numa gaveta. No an
 seguinte, outra pessoa que descende do mesmo casal abre a mesma imagem e começa do
 zero. Esta pasta existe para quebrar esse ciclo.
 
-**294 registos, de 95 livros, em 26 freguesias de 12 distritos, entre 1607 e 1910.** É um
+**446 registos, de 105 livros, em 36 freguesias de 17 distritos, entre 1607 e 1910.** É um
 começo pequeno. Cresce com quem contribuir.
 
 ## Como está organizado
