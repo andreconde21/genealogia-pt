@@ -52,6 +52,37 @@ Boa parte disto pode ser uma verificação automática que corre sempre que se g
 página. Datas impossíveis e referências em falta são fáceis de apanhar por programa, e
 assim não dependem de ninguém se lembrar.
 
+## Medir os erros em vez de os adivinhar
+
+Escolher à mão o que se relê é escolher o que já se acha certo. Sorteie:
+
+```bash
+python3 modelo/verificar.py familia.json --amostra 10
+```
+
+Ficam dois ficheiros: `pedido.json`, com o livro e a imagem, sem nomes; e `chave.json`,
+com o que a árvore diz. Numa conversa nova, dê só o pedido:
+
+```
+Abre cada imagem e lê o assento indicado. Não te digo quem espero encontrar.
+Para cada um: tipo de assento, data, nome, pais, avós se os houver, e o que não se lê.
+Se a imagem não abrir, diz isso. Não escrevas nada de memória.
+```
+
+Compare com a chave. Se em dez falharem dois, não corrija só esses dois: é provável que
+haja mais no resto da árvore. Releia o que for do mesmo livro ou da mesma mão.
+
+## Tentar deitar abaixo
+
+Para cada ligação que acabou de subir a «documentado»:
+
+```
+Antes de procurares, escreve o que faria cair esta ligação. Depois vai procurar isso:
+outro casal com os mesmos nomes na freguesia ou na do lado, um filho com o mesmo nome
+que morreu, um casamento anterior, anos do livro que ninguém viu.
+Diz o que resistiu e o que ficou por ver.
+```
+
 ## Auditar antes de publicar
 
 Se for pôr a página online, vale uma passagem só sobre isso:
