@@ -1,0 +1,428 @@
+{
+ "livro": {
+  "titulo": "Batismos de Vermelha, 1709–1760",
+  "freguesia": "Vermelha",
+  "concelho": "Cadaval",
+  "distrito": "Lisboa",
+  "tipo": "batismo",
+  "anos": [
+   1709,
+   1760
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/TT/PRQ/PCDV09/001/B3",
+  "docId": "e2f650bd374440e38809dbd482029b8a",
+  "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1711,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    9
+   ],
+   "pessoas": [
+    "Maria",
+    "Antonio de Souza Tavares",
+    "D. Monica",
+    "João de Abreu Fortes",
+    "João Cosme",
+    "João Martins"
+   ],
+   "resumo": "Batismo de Maria, filha do capitão Antonio de Souza Tavares e de D. Monica, moradores na Vermelha, a 9 de Agosto de 1711. Os dois padrinhos também eram capitães.",
+   "texto": "Em os nove de Agosto de mil e setecentos e onze batizei solenemente a Maria filha do Capitão Antonio de Souza Tavares e de sua mulher D. Monica moradores, neste Lugar da Vermelha. Foram Padrinhos o Capitão João de Abreu Fortes morador na sua Quinta do Tojal freguesia do Lugar de Cotto [?], e o Capitão João Cosme morador na Vila do Cadaval; e por verdade fiz este assento que assinei dia mês e ano ut supra. O Padre Cura João Martins.",
+   "margem": "Maria",
+   "seguro": "média",
+   "aviso": "O nome do lugar da freguesia do padrinho está emendado e lê-se com dúvida.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false&selectedFile=25823193&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1711,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    9
+   ],
+   "pessoas": [
+    "Maria",
+    "João dos Santos",
+    "Catarina de Figueiredo",
+    "Rodrigo Lopes Patto",
+    "Manoel Vieira",
+    "João Martins"
+   ],
+   "resumo": "Batismo de Maria, filha de João dos Santos e de Catarina de Figueiredo, moradores na Dagorda, a 1 de Setembro de 1711.",
+   "texto": "Em o primeiro de Setembro de mil e setecentos e onze batizei solenemente a Maria filha de João dos Santos e de sua mulher Catarina de Figueiredo [?] moradores no Lugar da Degorda. Foram padrinhos, Rodrigo Lopes Patto morador na Quinta da Degorda, e Manoel Vieira morador neste Lugar da Vermelha; e por verdade fiz este assento que assinei dia mês e ano ut supra. O Padre Cura João Martins.",
+   "margem": "Maria",
+   "seguro": "média",
+   "aviso": "O nome e o apelido da mãe estão muito abreviados («Cn.a de Feg.ro»). O lugar da Dagorda está escrito «Degorda».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false&selectedFile=25823193&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1711,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    9
+   ],
+   "pessoas": [
+    "Manoel",
+    "João Baptista",
+    "Maria Eugenia",
+    "Antonio",
+    "Antonio de Queiros",
+    "Simoa",
+    "Antonio Gomes Ferreira",
+    "João Martins"
+   ],
+   "resumo": "Batismo de Manoel, filho de João Baptista e de Maria Eugenia, moradores na Vermelha, a 4 de Outubro de 1711.",
+   "texto": "Em os quatro dias do mês de Outubro de mil e setecentos e onze batizei solenemente a Manoel filho de João Baptista e de sua mulher Maria Eugenia moradores neste Lugar da Vermelha. Foram Padrinhos Antonio moço solteiro filho de Antonio de Queiros morador no Lugar de Curvalhal, e Simoa moça donzela filha de Antonio Gomes Ferreira morador neste dito Lugar e por verdade fiz este assento que assinei dia mês e ano ut supra. O Padre Cura João Martins.",
+   "margem": "Manoel",
+   "seguro": "alta",
+   "aviso": "O nome do padrinho, Antonio, foi escrito depois, com tinta mais clara, num espaço deixado em branco. O lugar está escrito «Curvalhal».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false&selectedFile=25823193&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1711,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    9
+   ],
+   "pessoas": [
+    "Luiza",
+    "Antonio Gomes",
+    "Jozepha Leal",
+    "Rodrigo Lopes Pacto Henriques",
+    "João Martins"
+   ],
+   "resumo": "Batismo de Luiza, filha de Antonio Gomes e de Jozepha Leal, moradores na Azenha, a 4 de Outubro de 1711. Só teve padrinho.",
+   "texto": "Em os quatro dias do mês de Outubro de mil e setecentos e onze batizei solenemente a Luiza filha de Antonio Gomes, e de sua mulher Jozepha Leal, moradores em Asenha desta freguesia. Foi Padrinho Rodrigo Lopes Pacto Henriques morador na Quinta da Degorda; e por verdade fiz este assento que assinei dia mês e ano ut supra. O Padre Cura João Martins.",
+   "margem": "Luiza",
+   "seguro": "alta",
+   "aviso": "«Azenha» está escrito «Asenha», com maiúscula, como nome de lugar. O lugar da Dagorda está escrito «Degorda».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false&selectedFile=25823193&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1711,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    9
+   ],
+   "pessoas": [
+    "Antonio",
+    "Manoel Duarte",
+    "Ventura Rodrigues",
+    "Antonio Leitão",
+    "Francisca do Rego",
+    "Mathias Gomes",
+    "João Martins"
+   ],
+   "resumo": "Batismo de Antonio, filho de Manoel Duarte e de Ventura Rodrigues, moradores na Vermelha, a 26 de Outubro de 1711.",
+   "texto": "Em os vinte e seis dias do mês de Outubro de mil e setecentos e onze batizei solenemente a Antonio filho de Manoel Duarte e de sua mulher Ventura Rodrigues. Foram Padrinhos Antonio Leitão e Francisca do Rego Viúva de Mathias Gomes, todos moradores neste Lugar da Vermelha; e por verdade fiz este assento que assinei dia mês e ano ut supra. O Padre Cura João Martins.",
+   "margem": "Antonio",
+   "seguro": "alta",
+   "aviso": "O mês está escrito «8bro», que é Outubro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false&selectedFile=25823193&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1711,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    9
+   ],
+   "pessoas": [
+    "Manoel",
+    "Manoel Marques",
+    "Maria Gomes",
+    "Manoel Marques da Costa",
+    "Jozeph Ribeiro",
+    "João Martins"
+   ],
+   "resumo": "Batismo de Manoel, filho de Manoel Marques e de Maria Gomes, moradores na Dagorda, a 25 de Novembro de 1711.",
+   "texto": "Em os vinte e cinco dias do mês de Novembro de mil e setecentos e onze batizei solenemente a Manoel filho de Manoel Marques e de sua mulher Maria Gomes, foram Padrinhos Manoel Marques da Costa, e Jozeph Ribeiro todos moradores no Lugar da Degorda desta freguesia de Santo Simão do Lugar da Vermelha. e por verdade fiz este assento que assinei dia mês e ano ut supra. O Padre Cura João Martins.",
+   "margem": "Manoel",
+   "seguro": "alta",
+   "aviso": "O lugar da Dagorda está escrito «Degorda». O orago está escrito «S.to Simão».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false&selectedFile=25823193&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1711,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    10
+   ],
+   "pessoas": [
+    "Cristovão",
+    "Theodoro Mendes Portugal",
+    "Rodrigo Lopes Pacto Henriques",
+    "D. Luiza",
+    "Christovão de Barros Pacto",
+    "D. Maria de Lasserda",
+    "Luis Cabral",
+    "João Martins"
+   ],
+   "resumo": "Batismo de Cristovão, filho de Rodrigo Lopes Pacto Henriques e de D. Luiza, da Quinta da Dagorda, a 2 de Dezembro de 1711. Baptizou-o o prior de Santa Maria de Torres Vedras.",
+   "texto": "Em os dois dias do mês de Dezembro de mil e setecentos e onze batizou solenemente de minha licença o Padre Theodoro Mendes Portugal Prior da Igreja de Santa Maria da Vila de Torres Vedras foram Padrinhos digo a Cristovão filho de Rodrigo Lopes Pacto Henriques e de sua mulher D. Luiza moradores na Quinta da Degorda; foram Padrinhos Christovão de Barros Pacto morador na Vila de Torres Vedras e D. Maria de Lasserda Viúva de Luis Cabral moradora na sobredita Quinta, e por verdade fiz este assento que assinei dia mês e ano ut supra. O Padre Cura João Martins.",
+   "margem": "Christovão",
+   "seguro": "média",
+   "aviso": "O nome do padre foi escrito com outra tinta num espaço deixado em branco, e «Portugal» está abreviado. Depois de «digo» há uma palavra riscada.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false&selectedFile=25823192&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1711,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    10
+   ],
+   "pessoas": [
+    "Andre",
+    "Jozeph Pereira",
+    "Maria Ferreira",
+    "João Perdigão da Gama",
+    "Francisco de Abreu",
+    "Antonio Gomes Cosme",
+    "João Martins"
+   ],
+   "resumo": "Batismo de Andre, filho de Jozeph Pereira e de Maria Ferreira, moradores na Vermelha, a 12 de Dezembro de 1711. O primeiro padrinho, de Lisboa, foi representado por procuração.",
+   "texto": "Em os doze dias do mês de Dezembro de mil e setecentos e onze batizei solenemente a Andre filho de Jozeph Pereira e de sua mulher Maria Ferreira moradores neste Lugar. Foram Padrinhos João Perdigão da Gama Prior do Convento de Santos da Cidade de Lisboa por procuração concedida a Francisco de Abreu deste dito Lugar, e o Capitão Antonio Gomes Cosme morador na Vila do Cadaval, e por verdade fiz este assento que assinei dia mês e ano ut supra. O Padre Cura João Martins. Diz o mal escrito acima, doze.",
+   "margem": "Andre",
+   "seguro": "média",
+   "aviso": "O dia está emendado, e a nota no fim do assento confirma que é doze. O cargo do primeiro padrinho está abreviado («P.or»).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false&selectedFile=25823192&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1711,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    10
+   ],
+   "pessoas": [
+    "Maria",
+    "Manoel Gomes",
+    "Maria Bernardes",
+    "João Cosme",
+    "Nuno de Faria Pementel",
+    "João Martins"
+   ],
+   "resumo": "Batismo de Maria, filha de Manoel Gomes e de Maria Bernardes, moradores na Vermelha, a 23 de Dezembro de 1711.",
+   "texto": "Em os vinte e três dias do mês de Dezembro de mil e setecentos e onze batizei solenemente a Maria filha de Manoel Gomes, e de sua mulher Maria Bernardes, moradores neste Lugar da Vermelha, foram Padrinhos João Cosme morador na Vila do Cadaval, e Maria moça donzela filha de Nuno de Faria Pementel morador neste dito Lugar, e por verdade fiz este assento que assinei dia mês e ano ut supra. O Padre Cura João Martins.",
+   "margem": "Maria",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false&selectedFile=25823192&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1712,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    10
+   ],
+   "pessoas": [
+    "Maria",
+    "Alexandre Ribeiro",
+    "Mariana Duarte",
+    "Manoel Marques da Costa",
+    "João Martins"
+   ],
+   "resumo": "Batismo de Maria, filha de Alexandre Ribeiro e de Mariana Duarte, moradores na Dagorda, a 2 de Fevereiro de 1712. Só teve padrinho.",
+   "texto": "Em os dois dias do mês de Fevereiro de mil e setecentos e doze batizei solenemente a Maria filha de Alexandre Ribeiro e de sua mulher Mariana Duarte foi Padrinho Manoel Marques da Costa todos moradores em o Lugar da Degorda desta freguesia de São Simão: e por verdade fiz este assento que assinei dia mês e ano ut supra. O Padre Cura João Martins.",
+   "margem": "Maria",
+   "seguro": "média",
+   "aviso": "O nome da mãe está abreviado («Mn.a»). Por cima do assento está escrito o ano novo, 1712.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false&selectedFile=25823192&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1712,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    10
+   ],
+   "pessoas": [
+    "Valentim",
+    "Manoel Gomes Malhão",
+    "Maria Fialha",
+    "Jozeph Caetano",
+    "Farnão de Abreu",
+    "Andre Rodrigues",
+    "João Martins"
+   ],
+   "resumo": "Batismo de Valentim, filho de Manoel Gomes Malhão e de Maria Fialha, moradores na Dagorda, a 21 de Fevereiro de 1712.",
+   "texto": "Em os vinte e um dias do mês de Fevereiro de mil e setecentos e doze batizei solenemente a Valentim filho de Manoel Gomes Malhão e de sua mulher Maria Fialha moradores no Lugar da Degorda. Foram Padrinhos Jozeph Caetano filho do Doutor Farnão de Abreu morador na Vila do Cadaval; e Andre Rodrigues morador no Lugar do Peral. e por verdade fiz este assento que assinei dia mês e ano ut supra. O Padre Cura João Martins.",
+   "margem": "Valentim",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false&selectedFile=25823192&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1712,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Antonio",
+    "Jozeph Ribeiro",
+    "Domingas Duarte",
+    "Antonio Gomes Cosme",
+    "D. Maria",
+    "Nuno de Faria Pementel",
+    "João Martins"
+   ],
+   "resumo": "Batismo de Antonio, filho de Jozeph Ribeiro e de Domingas Duarte, moradores na Dagorda, a 25 de Fevereiro de 1712.",
+   "texto": "Em os vinte e cinco dias do mês de Fevereiro de mil e setecentos e doze batizei solenemente a Antonio filho de Jozeph Ribeiro e de sua mulher Domingas Duarte foram digo moradores em o Lugar da Degorda; foram Padrinhos Antonio Gomes Cosme morador em a Vila do Cadaval e D. Maria filha de Nuno de Faria Pementel morador neste Lugar da Vermelha; e por verdade fiz este assento que assinei dia mês e ano ut supra. O Padre Cura João Martins.",
+   "margem": "Antonio",
+   "seguro": "média",
+   "aviso": "O nome da mãe está abreviado («D.as»).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false&selectedFile=25823191&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1712,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Joanna",
+    "João Vieira",
+    "Izabel Gomes",
+    "Antonio Leitão",
+    "Maria Ferreira",
+    "Jozeph Pereira",
+    "João Martins"
+   ],
+   "resumo": "Batismo de Joanna, filha de João Vieira e de Izabel Gomes, moradores na Vermelha, a 28 de Fevereiro de 1712.",
+   "texto": "Em os vinte e oito dias de Fevereiro de mil e setecentos e doze batizei solenemente a Joanna filha de João Vieira e de sua mulher Izabel Gomes foram Padrinhos Antonio Leitão, e Maria Ferreira mulher de Jozeph Pereira todos moradores neste Lugar da Vermelha; e por ser verdade fiz este assento que assinei dia mês e ano ut supra. O Padre Cura João Martins.",
+   "margem": "Joanna",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false&selectedFile=25823191&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1712,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Domingos",
+    "Francisco Gomes",
+    "Antonia Loba",
+    "Fernão de Abreu",
+    "Domingos Rodrigues",
+    "João Martins"
+   ],
+   "resumo": "Batismo de Domingos, filho de Francisco Gomes e de Antonia Loba, moradores na Dagorda, a 6 de Março de 1712. Um dos padrinhos morava em Lisboa.",
+   "texto": "Em os seis dias do mês de Março de mil e setecentos e doze batizei solenemente a Domingos filho de Francisco Gomes e de sua mulher Antonia Loba [?] moradores no Lugar da Degorda foram Padrinhos o Doutor Fernão de Abreu morador na Vila do Cadaval Domingos Rodrigues morador na Cidade de Lisboa. e por verdade fiz este assento que assinei dia mês e ano ut supra. O Padre Cura João Martins.",
+   "margem": "Domingos",
+   "seguro": "média",
+   "aviso": "O apelido da mãe lê-se com dúvida. O nome do segundo padrinho foi escrito depois, com letra maior, num espaço deixado em branco.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false&selectedFile=25823191&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1712,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Maria",
+    "Antonio Pereira",
+    "Juliana Francisca",
+    "Manoel Marques da Costa",
+    "Micaella",
+    "Francisco Vieira",
+    "João Martins"
+   ],
+   "resumo": "Batismo de Maria, filha de Antonio Pereira e de Juliana Francisca, moradores na Vermelha, a 26 de Março de 1712.",
+   "texto": "Em os vinte e seis dias do mês de Março de mil e setecentos e doze batizei solenemente a Maria filha de Antonio Pereira e de sua mulher Juliana Francisca moradores neste Lugar da Vermelha foram padrinhos Manoel Marques da Costa morador na Quinta da Degorda, e Micaella moça donzela filha de Francisco Vieira deste Lugar: e por verdade fiz este assento que assinei dia mês e e ano ut supra. O Padre Cura João Martins.",
+   "margem": "Maria",
+   "seguro": "alta",
+   "aviso": "A palavra «e» está repetida no original, na passagem de uma linha para a outra.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false&selectedFile=25823191&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1712,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Antonia",
+    "João do Rego",
+    "Mariana Martins",
+    "Antonio Gomes Ferreira",
+    "Micaella",
+    "Francisco Vieira",
+    "João Martins"
+   ],
+   "resumo": "Batismo de Antonia, filha de João do Rego e de Mariana Martins, moradores na Vermelha, a 8 de Maio de 1712.",
+   "texto": "Em os oito dias do mês de Maio de mil e setecentos e doze batizei solenemente a Antonia filha de João do Rego e de sua mulher Mariana Martins foram padrinhos Antonio Gomes Ferreira e Micaella filha de Francisco Vieira todos moradores neste Lugar da Vermelha; e por ser verdade fiz este assento que assinei dia mês e ano ut supra. O Padre Cura João Martins.",
+   "margem": "Antonia",
+   "seguro": "média",
+   "aviso": "O nome da mãe está abreviado («Mn.a»).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e2f650bd374440e38809dbd482029b8a?isRepresentation=false&selectedFile=25823191&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

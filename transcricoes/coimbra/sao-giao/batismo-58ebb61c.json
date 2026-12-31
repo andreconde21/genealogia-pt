@@ -1,0 +1,432 @@
+{
+ "livro": {
+  "titulo": "Batismos de São Gião, 1817–1842",
+  "freguesia": "São Gião",
+  "concelho": "Oliveira do Hospital",
+  "distrito": "Coimbra",
+  "tipo": "batismo",
+  "anos": [
+   1817,
+   1842
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/TT/PRQ/POHP15/001/B1",
+  "docId": "58ebb61c6ef34caa83fdba447d0c3b06",
+  "url": "https://digitarq.arquivos.pt/fileViewer/58ebb61c6ef34caa83fdba447d0c3b06?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1817,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    3
+   ],
+   "pessoas": [
+    "Ritta",
+    "Bernardo Lopes",
+    "Maria Lopes",
+    "Manoel Lopes Ignacio",
+    "Thereza Ferreira",
+    "Sebastiam Lopes",
+    "Barbara de Abrantes"
+   ],
+   "resumo": "Batismo de Ritta, filha de Bernardo Lopes e de Maria Lopes, de São Gião, a 5 de agosto de 1817, com oito dias de vida.",
+   "texto": "Aos cinco dias do mês de Agosto de mil oitocentos e dezassete anos, nesta igreja de São Julião, batizei solenemente a Ritta, nascida de oito dias, filha legítima de Bernardo Lopes e de Maria Lopes, neta paterna de Manoel Lopes Ignacio e Thereza Ferreira, materna de Sebastiam Lopes e Barbara de Abrantes, todos deste lugar de São Gião. Foram padrinhos Antonio Lopes e sua mulher Luiza; testemunhas Joaquim Lopes e Manoel Ignacio. E para constar fiz este assento, dia, mês, era ut supra. O Cura Manoel Caetano de Abrantes.",
+   "margem": "S. Gião. Ritta, filha de Bernardo Lopes e de Maria Lopes",
+   "seguro": "alta",
+   "aviso": "O assento chama à igreja «Sam Juliam» e ao lugar «Sam Giam». No canto superior direito da página há uma rubrica que se sobrepõe à primeira linha. O apelido do cura está abreviado na assinatura («Abr.es»), aqui desdobrado em Abrantes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58ebb61c6ef34caa83fdba447d0c3b06?isRepresentation=false&selectedFile=29780690&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1817,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    3
+   ],
+   "pessoas": [
+    "Maria",
+    "Antonio Ferram da Silva",
+    "Maria Mendes",
+    "Manoel de Abrantes Ferram",
+    "Joaquina da Silva",
+    "Joze Mendes",
+    "Ritta do Espirito Santo",
+    "Padre Lucas Joze Lobo",
+    "Agada Mendes"
+   ],
+   "resumo": "Batismo de Maria, filha de Antonio Ferram da Silva e de Maria Mendes, de São Gião, a 8 de agosto de 1817. Foi padrinho um padre.",
+   "texto": "No dia oito de Agosto de mil oitocentos e dezassete anos, nesta igreja de São Julião, batizei solenemente a Maria, nascida de oito dias, filha legítima de Antonio Ferram da Silva e de Maria Mendes, deste lugar de São Gião, neta paterna de Manoel de Abrantes Ferram e de Joaquina da Silva, naturais deste povo de São Gião, materna de Joze Mendes, das Corgas, freguesia de Sandomil, e de Ritta do Espirito Santo, natural da vila de Avô. Foram padrinhos o Padre Lucas Joze Lobo e Agada Mendes, natural das Corgas, freguesia de Sandomil; testemunhas Francisco Thomé e Manoel Andurinha. E para constar fiz este assento, dia, mês, era ut supra. O Cura Manoel Caetano de Abrantes.",
+   "margem": "S. Gião. Maria, filha de Antonio Ferrão e Maria Mendes",
+   "seguro": "alta",
+   "aviso": "Sandomil está escrito «Sam Domil». Há borrões de tinta sobre algumas palavras, sem impedir a leitura. O apelido do cura está abreviado na assinatura («Abr.es»), aqui desdobrado em Abrantes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58ebb61c6ef34caa83fdba447d0c3b06?isRepresentation=false&selectedFile=29780690&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1817,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Maria",
+    "Joze Mendes",
+    "Ritta de Oliveira",
+    "Maria Ribeira",
+    "Antonio Lopes Moreira",
+    "Maria de Oliveira",
+    "Manoel Freire de Figuaredo",
+    "Agada Moreira"
+   ],
+   "resumo": "Batismo de Maria, filha de Joze Mendes e de Ritta de Oliveira, de São Gião, a 14 de agosto de 1817. Foi padrinho um capitão.",
+   "texto": "Aos catorze de Agosto de mil oitocentos e dezassete anos, nesta igreja de São Julião, batizei solenemente a Maria, nascida de nove dias, filha legítima de Joze Mendes, natural da Bossadeda [?], e de Ritta de Oliveira, deste lugar de São Gião, neta paterna de Joze Mendes, da Rapoila, freguesia de Covas, e de Maria Ribeira, natural da vila de Matas, materna de Antonio Lopes Moreira e de Maria de Oliveira, ambos deste povo de São Gião. Foram padrinhos o capitão Manoel Freire de Figuaredo e Agada Moreira; testemunhas Joam de Abrantes e Antonio Ferram. E para constar fiz este assento, dia, mês, era ut supra. O Cura Manoel Caetano de Abrantes.",
+   "margem": "S. Gião. Maria, filha de Joze Mendes e Ritta de Oliveira",
+   "seguro": "média",
+   "aviso": "A terra de onde era o pai lê-se mal: há letras emendadas a meio da palavra, que parece «Bossadeda». O apelido do cura está abreviado na assinatura («Abr.es»), aqui desdobrado em Abrantes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58ebb61c6ef34caa83fdba447d0c3b06?isRepresentation=false&selectedFile=29780689&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1817,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Maria",
+    "Manoel Freire Barbas",
+    "Anna da Silva",
+    "Bento Freire Barbas",
+    "Maria Ferreira da Costa",
+    "Manoel de Abrantes Ferram",
+    "Joze Joaquim de Figaredo"
+   ],
+   "resumo": "Batismo de Maria, filha de Manoel Freire Barbas e de Anna da Silva, a 22 de setembro de 1817. O padrinho fez-se representar por procuração. A folha está rasgada e falta parte do texto.",
+   "texto": "No dia vinte dois de Setembro de mil oitocentos e dezassete anos, nesta igreja de São Julião, batizei solenemente a Maria, filha legítima de Manoel Freire Barbas e de Anna da Silva, desta terra, neta paterna de Bento Freire Barbas, deste povo de São Gião, e de Maria Ferreira da Costa, natural da Carvalha, materna de Manoel de Abrantes Ferram e de Joaq[...]na [...] Silva, ambos naturais deste [...]m. Foram padrinhos o [...] da Costa, em cujo nome tocou Joze Joaquim de Figaredo com procuração, e sua irmã, e avó da batizanda, Maria Ferreira da Costa. E para constar fiz este assento, dia, mês, era ut supra. O Cura Manoel Caetano de Abrantes. Testemunhas: de Bento + da Silva; de Francisco + Thome.",
+   "margem": "S. Gião. Maria, filha de Manoel Freire Barbas e Anna da Silva",
+   "seguro": "média",
+   "aviso": "O canto inferior direito da página está rasgado: perderam-se parte do nome da avó materna, parte do nome do lugar e o nome do padrinho, de que só resta uma letra inicial duvidosa e, já na página seguinte, «da Costa». O assento não diz a idade da criança. As testemunhas assinaram de cruz. O apelido do cura está abreviado na assinatura («Abr.es»), aqui desdobrado em Abrantes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58ebb61c6ef34caa83fdba447d0c3b06?isRepresentation=false&selectedFile=29780689&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1817,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Maria",
+    "Joam de Gouvea Galvam",
+    "Perpetoa de Jezus",
+    "Diogo de Gouvea",
+    "Jacinta da Fonceca",
+    "Bento Fernandes de Gouvea",
+    "Maria de Jezus da Cunha",
+    "Manoel Freire de Figaredo"
+   ],
+   "resumo": "Batismo de Maria, filha de Joam de Gouvea Galvam e de Perpetoa de Jezus, de São Gião, a 30 de setembro de 1817. A madrinha foi Nossa Senhora das Necessidades.",
+   "texto": "Aos trinta dias de Setembro de mil oitocentos e dezassete anos, nesta igreja de São Julião, batizei solenemente a Maria, filha legítima de Joam de Gouvea Galvam e de Perpetoa de Jezus, ambos deste lugar, e nascida de oito dias, neta paterna de Diogo de Gouvea, deste lugar de São Gião, e de Jacinta da Fonceca, de Oliveira do Hospital, materna de Bento Fernandes de Gouvea e de Maria de Jezus da Cunha, deste mesmo lugar. Foram padrinhos o capitão Manoel Freire de Figaredo e Nossa Senhora das Necessidades desta igreja, em que tocou Joze Joaquim; testemunhas Domingos de Gouvea e Joaquim de Gouvea. E para constar fiz este assento, dia, mês, era ut supra. O Cura Manoel Caetano de Abrantes. De [...] de Gouvea; de Joaquim + de Gouvea.",
+   "margem": "S. Gião. Maria, filha de Joam de Gouvea e Perpetoa de Jezus",
+   "seguro": "alta",
+   "aviso": "O nome da primeira testemunha, junto ao sinal, está tapado por uma mancha; no corpo do assento lê-se Domingos de Gouvea. O apelido do cura está abreviado na assinatura («Abr.es»), aqui desdobrado em Abrantes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58ebb61c6ef34caa83fdba447d0c3b06?isRepresentation=false&selectedFile=29780689&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1817,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Maria",
+    "Joze Lopes",
+    "Izabel Dias",
+    "Maria Simam",
+    "Maria de Brito",
+    "Francisco de Paula e Figaredo",
+    "Diogo de Gouvea",
+    "Bernardo Ferreira"
+   ],
+   "resumo": "Batismo de Maria, filha de Joze Lopes, da vila de Sandomil, e de Izabel Dias, de São Gião, a 6 de outubro de 1817.",
+   "texto": "Aos seis dias do mês de Outubro de mil oitocentos e dezassete anos, nesta igreja de São Julião, batizei solenemente a Maria, nascida de oito dias, filha legítima de Joze Lopes, da vila de Sandomil, e de Izabel Dias, deste lugar de São Gião, neta paterna de Joze Lopes e Maria Simam, ambos de Sandomil, neta materna de Manoel Dias [riscado] Ribeiro e de Maria de Brito, ambos deste povo de São Gião. Foram padrinhos Francisco de Paula e Figaredo e sua filha Dona Maria; testemunhas Diogo de Gouvea e Bernardo Ferreira. E para constar fiz este assento, dia, mês, era ut supra. O Cura Manoel Caetano de Abrantes. Diogo de Gouvea. De Bernardo + Ferreira.",
+   "margem": "S. Gião. Maria, filha de Joze Lopes e de Izabel Dias",
+   "seguro": "alta",
+   "aviso": "Entre «Dias» e «Ribeiro», no nome do avô materno, há uma palavra riscada que não se lê. O apelido do cura está abreviado na assinatura («Abr.es»), aqui desdobrado em Abrantes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58ebb61c6ef34caa83fdba447d0c3b06?isRepresentation=false&selectedFile=29780688&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1817,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Antonio",
+    "Joaquim Marques",
+    "Joaquina Galvoa",
+    "Francisco Marques",
+    "Anna de Gouvea",
+    "Antonio Galvam",
+    "Maria Jacinta",
+    "Domingos Marques",
+    "Eugenia Hanrriques"
+   ],
+   "resumo": "Batismo de Antonio, filho de Joaquim Marques, da Carvalha, e de Joaquina Galvoa, de São Gião, a 6 de outubro de 1817. O padrinho era tio da criança; a madrinha fez-se representar por procuração.",
+   "texto": "No dia seis de Outubro de mil oitocentos e dezassete anos, nesta igreja de São Gião, batizei solenemente a Antonio, filho legítimo de Joaquim Marques, da Carvalha, e Joaquina Galvoa, deste São Gião, e nascido de oito dias, neto paterno de Francisco Marques, da Carvalha, freguesia de Penalva, e de Anna de Gouvea, natural de São Paio do Codeso, materno de Antonio Galvam, deste lugar de São Gião, e Maria Jacinta, natural da Laigiosa. Foram padrinhos Domingos Marques, tio do batizando, e Eugenia Hanrriques, do lugar de São Paio, em cujo nome com procuração to[cou A]nna da Silva, mulher do mesmo padrinho; testemunhas abaixo assinadas. E para constar fiz este assento, dia, mês, era ut supra. O Cura Manoel Caetano de Abrantes. De Domingos + de Gouvea ferr.º [?]; de Luis + Madeira.",
+   "margem": "S. Gião. Antonio, filho de Joaquim Marques e Joaquina Galvoa",
+   "seguro": "média",
+   "aviso": "Uma mancha no fundo da página tapa parte das palavras «tocou Anna». A abreviatura a seguir ao nome da primeira testemunha («ferr.º») pode ser apelido ou ofício, como ferreiro. A Lajeosa está escrita «Laigiosa». O apelido do cura está abreviado na assinatura («Abr.es»), aqui desdobrado em Abrantes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58ebb61c6ef34caa83fdba447d0c3b06?isRepresentation=false&selectedFile=29780688&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1817,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Francisco",
+    "Manoel Alvares Madeira",
+    "Maria de Loureiro",
+    "Domingos Alvares Madeira",
+    "Guiumar Freire",
+    "Antonio de Loureiro",
+    "Thereza Caduca",
+    "Manoel Lopes Freire",
+    "Joaquina Freire",
+    "Manoel de Pina"
+   ],
+   "resumo": "Batismo de Francisco, filho de Manoel Alvares Madeira e de Maria de Loureiro, de São Gião, a 8 de outubro de 1817. O avô materno era de Tibaldinho, no bispado de Viseu.",
+   "texto": "Aos oito dias de Outubro de mil oitocentos e dezassete anos, nesta igreja de São Gião, batizei solenemente a Francisco, nascido de nove dias, filho legítimo de Manoel Alvares Madeira e de Maria de Loureiro, deste lugar, neto paterno de Domingos Alvares Madeira, de Penalva, e Guiumar Freire, deste lugar, materno de Antonio de Loureiro, natural de Tibaldinho, de além do Mondego, bispado de Viseu, e de Thereza Caduca, deste lugar de São Gião. Foram padrinhos Manoel Lopes Freire, assistente na Quinta da Cabreira, e sua filha Joaquina Freire; testemunhas o Reverendo Joze Lopes e Manoel de Pina, de Penalva. E para constar fiz este assento, dia, mês, era ut supra. O Cura Manoel Caetano de Abrantes. Manoel de Pina. Joze Lopes.",
+   "margem": "S. Gião. Francisco, filho de Manoel Alvares Madeira e Maria de Loureiro",
+   "seguro": "alta",
+   "aviso": "A primeira testemunha vem como «o R. J.e Lopes», aqui desdobrado em «Reverendo Joze». O apelido do cura está abreviado na assinatura («Abr.es»), aqui desdobrado em Abrantes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58ebb61c6ef34caa83fdba447d0c3b06?isRepresentation=false&selectedFile=29780688&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1817,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Maria",
+    "Manoel Joam",
+    "Josefa Mendes",
+    "Pedro Joam",
+    "Maria Lopes",
+    "Francisco Mendes",
+    "Thereza Gonsalves",
+    "Maria Mendes",
+    "Manoel Gracia"
+   ],
+   "resumo": "Batismo de Maria, filha de Manoel Joam, da Quinta da Corveira, e de Josefa Mendes, do Casal do Rei, a 9 de novembro de 1817.",
+   "texto": "No dia nove de Novembro de mil oitocentos e dezassete anos, nesta igreja de São Gião, batizei solenemente a Maria, nascida de dez dias, filha legítima de Manoel Joam, natural da Quinta da Corveira, desta freguesia de São Gião, e de Josefa Mendes, do Casal do Rei, freguesia da Vide, neta paterna de Pedro Joam, da Quinta da Corveira, e de Maria Lopes, do Praceiro, desta freguesia, neta materna de Francisco Mendes, da Carvalha, e de Thereza Gonsalves, do Formarigo, freguesia de Penalva. Foram padrinhos Manoel João, da Corveira, e Maria Mendes, do Formarigo; testemunhas Francisco Mendes e Manoel Gracia. E para constar fiz este assento, dia, mês, era ut supra. O Cura Manoel Caetano de Abrantes.",
+   "margem": "Quinta da Corveira. Maria, filha de Manoel Joam e de Josefa Mendes",
+   "seguro": "alta",
+   "aviso": "O padrinho, Manoel João da Corveira, tem o mesmo nome e lugar que o pai; o assento não explica se são a mesma pessoa. O apelido do cura está abreviado na assinatura («Abr.es»), aqui desdobrado em Abrantes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58ebb61c6ef34caa83fdba447d0c3b06?isRepresentation=false&selectedFile=29780687&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1817,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Maria",
+    "Francisco da Cunha",
+    "Maria Joaquina",
+    "Maria Josefa",
+    "Joam Mendes",
+    "Joaquina Maria",
+    "Joze Lopes dos Santos",
+    "Rita Mendes"
+   ],
+   "resumo": "Batismo de Maria, filha de Francisco da Cunha, de Penalva, e de Maria Joaquina, de Rio de Mel, a 9 de novembro de 1817. A madrinha era tia da criança.",
+   "texto": "Aos nove dias de Novembro de mil oitocentos e dezassete anos, nesta igreja de São Gião, batizei solenemente a Maria, nascida de nove dias, filha legítima de Francisco da Cunha, de Penalva, e de Joaquina, digo, de Maria Joaquina, de Rio de Mel, neta paterna de Francisco da Cunha e de Maria Josefa, ambos de Penalva, materna de Joam Mendes e Joaquina Maria, ambos de Rio de Mel, desta freguesia. Foram padrinhos Joze Lopes dos Santos e Rita Mendes, tia da batizanda. E para constar fiz este assento, dia, mês, era ut supra. O Cura Manoel Caetano de Abrantes. Testemunhas: de Manoel + Antonio; de Francisco + Coimbra.",
+   "margem": "Rio de Mel. Maria, filha de Francisco da Cunha e Maria Joaquina",
+   "seguro": "alta",
+   "aviso": "O pároco começou por escrever «Joaquina» e emendou para «Maria Joaquina». As testemunhas assinaram de cruz; antes do nome da primeira há um borrão. O «Santos» do padrinho está em parte coberto por uma rubrica. O apelido do cura está abreviado na assinatura («Abr.es»), aqui desdobrado em Abrantes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58ebb61c6ef34caa83fdba447d0c3b06?isRepresentation=false&selectedFile=29780687&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1817,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Rita",
+    "Pedro Gracia",
+    "Maria Gonsalves",
+    "Antonio Joam",
+    "Maria Gracia",
+    "Joze Lopes",
+    "Antonio Joze",
+    "Maria Mendes"
+   ],
+   "resumo": "Batismo de Rita, filha de Pedro Gracia, da Carvalha, e de Maria Gonsalves, do Praceiro, a 23 de novembro de 1817.",
+   "texto": "No dia vinte três de Novembro de mil oitocentos e dezassete anos, nesta igreja de São Gião, batizei solenemente a Rita, filha legítima de Pedro Gracia, natural da Carvalha, freguesia de Penalva, e de Maria Gonsalves, do Praceiro, freguesia de São Gião, neta paterna de Antonio Joam e de Maria Gracia, ambos da Carvalha, materna de Joze Lopes e de Maria Gonsalves, ambos do Praceiro. Foram padrinhos Antonio Joze e Maria Mendes, ambos do Praceiro. E para constar fiz este assento, dia, mês, era ut supra. O Cura Manoel Caetano de Abrantes. Testemunhas abaixo assinadas: de Manoel + João; de Damazo + Ribeiro.",
+   "margem": "Praceiro. Rita, filha de Pedro Gracia e de Maria Gonsalves",
+   "seguro": "alta",
+   "aviso": "O assento não diz a idade da criança. As testemunhas assinaram de cruz. O apelido do cura está abreviado na assinatura («Abr.es»), aqui desdobrado em Abrantes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58ebb61c6ef34caa83fdba447d0c3b06?isRepresentation=false&selectedFile=29780687&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1817,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Anna",
+    "Antonio da Costa",
+    "Rita Mendes",
+    "Paulo da Costa",
+    "Maria Francisca",
+    "Manoel Joam",
+    "Francisco de Paula de Figuaredo",
+    "Joze de Campos"
+   ],
+   "resumo": "Batismo de Anna, filha de Antonio da Costa, das Caldas, e de Rita Mendes, do Muro, a 23 de novembro de 1817.",
+   "texto": "Aos vinte três dias do mês de Novembro de mil oitocentos e dezassete anos, nesta igreja de São Gião, batizei solenemente a [riscado] Anna, filha legítima de Antonio da Costa, das Caldas, freguesia de Penalva, e de Rita Mendes, do Muro, desta freguesia de São Gião, e nascida de oito dias, neta paterna de Paulo da Costa, das Caldas, e de Maria Francisca, dos Murujaes [?], e ambos da mesma freguesia de Penalva, materna de Manoel Joam, da Quinta do Muro, e de Rita Mendes, do Praceiro, ambos desta freguesia de São Julião. Foram padrinhos Francisco de Paula de Figuaredo e sua filha Dona Anna Rita; testemunhas Joze de Campos e João Marques. E para constar fiz este assento, dia, era ut supra. O Cura Manoel Caetano de Abrantes.",
+   "margem": "Praceiro. Quinta do Muro. Anna, filha de Antonio da Costa. [Segue uma primeira nota riscada: Praceiro, Quinta [...] do Medro [?], [...]itta [?], filha de Antonio da Costa e Rita [?] Mendes]",
+   "seguro": "média",
+   "aviso": "O primeiro nome da criança está riscado e «Anna» foi escrito por cima; a nota da margem também foi refeita, e na versão riscada o nome parece acabar em «itta». «Caldas», na terra do pai, está escrito por cima de outra palavra. O lugar da avó paterna («Murujaes») é duvidoso. O apelido do cura está abreviado na assinatura («Abr.es»), aqui desdobrado em Abrantes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58ebb61c6ef34caa83fdba447d0c3b06?isRepresentation=false&selectedFile=29780687&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1817,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    8
+   ],
+   "pessoas": [
+    "Francisco",
+    "Francisco de Paula de Figaredo",
+    "Perpetoa Margarida de Abreu e Magalhens",
+    "Domingos Joze de Figaredo",
+    "Maria da Silva",
+    "Roque de Abreu Magalhens",
+    "Anna Mendes",
+    "Luis Bernardo Pinto de Mendonça e Figaredo",
+    "Manoel de Gouvea",
+    "Fellicia Angelica"
+   ],
+   "resumo": "Batismo de Francisco, filho de Francisco de Paula de Figaredo, de São Gião, e de Dona Perpetoa Margarida de Abreu e Magalhens, de Sandomil, a 26 de novembro de 1817. O avô paterno era doutor; os padrinhos fizeram-se representar por procuração.",
+   "texto": "No dia vinte seis de Novembro de mil oitocentos e dezassete anos, nesta igreja de São Gião, batizei solenemente a Francisco, nascido de oito dias, filho legítimo de Francisco de Paula de Figaredo, deste lugar de São Gião, e de Dona Perpetoa Margarida de Abreu e Magalhens, da vila de Sandomil, neto paterno do Doutor Domingos Joze de Figaredo, natural de Vila Meam, freguesia de Oliveira de Conde, [entrelinhado: e sua mulher Dona Josefa [?] Maria da Silva, natural deste lugar de São Gião,] materno de Roque de Abreu Magalhens e Anna Mendes, ambos de Sandomil. Foram padrinhos Luis Bernardo Pinto de Mendonça e Figaredo e sua filha Dona Anna Ritta Pinto de Arraes, natural da vila de Seia, em cujo nome e com procuração tocaram Manoel de Gouvea, tio do batizando, e sua cunhada Dona Fellicia Angelica. E para constar fiz este assento, dia, era ut supra. O Cura Manoel Caetano de Abrantes.",
+   "margem": "S. Gião. Francisco, filho de Francisco de Paula e Dona Perpetoa",
+   "seguro": "média",
+   "aviso": "A avó paterna foi acrescentada em letra muito miúda entre duas linhas: «Maria da Silva» lê-se, mas o primeiro nome, que parece Josefa, não é seguro. O apelido do cura está abreviado na assinatura («Abr.es»), aqui desdobrado em Abrantes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58ebb61c6ef34caa83fdba447d0c3b06?isRepresentation=false&selectedFile=29780685&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1817,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    8
+   ],
+   "pessoas": [
+    "Maria",
+    "Joze Lopes",
+    "Josefa da Crus",
+    "Pedro Joam",
+    "Maria Lopes",
+    "Antonio da Crus",
+    "Maria Jozefa",
+    "Manoel Gonçalves",
+    "Josefa Maria"
+   ],
+   "resumo": "Batismo de Maria, filha de Joze Lopes, da Quinta da Corveira, e de Josefa da Crus, de Alvoco das Várzeas, a 7 de dezembro de 1817.",
+   "texto": "Aos sete dias de Dezembro de mil oitocentos e dezassete anos, nesta igreja de São Julião, batizei solenemente a Maria, nascida de nove dias, filha legítima de Joze Lopes, da Quinta da Corveira, e de Josefa da Crus, do lugar de Alvoco de Várzias, neta paterna de Pedro Joam e de Maria Lopes, aquele de Rio de Mel e esta do Praceiro, materna de Antonio da Crus, do lugar de Alvoco de Várzias, e de Maria Jozefa, da Rapada, freguesia de Penalva. Foram padrinhos Manoel Gonçalves e Josefa Maria, ambos da Rapada, em cujo nome tocou com procuração Manoel Gonçalves; testemunhas Manoel de Gouvea e Manoel Joam. E para constar fiz este assento, dia, mês, era ut supra. O Cura Manoel Caetano de Abrantes.",
+   "margem": "Rio de Mel. Quinta da Corveira. Maria, filha de Joze Lopes e Josefa da Crus",
+   "seguro": "alta",
+   "aviso": "O assento dá Manoel Gonçalves como padrinho e também como quem tocou por procuração; fica como está escrito. O apelido do cura está abreviado na assinatura («Abr.es»), aqui desdobrado em Abrantes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58ebb61c6ef34caa83fdba447d0c3b06?isRepresentation=false&selectedFile=29780685&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1817,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    8
+   ],
+   "pessoas": [
+    "Anna",
+    "José Gracia",
+    "Rita de Gouvea",
+    "Simam Gracia",
+    "Maria da Crus",
+    "Manoel Caetano de Abrantes",
+    "Barbara Fernandes",
+    "Antonio da Silva",
+    "Ritta de Gouvea Gracia",
+    "Antonio Freire"
+   ],
+   "resumo": "Batismo de Anna, filha de José Gracia e de Rita de Gouvea, de São Gião, a 16 de dezembro de 1817. O padrinho foi Santo Antonio.",
+   "texto": "No dia dezasseis de Dezembro de mil oitocentos e dezassete anos, nesta igreja de São Gião, batizei solenemente a Anna, nascida de dez dias, filha legítima de José Gracia e de Rita de Gouvea, ambos deste lugar, neta paterna de Simam Gracia, da vila da Vide, e de Maria da Crus, deste São Gião, materna de Manoel Caetano de Abrantes e Barbara Fernandes, deste lugar. Foram padrinhos Santo Antonio, com cuja prenda tocou Antonio da Silva, e Ritta de Gouvea Gracia. E para constar fiz este assento, dia, era ut supra. Testemunhas Antonio Freire, moço, e o Reverendo Joze Lopes. O Cura Manoel Caetano de Abrantes.",
+   "margem": "S. Gião. Anna, filha de Joze Gracia e de Rita de Gouvea",
+   "seguro": "alta",
+   "aviso": "O apelido do cura está abreviado na assinatura («Abr.es»), aqui desdobrado em Abrantes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58ebb61c6ef34caa83fdba447d0c3b06?isRepresentation=false&selectedFile=29780685&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

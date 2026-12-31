@@ -1,0 +1,440 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Penhascoso, 1858–1859",
+  "freguesia": "Penhascoso",
+  "concelho": "Mação",
+  "distrito": "Santarém",
+  "tipo": "casamento",
+  "anos": [
+   1858,
+   1859
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADSTR/PRQ/PMAC08/002/0002",
+  "docId": "ca5b0242ad9242c2b70a061753fa04a1",
+  "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1858,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    3
+   ],
+   "pessoas": [
+    "João Lopes",
+    "Luiza Marques",
+    "Marcelina Lopes",
+    "Manoel Laurinho",
+    "Jeronimo Rozeiro de Figueiredo",
+    "João dos Reis",
+    "Francisco"
+   ],
+   "resumo": "João Lopes casou com Marcelina Lopes, viúva de Manoel Laurinho (nome duvidoso), a 11 de Janeiro de 1858, na capela do Senhor Jesus dos Aflitos do Casal da Serra. Foram dispensados do parentesco.",
+   "texto": "Aos onze dias do mês de Janeiro do ano de mil e oitocentos e cinquenta e oito, na Capela do Senhor Jesus dos Aflitos do Casal da Serra, desta freguesia de Nossa Senhora do Pranto da Aldeia do Panascozo, do Arciprestado de Abrantes, Bispado de Castelo Branco = na minha presença, de uma grande parte do povo, e das testemunhas abaixo assinadas, depois de se terem corrido os banhos, e observado tudo o que manda o Direito Canónico, Civil, e Ritual Romano, e tendo os Impetrantes alcançado despacho do Reverendo Arcipreste de Abrantes para o Pároco desta freguesia do Panascozo os poder casar na sobredita Capela = Se receberam à face da Igreja João Lopes, filho de João Lopes, e de Luiza Marques, e Marcelina Lopes, Viúva de Manoel Laurinho [?], todos do Casal da Serra desta freguesia = tendo sido primeiramente dispensados com causa [?] [...] segundo grau de Afinidade, e do quarto grau de Consanguinidade [?], e para constar fiz este termo que assino — dia, mês, e ano ut supra. O Pároco Jeronimo Rozeiro de Figueiredo. João dos Reis. Francisco [sinal de cruz] Lopes.",
+   "margem": "Serra — João Lopes, Marcelina Lopes",
+   "seguro": "média",
+   "aviso": "Uma mancha escura cobre o fim de várias linhas do lado direito: não se lê o que vem entre «dispensados com causa» e «segundo grau», e «Consanguinidade» lê-se só em parte. É o primeiro assento do livro, por baixo do termo de rubrica. O apelido «Laurinho» também pode ser «Lourinho»: a segunda letra não é clara.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false&selectedFile=49940435&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1858,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Luis Lourenço dos Reis",
+    "João Lourenço dos Reis",
+    "Tereza Maria",
+    "Anna Delgada",
+    "Manoel Mendes Aleixo",
+    "Maria Gertrudes Delgada",
+    "Jeronimo Rozeiro de Figueiredo",
+    "Francisco Gomes"
+   ],
+   "resumo": "Luis Lourenço dos Reis, da Aldeia de São Silvestre da Abeboreira, casou com Anna Delgada, do Panascozo, a 18 de Janeiro de 1858, com dispensa de quarto grau de parentesco.",
+   "texto": "Aos dezoito dias do mês de Janeiro do ano de mil e oitocentos e cinquenta e oito, nesta Matriz Igreja de Nossa Senhora do Pranto da Aldeia do Panascozo, Arciprestado de Abrantes, Bispado de Castelo Branco, se receberam por palavras do presente, na minha presença, das testemunhas abaixo assinadas, e de uma grande parte do povo Luis Lourenço dos Reis, filho de João Lourenço dos Reis, e de Tereza Maria, da Aldeia de São Silvestre da Abeboreira, e Anna Delgada, filha de Manoel Mendes Aleixo, e de Maria Gertrudes Delgada, desta Aldeia do Panascozo, depois de se terem corrido os banhos, e observado tudo o que manda o Ritual Romano, Direito Canónico, e Civil, tendo sido dispensados em quarto grau de Consanguinidade, e para constar fiz este termo que assino, dia, mês, e ano, ut supra. O Pároco Jeronimo Rozeiro de Figueiredo. Francisco Gomes. Luis [sinal de cruz] Marques Paullo.",
+   "margem": "Panascozo — Luis Lourenço dos Reis, Anna Delgada",
+   "seguro": "alta",
+   "aviso": "O nome do pai do noivo está escrito «Jaoó»: lê-se João. A testemunha Luis Marques Paullo assinou de cruz. O lugar está escrito «Abeboreira» ou «Abebareira».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false&selectedFile=49940434&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1858,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Manoel Cardozo",
+    "João Fernandes Cardozo",
+    "Luiza Maria",
+    "Florinda Suzana da Crus",
+    "Manoel Custodio da Matta",
+    "Maria Suzana",
+    "Jeronimo Rozeiro de Figueiredo"
+   ],
+   "resumo": "Manoel Cardozo, natural da freguesia de Santa Ana do Priorado do Crato e residente no Panascozo, casou com Florinda Suzana da Crus a 3 de Fevereiro de 1858.",
+   "texto": "Aos três dias do mês de Fevereiro do ano de mil e oitocentos e cinquenta e oito, nesta Paroquial Igreja de Nossa Senhora do Pranto da Aldeia do Panascozo, do Concelho de Abrantes, Bispado de Castelo Branco: na minha presença, de uma grande parte do povo, e das testemunhas abaixo assinadas, tendo-se observado tudo o que manda o Direito Canónico, Civil, e Ritual Romano, se receberam à face da Igreja por palavras por palavras do presente Manoel Cardozo, filho legítimo de João Fernandes Cardozo, e de Luiza Maria, natural da freguesia de Santa Ana do Priorado do Crato, residente nesta freguesia do Panascozo, com Florinda Suzana da Crus, filha legítima de Manoel Custodio da Matta, e de Maria Suzana, desta freguesia, tendo os Nubentes apresentado os documentos necessários, e licença dos seus superiores, segundo o direito, e estilo desta Diocese, e para constar fiz este termo que assino, dia, mês, e ano ut supra. O Pároco — Jeronimo Rozeiro de Figueiredo. O Padre João Pereira Godinho. Manoel [sinal de cruz] Ferreira Matias.",
+   "margem": "Panascozo — Manoel Cardozo, Florinda Suzana da Crus",
+   "seguro": "alta",
+   "aviso": "«por palavras» está repetido no original. A assinatura do padre que foi testemunha está muito abreviada («P.e João Pr.a G.do»), aqui desdobrada em João Pereira Godinho.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false&selectedFile=49940434&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1858,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Manoel Marques Parente",
+    "Anna Casquilha",
+    "Catarina Lopes",
+    "Manoel Maia",
+    "Tereza Lopes",
+    "Jeronimo Rozeiro de Figueiredo"
+   ],
+   "resumo": "Manoel Marques Parente casou com Catarina Lopes, do Casal da Ortiga, a 26 de Março de 1858.",
+   "texto": "Aos vinte e seis dias do mês de Março do ano de mil e oitocentos e cinquenta e oito, nesta Matriz Igreja de Nossa Senhora do Pranto da Aldeia do Panascozo, do Concelho de Abrantes, Bispado de Castelo Branco: se receberam à face da Igreja por palavras do presente, na minha presença, e de uma grande parte do povo, e das testemunhas abaixo assinadas, depois de corridos os banhos, tendo-se observado tudo o que manda o Concílio Tridentino e Constituições deste Bispado, e sem impedimento algum = Manoel Marques Parente, filho de Manoel Marques Parente, e de Anna Casquilha, com Catarina Lopes, filha de Manoel Maia, e de Tereza Lopes, do Casal da Ortiga desta freguesia, e para constar fiz este termo que assino. O Pároco Jeronimo Rozeiro de Figueiredo. Manoel [sinal de cruz] de Oliveira Casquilho. Manoel [sinal de cruz] Alves Lauro.",
+   "margem": "Ortiga — Manoel Marques Parente = Catarina Lopes",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false&selectedFile=49940434&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1858,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Antonio Martins",
+    "Manoel Serra",
+    "Maria Joaquina",
+    "Rozaria de Oliveira",
+    "Manoel Aparicio",
+    "Maria Thereza",
+    "Jeronimo Rozeiro de Figueiredo"
+   ],
+   "resumo": "Antonio Martins casou com Rozaria de Oliveira, ambos do Casal da Barbapouca, a 28 de Abril de 1858, com dispensa de terceiro grau de parentesco.",
+   "texto": "Aos vinte e oito dias do mês de Abril do ano de mil e oitocentos e cinquenta e oito, nesta Igreja Matriz de Nossa Senhora do Pranto da Aldeia do Panascozo, do Concelho de Abrantes, Bispado de Castelo Branco: se receberam por palavras do presente, na minha presença, das testemunhas abaixo assinadas, e de uma grande do povo Antonio Martins, filho de Manoel Serra, e de Maria Joaquina, com Rozaria de Oliveira, filha de Manoel Aparicio, e de Maria Thereza, todos do Casal da Barbapouca desta freguesia, tendo-se observado tudo o que manda o Ritual Romano, Direito Canónico, e Civil, sendo primeiramente dispensados em terceiro grau de Consanguinidade, e para constar fiz este termo que assino, dia, mês e ano ut supra. O Cura Jeronimo Rozeiro de Figueiredo. Ignacio [sinal de cruz] Martins. Manoel [sinal de cruz] Marques.",
+   "margem": "Casal da Barbapouca — Antonio Martins, Rozaria de Oliveira",
+   "seguro": "média",
+   "aviso": "No original falta a palavra «parte» em «uma grande do povo». Uma mancha cobre o começo das primeiras linhas, junto ao dia.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false&selectedFile=49940434&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1858,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Manoel Marques",
+    "Antonio Marques",
+    "Tereza de Oliveira",
+    "Marçalina",
+    "Antonio de Oliveira",
+    "Luiza Marques",
+    "Jeronimo Rozeiro de Figueiredo"
+   ],
+   "resumo": "Manoel Marques, do Casal da Barba Pouca, casou com Marçalina Marques, do Casal do Monte Penedo, a 6 de Maio de 1858.",
+   "texto": "Aos seis dias do mês de Maio do ano de mil e oitocentos e cinquenta e oito, nesta Paroquial Igreja de Nossa Senhora do Pranto da Aldeia do Panascozo, Arciprestado de Abrantes, e Bispado de Castelo Branco, se receberam à face da Igreja na minha presença, das testemunhas abaixo assinadas, e de uma grande parte do povo, e por palavras do presente = Manoel Marques, filho de Antonio Marques, e de Tereza de Oliveira, do Casal da Barba Pouca, com Marçalina filha digo Marques, filha de Antonio de Oliveira, e de Luiza Marques, do Casal do Monte Penedo, todos desta freguesia de Nossa Senhora do Pranto da Aldeia do Panascozo, Arciprestado de Abrantes, Bispado de Castelo Branco, tendo-se observado tudo o que manda o Ritual Romano, Direito Canónico, e Civil, e para constar me assino. O Pároco — Jeronimo Rozeiro de Figueiredo. Ignacio [sinal de cruz] Martins. Manoel [sinal de cruz] de Mattos Godinho.",
+   "margem": "Casal da Barba Pouca — Manoel Marques, Marçalina Marques",
+   "seguro": "alta",
+   "aviso": "O padre escreveu «Marçalina filha» e emendou logo a seguir: «digo Marques». No canto superior direito, a rubrica de quem numerou o livro toca o fim das primeiras linhas.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false&selectedFile=49940433&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1858,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Manoel Marques",
+    "Delfina de Mattos",
+    "Thomazia Marques",
+    "Antonio da Abeboreira",
+    "Luiza Marques",
+    "Jeronimo Rozeiro de Figueiredo"
+   ],
+   "resumo": "Manoel Marques, viúvo de Delfina de Mattos, do Casal da Ortiga, casou com Thomazia Marques, do Panascozo, a 12 de Maio de 1858.",
+   "texto": "Aos doze dias do mês de Maio do ano de mil e oitocentos e cinquenta e oito, na Matriz Igreja de Nossa Senhora do Pranto da Aldeia do Panascozo, do Arciprestado de Abrantes, Bispado de Castelo Branco = tendo-se observado tudo o que manda o Ritual Romano, Civil, e Direito Canónico, na minha presença, de uma grande parte do povo, e das testemunhas abaixo assinadas, e por palavras do presente = se receberam à face da Igreja Manoel Marques, Viúvo de Delfina de Mattos, do Casal da Ortiga, e Thomazia Marques, filha de Antonio da Abeboreira, e de Luiza Marques, desta Aldeia do Panascozo, e para constar fiz este termo que assino. O Cura Jeronimo Rozeiro de Figueiredo. Francisco [sinal de cruz] Marques Faustino. Francisco [sinal de cruz] dos Santos.",
+   "margem": "Ortiga — Manoel Marques, Thomazia Marques",
+   "seguro": "alta",
+   "aviso": "«da Abeboreira», no nome do pai da noiva, tanto pode ser apelido como a terra de onde era.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false&selectedFile=49940433&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1858,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Domingos Gaspar",
+    "João Gaspar",
+    "Anna Maria",
+    "Maria Clara",
+    "Luis Salgado",
+    "Antonio Gaspar",
+    "Manoel Gaspar",
+    "Jeronimo Rozeiro de Figueiredo"
+   ],
+   "resumo": "Domingos Gaspar casou com Maria Clara, viúva de Luis Salgado, ambos do Casal da Serra, a 27 de Maio de 1858, com dispensa de terceiro grau. Foram testemunhas dois irmãos do noivo.",
+   "texto": "Aos vinte e sete dias do mês de Maio do ano de mil e oitocentos e cinquenta e oito, tendo-se observado tudo o que manda o Ritual Romano, Civil, e Direito Canónico, na Igreja de Nossa Senhora do Pranto da Aldeia do Panascozo, do Arciprestado de Abrantes, Bispado de Castelo Branco, se receberam por palavras do presente à face da Igreja, na minha presença, e de uma grande parte do povo, tendo sido dispensados em terceiro grau de Consanguinidade, Domingos Gaspar, filho de João Gaspar, e de Anna Maria, com Maria Clara, Viúva de Luis Salgado, todos do Casal da Serra; foram testemunhas Antonio Gaspar, e Manoel Gaspar, ambos do Casal da Serra, e Irmãos do Nubente, e para constar faço este termo que assino. O Pároco Jeronimo Rozeiro de Figueiredo. Antonio [sinal de cruz] Gaspar. Manoel [sinal de cruz] Gaspar.",
+   "margem": "Serra — Domingos Gaspar, Maria Clara",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false&selectedFile=49940433&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1858,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "João da Izabel",
+    "Maria de Mattos",
+    "Catarina Maria",
+    "Antonio Mathias",
+    "Maria Marques",
+    "Ambrozio de Mattos",
+    "João Mathias",
+    "Jeronimo Rozeiro de Figueiredo"
+   ],
+   "resumo": "João da Izabel, viúvo de Maria de Mattos, casou com Catarina Maria, ambos do Casal da Ortiga, a 27 de Outubro de 1858, com dispensa de parentesco.",
+   "texto": "Aos vinte e sete dias do mês de Outubro do ano de mil e oitocentos e cinquenta e oito, nesta Matriz Igreja de Nossa Senhora do Pranto do Arciprestado de Abrantes, Bispado de Castelo Branco, na minha presença, e de uma grande parte do povo, e das testemunhas abaixo assinadas = tendo-se observado tudo o que manda o Ritual Romano, Civil, e Direito Canónico, se receberam por palavras do presente à face da Igreja João da Izabel, Viúvo de Maria de Mattos, e Catarina Maria, filha de Antonio Mathias, e de Maria Marques, todos naturais do Casal da Ortiga desta freguesia de Nossa Senhora do Pranto da Aldeia do Panascozo, tendo sido dispensados em terceiro grau de Sanguinidade dobrado, e em quarto de afinidade: foram testemunhas Ambrozio de Mattos, e João Mathias, ambos do Casal da Ortiga, que se assinaram com o seu sinal de Cruz de que usam, e para constar fiz este termo que assino. O Pároco — Jeronimo Rozeiro de Figueiredo. Ambrozio [sinal de cruz] de Mattos. João [sinal de cruz] Mathias.",
+   "margem": "Ortiga — João da Izabel, Catarina Maria",
+   "seguro": "alta",
+   "aviso": "O original diz «Sanguinidade», e não «Consanguinidade». Manchas escuras à direita dificultam o fim das primeiras linhas.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false&selectedFile=49940433&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1859,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Francisco Caetano",
+    "João Caetano",
+    "Anna Maria",
+    "Anna Joaquina da Trindade",
+    "Manoel Ignacio",
+    "Joanna Maria da Trindade",
+    "Augusto Maria dos Santos",
+    "Joze Rodrigues",
+    "Jeronimo Rozeiro de Figueiredo"
+   ],
+   "resumo": "Francisco Caetano casou com Anna Joaquina da Trindade, ambos da Aldeia do Panascozo, a 5 de Janeiro de 1859.",
+   "texto": "Aos cinco dias do mês de Janeiro do ano de mil e oitocentos e cinquenta e nove, nesta Matriz Igreja de Nossa Senhora do Pranto da Aldeia do Panascozo, do Arciprestado de Abrantes, Bispado de Castelo Branco; na minha presença, das testemunhas abaixo assinadas, e de uma grande parte do povo, se receberam por palavras do presente Francisco Caetano, filho de João Caetano, e de Anna Maria, com Anna Joaquina da Trindade, filha de Manoel Ignacio, e de Joanna Maria da Trindade, todos desta Aldeia do Panascozo = foram recebidos à face da Igreja, tendo-se observado tudo o que manda o Ritual Romano, Civil, e Direito Canónico. Servindo de testemunhas Augusto Maria dos Santos, e Joze Rodrigues, ambos desta Aldeia do Panascozo, e para constar fiz este termo que assino, dia, mês, e ano ut supra. O Pároco — Jeronimo Rozeiro de Figueiredo. Augusto Maria dos Santos. Joze [sinal de cruz] Rodrigues.",
+   "margem": "Panascozo — Francisco Caetano, Anna Joaquina",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false&selectedFile=49940432&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1859,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Theodoro Marques Alexandre",
+    "Joze Marques Alexandre",
+    "Catarina Faustina",
+    "Delfina Quitaninha",
+    "Manoel Lopes do Ouro",
+    "Maria Quitaninha",
+    "Jeronimo Rozeiro de Figueiredo"
+   ],
+   "resumo": "Theodoro Marques Alexandre casou com Delfina Quitaninha, ambos do Panascozo, a 12 de Janeiro de 1859, com dispensa de quarto grau dobrado de parentesco.",
+   "texto": "Aos doze dias do mês de Janeiro do ano de mil e oitocentos e cinquenta e nove, nesta Igreja Paroquial de Nossa Senhora do Pranto da Aldeia do Panascozo, do Concelho de Abrantes, Bispado de Castelo Branco, depois de se ter observado tudo o que manda o Ritual Romano, Civil, e Direito Canónico, se receberam à face da Igreja, e por palavras do presente, na minha presença, das testemunhas abaixo assinadas, e de uma grande parte do povo Theodoro Marques Alexandre, filho de Joze Marques Alexandre, e de Catarina Faustina, com Delfina Quitaninha, filha de Manoel Lopes do Ouro [?], e de Maria Quitaninha, todos desta Aldeia do Panascozo; foram dispensados em quarto grau de Consanguinidade dobrado por dois troncos, e para constar fiz este termo que assino, dia, mês, e ano ut supra. O Cura Jeronimo Rozeiro de Figueiredo. Francisco Antunes [?]. Vicente [sinal de cruz] Alexandre.",
+   "margem": "Panascozo — Theodoro Marques Alexandre, Delfina Quitaninha",
+   "seguro": "média",
+   "aviso": "O nome que segue «Manoel Lopes do», no pai da noiva, leva um sinal de abreviatura e é duvidoso. A assinatura da primeira testemunha, Francisco Antunes, também é duvidosa.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false&selectedFile=49940432&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1859,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Francisco dos Santos Godinho",
+    "Antonio dos Santos",
+    "Catarina Suzana da Crus",
+    "Maria Marçalina",
+    "Lourenço Marques",
+    "João Pereira Godinho",
+    "Francisco Gomes",
+    "Jeronimo Rozeiro de Figueiredo"
+   ],
+   "resumo": "Francisco dos Santos Godinho casou com Maria Marçalina, ambos do Panascozo, a 17 de Janeiro de 1859.",
+   "texto": "Aos dezassete dias do mês de Janeiro do ano de mil e oitocentos e cinquenta e nove, nesta Igreja Matriz de Nossa Senhora do Pranto da Aldeia do Panascozo, do Arciprestado de Abrantes, Bispado de Castelo Branco, depois de se terem corrido os banhos, e observado tudo o que manda o Ritual Romano, Civil, e Direito Canónico, à face da Igreja, na minha presença, e de uma grande do povo, e das testemunhas o Reverendo João Pereira Godinho e Francisco Gomes = se receberam por marido, e mulher Francisco dos Santos Godinho, filho de Antonio dos Santos, e de Catarina Suzana da Crus = e Maria Marçalina, filha de Lourenço Marques, e de Maria Marçalina, todos desta Aldeia do Panascozo, e para constar me assino. O Cura Jeronimo Rozeiro de Figueiredo. O Padre João Pereira Godinho. Francisco Gomes.",
+   "margem": "Panascozo — Francisco dos Santos Godinho, Maria Marçalina",
+   "seguro": "alta",
+   "aviso": "No original falta a palavra «parte» em «uma grande do povo». Mãe e filha têm o mesmo nome.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false&selectedFile=49940432&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1859,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Manoel de Mattos Ambrozio",
+    "Ambrozio de Mattos",
+    "Felicia de Mattos",
+    "Ilena de Mattos",
+    "Francisco Lopes",
+    "Maria de Mattos",
+    "Jeronimo Rozeiro de Figueiredo"
+   ],
+   "resumo": "Manoel de Mattos Ambrozio casou com Ilena de Mattos, ambos do Casal da Ortiga, a 24 de Janeiro de 1859, com dispensa de parentesco.",
+   "texto": "Aos vinte e quatro dias do mês de Janeiro do ano de mil e oitocentos e cinquenta e nove, nesta Matriz Igreja de Nossa Senhora do Pranto da Aldeia do Panascozo, do Concelho de Abrantes, Bispado de Castelo Branco, tendo-se observado tudo o que manda o Ritual Romano, Civil, e Direito Canónico, à face da Igreja, na minha presença, das testemunhas abaixo assinadas, e de uma grande parte do povo, se receberam por palavras do presente, Manoel de Mattos Ambrozio, filho de Ambrozio de Mattos, e de Felicia de Mattos, = e Ilena de Mattos, filha de Francisco Lopes, e de Maria de Mattos, todos do Casal da Ortiga desta freguesia; foram dispensados em terceiro grau de Consanguinidade, com quarto de afinidade, e para constar fiz este termo que assino. O Cura Jeronimo Rozeiro de Figueiredo. João Lopes Torres. Manoel [sinal de cruz] Fernandes.",
+   "margem": "Ortiga — Manoel de Mattos Ambrozio, Ilena de Mattos",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false&selectedFile=49940432&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1859,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "Antonio Thomas",
+    "Francisco Thomas",
+    "Anna de Oliveira",
+    "Maria Joaquina",
+    "Manoel Lourenço Só",
+    "Anna Joaquina",
+    "Antonio Serra",
+    "João Lourenço Só",
+    "Jeronimo Rozeiro de Figueiredo"
+   ],
+   "resumo": "Antonio Thomas casou com Maria Joaquina, ambos do Panascozo, a 21 de Fevereiro de 1859.",
+   "texto": "Aos vinte e um dias do mês de Fevereiro do ano de mil e oitocentos e cinquenta e nove, nesta Paroquial Igreja de Nossa Senhora do Pranto da Aldeia do Panascozo, do Arciprestado de Abrantes, Bispado de Castelo Branco, depois de se ter observado tudo o que manda o Ritual Romano, Civil, e Direito Canónico, se receberam por marido, e mulher à face da Igreja, e por palavras do presente, na minha presença, e das testemunhas abaixo assinadas, Antonio Serra, e João Lourenço Só, e de uma grande parte do povo, se receberam Antonio Thomas, filho de Francisco Thomas, e de Anna de Oliveira, e Maria Joaquina, filha de Manoel Lourenço Só, e de Anna Joaquina, todos desta Aldeia do Panascozo, do termo de Abrantes, Bispado de Castelo Branco, e para constar fiz este termo que assino, dia, mês, e ano ut supra. O Pároco — Jeronimo Rozeiro de Figueiredo. Antonio [sinal de cruz] Serra. João [sinal de cruz] Lourenço Só.",
+   "margem": "Panascozo — Antonio Thomas, Maria Joaquina",
+   "seguro": "alta",
+   "aviso": "«se receberam» está escrito duas vezes no original.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false&selectedFile=49940431&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1859,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "João dos Santos Godinho",
+    "Antonio dos Santos",
+    "Catarina da Crus",
+    "Thomazia da Crus",
+    "Manoel Marques",
+    "Jeronimo Rozeiro de Figueiredo"
+   ],
+   "resumo": "João dos Santos Godinho casou com Thomazia da Crus, viúva de Manoel Marques, a 3 de Março de 1859, com dispensa de segundo grau dobrado de parentesco.",
+   "texto": "Aos três dias do mês de Março do ano de mil e oitocentos e cinquenta e nove, nesta Igreja Matriz da Aldeia do Panascozo, do Concelho de Abrantes, Bispado de Castelo Branco, tendo-se observado tudo o que manda o Ritual Romano, Civil, e Direito Canónico, se receberam por palavras do presente à face da Igreja na minha presença, e das testemunhas abaixo assinadas, e de uma grande parte do povo João dos Santos Godinho, filho de Antonio dos Santos, e de Catarina da Crus, com Thomazia da Crus, Viúva de Manoel Marques, todos desta freguesia de Nossa Senhora do Pranto da Aldeia do Panascozo, tendo sido dispensados em segundo grau de Consanguinidade dobrado, e para constar fiz este termo que assino, dia, mês, e ano ut supra. O Pároco — Jeronimo Rozeiro de Figueiredo. Antonio [sinal de cruz] de Mattos Branco. João [sinal de cruz] da Costa.",
+   "margem": "Ribeira — João dos Santos Godinho, Thomazia da Crus",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false&selectedFile=49940431&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1859,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "Manoel Dias de Oliveira",
+    "João Dias",
+    "Catarina de Oliveira",
+    "Marçalina de Oliveira",
+    "Joze Pereira Reis",
+    "Maria de Oliveira",
+    "Jeronimo Rozeiro de Figueiredo"
+   ],
+   "resumo": "Manoel Dias de Oliveira, da Ribeira do Fernando, freguesia de Alvega, casou com Marçalina de Oliveira a 23 de Maio de 1859.",
+   "texto": "Aos vinte e três dias do mês de Maio do ano de mil e oitocentos e cinquenta e nove, na Igreja Paroquial de Nossa Senhora do Pranto da Aldeia do Panascozo, do Concelho de Abrantes, do Bispado de Castelo Branco; se receberam à face da Igreja por palavras do presente, na minha presença, e de uma grande parte do povo, e das testemunhas abaixo assinadas Manoel Dias de Oliveira, filho de João Dias, e de Catarina de Oliveira, da Ribeira do Fernando, da Freguesia de Alvega, e Marçalina de Oliveira, filha de Joze Pereira Reis, e de Maria de Oliveira, moradores no Casal da Barbapouca desta freguesia do Panascozo, depois de se ter observado tudo o que o Ritual Romano, Civil, e Direito Canónico, e para constar fiz este termo que assino, dia, mês, e ano ut supra. O Cura Jeronimo Rozeiro de Figueiredo. Joze [sinal de cruz] de Oliveira. Barbarino [sinal de cruz] dos Santos.",
+   "margem": "Monte Penedo — Manoel Dias de Oliveira, Marçalina de Oliveira",
+   "seguro": "alta",
+   "aviso": "No original falta o verbo em «tudo o que o Ritual Romano». À margem está «Monte Penedo», mas o texto diz que os pais da noiva moravam no Casal da Barbapouca.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ca5b0242ad9242c2b70a061753fa04a1?isRepresentation=false&selectedFile=49940431&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

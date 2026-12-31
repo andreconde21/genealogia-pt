@@ -1,0 +1,386 @@
+{
+ "livro": {
+  "titulo": "Testamentos de Bárrio, 1744–1787",
+  "freguesia": "Bárrio",
+  "concelho": "Ponte de Lima",
+  "distrito": "Viana do Castelo",
+  "tipo": "testamento",
+  "anos": [
+   1744,
+   1787
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVCT/PRQ/PPTL06/004/00001",
+  "docId": "8bac9b56199645d19ffed86f2fd6901d",
+  "url": "https://digitarq.arquivos.pt/fileViewer/8bac9b56199645d19ffed86f2fd6901d?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1744,
+   "tipo": "testamento",
+   "numero": "",
+   "imagens": [
+    3,
+    4
+   ],
+   "pessoas": [
+    "Merenciana",
+    "Manoel Gonçalves",
+    "Manoel Antunes",
+    "Felippa",
+    "Antonio da Motta",
+    "Joam Pereyra"
+   ],
+   "resumo": "Resumo do testamento de Merenciana, solteira, do lugar dos Outeiros, feito de mão comum com a irmã Maria. Morreu a 7 de janeiro de 1744.",
+   "texto": "Merenciana, solteira, e sua irmã Maria fizeram testamento de mão comua, como abaixo se segue o que é pio. Merenciana, solteira, do lugar dos Outeiros, desta freguesia de São Miguel do Bárrio, termo de Ponte do Lima, comarca de Valença, filha de Manoel Gonçalves, faleceu em os sete dias do mês de Janeiro de mil sete centos e quarenta e quatro anos. Fez testamento, deixou três ofícios de doze padres e quarenta missas por sua alma e dez por seus Pais e uma missa no altar privilegiado de Santo Antonio de Ponte do Lima e uma missa cantada no altar do Senhor da freguesia. Testamenteiro Manoel Antunes, da mesma, a quem deixou os bens que sobrassem e a sua prima Felippa. O testamento fez Antonio da Motta, freguesia da Labruja, esmola das missas sessenta [?] réis cada uma, e não se continha mais no [...] testamento que fosse pio, dia, mês ut su[pra]. O Abade Joam Pereyra.",
+   "margem": "Testamento de Merenciana, solteira, dos Outeiros",
+   "seguro": "média",
+   "aviso": "É o primeiro testamento do livro. A última linha da página está gasta e o fim das primeiras linhas da página seguinte está comido por uma mancha de água.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8bac9b56199645d19ffed86f2fd6901d?isRepresentation=false&selectedFile=85099133&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1744,
+   "tipo": "testamento",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Marinha Vás",
+    "Maria",
+    "Benta",
+    "Manoel Rodrigues Lima",
+    "Paschoal Nogueyra Lima",
+    "Joam Pereyra"
+   ],
+   "resumo": "Resumo do testamento de Marinha Vás, viúva, do lugar da Froja, freguesia do Bárrio, que morreu a 20 de abril de 1744.",
+   "texto": "Marinha Vás, viúva de Manoel Gon[...], do lugar da Froja, desta freguesia [de São] Miguel do Bárrio, faleceu [da vida pre]sente em os vinte dias do mês de Abril do [ano] de mil sete centos e quarenta e quatro anos. Fez testamento, cujas verbas são as seguintes: deixou que seu corpo fosse amortalhado em túnica de Santo Antonio; deixou três ofícios [de] quinze Padres cada um; deixou por sua alma vinte missas; pela alma de seu marido dez [?], mais uma missa ao Anjo da sua guarda; deixou mais a suas filhas Maria e Benta, pagas as dívidas e feito o seu bem d'alma, cabendo em terço, as suas leiras da veiga e a leira do Pereyrinho [?]; herdeiros são seus filhos. O testamento fez o Padre Manoel Rodrigues Lima, e é testamenteiro, e o Padre Paschoal Nogueyra Lima, ambos desta freguesia do Bárrio, e não se continha mais no dito testamento que fosse pio, dia, mês, era ut supra. O Abade Joam Pereyra.",
+   "margem": "Testamento de Marinha Vás, viúva, da Froja, freguesia do Bárrio",
+   "seguro": "média",
+   "aviso": "Uma mancha de água comeu o fim das primeiras linhas: o apelido do marido só se lê até «Gon» e o que está entre parênteses retos quase não se vê. A palavra «Miguel» está escrita duas vezes, a primeira riscada. Por baixo do testamento há um visto de visitação de 9 de maio de 1744.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8bac9b56199645d19ffed86f2fd6901d?isRepresentation=false&selectedFile=85099136&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1745,
+   "tipo": "testamento",
+   "numero": "",
+   "imagens": [
+    4,
+    5
+   ],
+   "pessoas": [
+    "Joam Esteves",
+    "Andreza Esteves",
+    "Thereza",
+    "Maria",
+    "Manoel Francisco",
+    "Jacinto Gonçalves",
+    "Joam Pereyra"
+   ],
+   "resumo": "Resumo do testamento de Joam Esteves, viúvo, do lugar da Fontinha, que morreu a 11 de novembro de 1745. Deixa o seu lugar à filha Thereza.",
+   "texto": "Joam Esteves, viúvo, Piqueno, do lugar da Fontinha, desta freguesia de São Miguel do Bárrio, faleceu da vida presente em os onze dias do mês de Novembro do ano de mil sete centos e quarenta e cinco anos. Fez testamento, cujas verbas são as seguintes: que seu corpo fosse envolto em túnica de Santo Antonio; deixou por sua alma dez missas e mais deixou por alma de seu Pai dez missas; mais deixou por alma de sua Mãe dez missas e mais deixou pela alma de sua mulher Andreza Esteves dez missas; mais deixava a sua filha Thereza o seu lugar da Fontinha, que consta de casas, vinha, eira; mais o que deixava a sua neta Maria por um papel, era [?] livre; mais deixava a Nossa Senhora da Abadia dois mil réis; mais deixava a Nossa Senhora da Peneda dois mil réis; mais à Confraria do Santíssimo Sacramento desta freguesia dois mil réis; mais deixou ao Padre Manoel Francisco dois mil réis para certa restituição, que fez o testamento; deixou por seu testamenteiro a Jacinto Gonçalves, desta freguesia; mais deixou três ofícios de vinte Padres pela sua alma, e não se continha mais no dito testamento, a que me reporto, hoje, dia, mês ut supra. O Abade Joam Pereyra.",
+   "margem": "[Tes]tam[ento] [de Joa]m Este[ves] [viúv]o [...] [Font]inha",
+   "seguro": "alta",
+   "aviso": "O papel está rasgado na margem da primeira página. As palavras depois de «papel» não são seguras. «Piqueno» parece ser alcunha.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8bac9b56199645d19ffed86f2fd6901d?isRepresentation=false&selectedFile=85099136&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1747,
+   "tipo": "testamento",
+   "numero": "",
+   "imagens": [
+    5,
+    6
+   ],
+   "pessoas": [
+    "Domingas",
+    "Maria",
+    "Pedro Gonçalves",
+    "Joam Pereyra"
+   ],
+   "resumo": "Resumo do testamento de Domingas, solteira, do lugar da Bouça, feito de mão comum com a irmã Maria. Morreu a 27 de janeiro de 1747.",
+   "texto": "Domingas, solteira, do lugar da Bouça, desta freguesia de São Miguel do Bárrio, faleceu da vida presente em os vinte e sete dias do mês de Janeiro do ano de mil sete centos e quarenta e sete anos. Fez testamento de mão comua com sua irmã Maria, solteira, cujas verbas são as seguintes: que seus corpos fossem sepultados na igreja donde são freguesas e que seus corpos fossem envoltos em lençóis de linho e que se lhes façam três ofícios de nove lições com nove Padres; mais deixamos que depois de feito o seu bem d'alma e pagas suas dívidas, a primeira que falecer deixa os seus bens à outra sua irmã para os desfrutar em sua vida, com condição que os não possa vender n[em] alear, e que por morte de ambas deixam s[eus] bens, assim móveis como de raiz, pelas su[as] almas, assim delas testadoras como [...] por universais herdeiras, e é sua vontade serem suas almas herdeiras de tudo quanto se lhe [...] por morte da última, por não terem her[deiro for]çoso. Mais nomearam por seus testamen[teiros] Pedro Gonçalves, da Barreira, e a Jacinto [...] e ao que o fosse seis centos réis por uma vez [somen]te; mais deixaram cada uma por sua alma [?] seis missas e três por seu Pai e três por sua [Mãe], e não se continha mais no dito testam[ento] que fosse pio, a que me reporto, hoje, dia, mês, era ut supra. O Abade Joam Pereyra.",
+   "margem": "Testamento de Domingas, da Bouça, e sua irmã Maria",
+   "seguro": "média",
+   "aviso": "O canto da primeira página está rasgado e uma mancha de água comeu o fim das linhas no cimo da segunda. O apelido do segundo testamenteiro, Jacinto, perdeu-se. A palavra «possa» está escrita por cima da linha.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8bac9b56199645d19ffed86f2fd6901d?isRepresentation=false&selectedFile=85099140&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1747,
+   "tipo": "testamento",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Gracia",
+    "Guaspar Gonçalves",
+    "Domingas Fernandes",
+    "Marcelino de Lima",
+    "Joam Pereyra"
+   ],
+   "resumo": "Resumo do testamento de Gracia, solteira, filha de Guaspar Gonçalves e de Domingas Fernandes, do lugar do Torrão. Morreu a 6 de julho de 1747.",
+   "texto": "Gracia, solteira, filha legítima que ficou de Guaspar Gonçalves e Domingas Fernandes, do lugar do Torrão, desta freguesia de São Miguel do Bárrio, faleceu da vida presente em os seis dias do mês de Julho de mil sete centos e quarenta e sete anos. Fez testamento, cujas verbas são as seguintes: que seu corpo fosse sepultado nesta igreja, envolto em túnica de Santo Antonio, e se lhe fizessem três ofícios de vinte Padres cada um; e que deixava pelas almas de seu Pai e Mãe vinte missas de esmola de sessenta réis; mais por sua alma vinte missas; mais disse que, feito o seu bem d'alma e pagas suas dívidas, deixava a seu meio irmão Marcelino de Lima por seu herdeiro ou a seus filhos e que fosse seu testamenteiro, e em sua falta ao Pároco, e não se continha mais no dito testamento que fosse pio, a que me reporto, hoje, dia, mês, era ut supra. O Abade Joam Pereyra.",
+   "margem": "Testamento de Gracia, solteira, do Torrão, que fez o Padre Manoel Francisco, do Bárrio",
+   "seguro": "alta",
+   "aviso": "O nome do lugar está escrito «Torram».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8bac9b56199645d19ffed86f2fd6901d?isRepresentation=false&selectedFile=85099144&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1747,
+   "tipo": "testamento",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "Domingas Rodrigues",
+    "Pedro Gonçalves",
+    "Joam Domingues Pereyra",
+    "Luis Pereyra",
+    "Rosa Maria",
+    "Joam Pereyra"
+   ],
+   "resumo": "Resumo do testamento de Domingas Rodrigues, feito de mão comum com o marido, Pedro Gonçalves, do lugar da Picaranha. Morreu a 15 de novembro de 1747. Fazem vínculo de uma capela a favor do filho, o Padre Joam Domingues Pereyra.",
+   "texto": "Domingas Rodrigues, casada com Pedro Gonçalves, do lugar da Picaranha, desta freguesia de São Miguel do Bárrio, faleceu, faleceu da vida presente em os quinze dias do mês de Novembro do ano de mil sete centos e quarenta e sete anos. Fez testamento e codicilo de mão comua com seu marido, cujas verbas são as seguintes: item disseram que seus corpos fossem envoltos em lençóis ou túnica; item disseram eles testadores que se pagasse ao coveiro o seu salário; item disseram mais que se lhes fizessem a cada um deles três ofícios de vinte Padres de missa cada ofício, na igreja ou aonde fossem sepultados; item disseram eles testadores que não queriam tirar direitos paroquiais; item disseram eles testadores que tinham feito vínculo de uma Capela a seu filho o Padre Joam Domingues Pereyra sem obrigação nem embargo algum entre segunda disposição de seu filho o Padre Joam Domingues Pereyra, e que daí em diante disporá a seu irmão Luis Pereyra, e faltando ele a seus filhos, a quem ele lhe parecer, e faltando eles irá a sua neta Rosa Maria e nela ficará e em seus filhos, e assim dão por bem disposto o vínculo da sua Capela, que assim têm bem declarado e declaram; item disseram eles ditos testadores que findos estes que acima ficam tornará aos netos de seu filho Luis Pereyra, e depois destes netos do dito Luis Pereyra irá aos netos de sua neta Rosa Maria e ali ficará, no caso que não haja outra disposição alguma do nosso filho o Padre Joam Domingues Pereyra, que lhe impomos o cargo para que ele dito faça o que melhor se lhe entender; item disseram eles testadores que deixavam cada um pela sua alma dez missas; item disseram mais que se diriam por suas almas seis missas a cada um deles na sua Capela de Nossa Senhora da Piedade e se pagará de esmola cada uma setenta réis; item disseram que a cada um se lhe dissesse uma missa no altar privilegiado de Santo Antonio de Ponte do Lima, de esmola de cento e vinte; item disseram que quando seus corpos falecessem seriam sepultados na sua Capela, havendo os requisitos necessários, e não havendo na sua igreja; item disseram que deixavam por seu cumpridor e testamenteiro a seu filho o Padre Joam Domingues Pereyra, e que para isto de esmola lhe deixavam por seu trabalho toda a roupa branca que se achasse em sua casa; item que seus filhos não seriam contra esta sua vontade, e no caso que vão será inteirado de cada um deles em cinco mil réis; e não se continha mais no dito testamento que fosse pio, a que me reporto, hoje, dia e mês ut supra e era. O Abade Joam Pereyra. Adiante vai o codicilo dos mesmos.",
+   "margem": "Testamento de Domingas Rodrigues [...]nha e de seu Marido Pedro Gonçalves, que fez João Rodrigues Lima, de Sobrada",
+   "seguro": "média",
+   "aviso": "No cimo da página há um visto de visitação de novembro de 1747, assinado Sylva. A palavra «faleceu» está escrita duas vezes. A nota da margem está sobre uma mancha escura.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8bac9b56199645d19ffed86f2fd6901d?isRepresentation=false&selectedFile=85099149&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1747,
+   "tipo": "testamento",
+   "numero": "",
+   "imagens": [
+    8
+   ],
+   "pessoas": [
+    "Domingas Rodrigues",
+    "Pedro Gonçalves",
+    "Joam Domingues Pereyra",
+    "Antonio",
+    "Mariana",
+    "Antonio da Sylva",
+    "Joam Pereyra"
+   ],
+   "resumo": "Codicilo de Domingas Rodrigues e do marido, Pedro Gonçalves, do lugar da Picaranha. Trocam as missas que tinham instituído pelas três missas do Natal, perpétuas, na capela de Nossa Senhora da Piedade.",
+   "texto": "Codicilo. Domingas Rodrigues, do lugar da Picaranha ou Mangada [?], casada com Pedro Gonçalves, da freguesia de São Miguel do Bárrio, termo de Ponte do Lima, comarca de Valença, Arcebispado de [...], faleceu aos quinze dias do mês de Novembro do ano de mil [se]te centos e quarenta e sete anos, e foi sepultada na sua Capela [?] de Nossa Senhora da Piedade do mesmo lugar, e ambos [?] [...] de mão comua fizeram seu codicilo do teor segu[inte]: que é verdade que nós ambos juntos, cada um in soli[dum], estando em cama com doença que Deus foi servido dar-nos [...] em nosso juízo perfeito, confessamos ter feito nosso testame[nto con]forme a nossa disposição e última vontade, e achamos ter [...] atestado, e por se nos oferecer queremos acrescentar algum sufrágio [?] para nossas almas e de nossos Pais e filhos neste codicilo de obras [?] pias, e por se oferecer de nossa última vontade, atendendo a [...] nosso filho o Padre Joam Domingues Pereyra, além do que lhe deixam[os] de esmola sem encargo algum, confirmamos com o nosso testamento e depois de lhe pormos a última vontade sem constrangimento algum de pessoa nem dele proceder lhe deixamos de esmola além [da] roupa branca, lhe deixamos todos os móveis que possuímos de nosso [...] com obrigação de nos dizer dez missas por nossa alma, a cada um, por uma só vez, isto se entende dizê-las ou mandá-las dizer; item disseram eles testadores que dos seus terços não podiam testar nada, porquanto os tinham obrigados a uma instituição de Capela sua de Nossa Senhora da Piedade, cuja tinham posta em seu filho o Padre Joam Domingues Pereyra com a obrigação de lhes dizer ou mandar dizer uma missa a cada um anual, de esmola de oitenta réis cada uma, estas serão perpétuas, e caso que queira entender o Visitador ou Provedor se dirão cinquenta missas por uma vez; item disseram eles testadores que deixavam pelas almas de seus Pais cinco missas a cada um, que se entende serem vinte por uma vez somente; item disseram eles ditos testadores que deixavam pelas almas de seus filhos Antonio e Mariana a cada um cinco missas; item disseram que deixavam pelas almas de seus Padrinhos e Madrinhas uma missa a cada um por uma vez; item disseram eles testadores que deixavam pelas almas de suas obrigações em geral três missas cada um por uma só vez, e não se continha mais no dito codicilo, a que me reporto, ser pio, hoje, dia, mês, era ut supra. O Abade Joam Pereyra. Declaro se contém mais no dito codicilo: item declararam eles testadores que as missas que tinham acima instituído, que são as duas perpétuas, disseram que as davam por nulas e que queriam que se não dissessem, e agora disseram que em lugar delas se diriam as três missas do Natal, estas perpétuas, na mesma Capela, em seu próprio dia, e mais não disseram, e deram seu codicilo por bem feito e acabado, é o que se contém, o qual fez o Padre Antonio da Sylva, do lugar de Sobrada, freguesia de Rendufe, hoje, dia, mês, era ut supra. O Abade Joam Pereyra, a que me reporto.",
+   "margem": "Codicilo de Domingas Rodrigues, da Picaranha, e de seu marido Pedro Gonçalves, que fez o Padre Antonio da Sylva, de Sobrada",
+   "seguro": "média",
+   "aviso": "Uma mancha de água apagou o fim das primeiras linhas. O segundo nome do lugar, «Mangada», não é seguro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8bac9b56199645d19ffed86f2fd6901d?isRepresentation=false&selectedFile=85099154&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1747,
+   "tipo": "testamento",
+   "numero": "",
+   "imagens": [
+    8,
+    9
+   ],
+   "pessoas": [
+    "Domingos Gonçalves",
+    "Maria de Lima",
+    "Joam de Lima",
+    "Isabel",
+    "Marcelino de Lima",
+    "Joam Rodrigues",
+    "Joam Pereyra"
+   ],
+   "resumo": "Resumo do testamento de Domingos Gonçalves, viúvo de Maria de Lima, do lugar da Eira de Baixo. Morreu a 27 de novembro de 1747. O testamenteiro é o filho, o Padre Joam de Lima.",
+   "texto": "Domingos Gonçalves, viúvo de Maria de Lima, do lugar da Eira de Baixo, desta freguesia de São Miguel do Bárrio, termo de Ponte do Lima, comarca de Valença, Arcebispado de Braga, faleceu da vida presente em os vinte e sete dias do mês de Novembro do ano de mil sete centos e quarenta e sete anos, foi sepultado nesta igreja. Fez testamento, deixou o seguinte: item disse que seu corpo fosse amortalhado em túnica de Santo Antonio, como foi; item disse que deixava por sua alma se lhe fizessem três ofícios de trinta Padres cada um; item disse que deixava por seu testamenteiro a seu filho o Padre Joam de Lima e que por seu trabalho lhe deixava dois mil réis; item disse que deixava a sua neta Isabel a sua terra de Grandais [?] que foi do Morgado; item mais disse lhe deixava a horta da Fonte e vinha que parte com Marcelino de Lima e que parte com sua Mãe e com vinha da Casa, e não se continha mais no dito testamento que fosse pio, a que me reporto, o qual testamento fez o Padre Joam Rodrigues, do lugar do Prado, freguesia de Rendufe, de que fiz este assento, hoje, dia, mês, era ut supra. O Abade Joam Pereyra.",
+   "margem": "Testamento de Domingos Gonçalves, da Eira de Baixo, do Bárrio",
+   "seguro": "média",
+   "aviso": "O nome da terra deixada à neta não é seguro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8bac9b56199645d19ffed86f2fd6901d?isRepresentation=false&selectedFile=85099154&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1748,
+   "tipo": "testamento",
+   "numero": "",
+   "imagens": [
+    9,
+    10
+   ],
+   "pessoas": [
+    "Pedro Gonçalves",
+    "Antonio",
+    "Jozé",
+    "Damasia",
+    "Anna Gonçalves",
+    "Anna",
+    "Pedro da Motta",
+    "Bras Nogueyra Lima",
+    "Joam Pereyra"
+   ],
+   "resumo": "Resumo do testamento de Pedro Gonçalves, viúvo duas vezes, da Fonte, lugar do Painçal. Morreu a 4 de fevereiro de 1748. Tinha um filho em Lisboa e deixa a sua metade das casas ao filho Jozé.",
+   "texto": "Pedro Gonçalves, viúvo, da Fonte, lugar do Painçal, faleceu da vida presente em os quatro dias do mês de Fevereiro e foi sepultado aos cinco dias do dito mês na Igreja de São Miguel do Bárrio, termo de Ponte do Lima, no ano de mil sete centos e quarenta e oito anos. Fez testamento, em que dispôs o seguinte: item disse que seu corpo fosse envolto e amortalhado em túnica de São Francisco; item disse que lhe fariam três ofícios de vinte Padres cada um, presente, mês e ano, de nove lições; item disse que deixava por sua alma quinze missas de esmola cada uma oitenta réis, ditas no altar privilegiado da Igreja desta freguesia nos dias que determina o Breve; item disse se lhe dissesse outra missa no altar privilegiado de Santo Antonio de Ponte do Lima; item disse deixava se lhe mandasse cantar uma missa a Nossa Senhora do Rosário no seu altar na Igreja desta freguesia e que se desse ao Pároco o que é uso e costume e aos quatro sacerdotes do coro a cinquenta réis a cada um; item disse deixa pelas almas de seu Pai e Mãe a cada um sua missa e pela alma de sua primeira e segunda mulher a cada uma sua missa; item disse que tinha recebido de seu filho Antonio, assistente em Lisboa, trinta e sete mil réis, que se lhe pagariam, a saber: vinte e quatro mil réis pelos bens de meus filhos Jozé e Damasia, pelos eu gastar com o bem d'alma de minha segunda mulher Anna Gonçalves, e os treze mil réis que faltam para ajustar a conta de trinta e sete mil réis se tirarão dos meus bens entre todos, ficando ele pago da dita quantia; item disse que depois de feito o seu bem d'alma, cabendo no seu terço, deixava a seu filho Jozé a sua metade das casas da Fonte e lugar, eira, rossios pertencentes à mesma casa, e lhe pedia que favorecesse em tudo o que pudesse a sua irmã Anna, e que por morte dele testador lhe darão um manteo de varas e um gibão de baeta preta alta, colete, faixa e duas camisas, tudo cabendo no seu terço, e isto além da sua legítima, e estes legados que deixo a meu filho Jozé e Anna é pela boa assistência que me fizeram e trabalho que comigo tiveram; item deixou por seu testamenteiro a seu sobrinho o Padre Pedro da Motta, Vigário de Parada; item disse que depois de cumpridos os seus legados deixa a seus filhos por herdeiros de todos os seus bens. O testamento o fez o Padre Bras Nogueyra Lima, desta freguesia do Bárrio, e não se continha mais no dito testamento que fosse pio, a que me reporto, hoje, dia, mês e ano ut supra. O Abade Joam Pereyra.",
+   "margem": "Testamento de Pedro Gonçalves, viúvo, da Fonte. Por seu tio André uma missa",
+   "seguro": "alta",
+   "aviso": "A palavra «preta» está escrita no fim de uma página e outra vez no princípio da seguinte. A missa pelo tio André está acrescentada na margem, ao lado das missas pelos pais. Uma mancha escura cobre a margem.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8bac9b56199645d19ffed86f2fd6901d?isRepresentation=false&selectedFile=85099159&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1748,
+   "tipo": "testamento",
+   "numero": "",
+   "imagens": [
+    10
+   ],
+   "pessoas": [
+    "Pedro Gonçalves",
+    "Matheus de Lima Fiuza",
+    "Matheus de Lima",
+    "Pedro da Motta",
+    "Joam Pereyra"
+   ],
+   "resumo": "Resumo do testamento de Pedro Gonçalves Moleiro, viúvo, do lugar da Cruz. Morreu a 11 de abril de 1748. Deixa a sua parte do moinho ao filho, o Padre Matheus de Lima Fiuza, que o tinha reparado.",
+   "texto": "Pedro Gonçalves Moleiro, viúvo, do lugar da Cruz, desta freguesia de São Miguel do Bárrio, termo de Ponte do Lima, comarca de Valença, Arcebispado de Braga, faleceu aos onze dias do mês de Abril do ano de mil sete centos e quarenta e oito anos. Fez testamento, cujas verbas são as seguintes: item disse que seu corpo fosse envolto em uma túnica de Santo Antonio; item disse que deixa a todos os clérigos que o acompanhassem para a sepultura um vintém e que lhe tomariam uma Bula de defuntos; item disse que lhe fariam três ofícios de defuntos de vinte Padres cada um, de nove lições; item disse que deixava ao Pároco os seus direitos paroquiais; item disse que seus filhos eram herdeiros em suas legítimas; item disse que quanto ao meu terço o deixo a meu filho o Padre Matheus de Lima Fiuza, e nele tomo a parte e meação do Moinho que me toca com suas uveiras e rossios, que a outra meação já é sua pela ter comprada; item disse que o dito Moinho estava derrubado e que o dito seu filho o reparou, madeirou e telhou e consertou tudo à sua custa; item disse lhe deixo mais pelo meu terço a terra e campo da Fròdega [?], que está junto ao portelo, que levará de semeadura meio alqueire de centeio, e enquanto ao mais restante do terço que iria aonde lhe tocasse; item disse que deixava à Confraria do Senhor desta freguesia duzentos réis; item disse que deixava por seu testamenteiro e cumpridor de seu bem d'alma a seu filho o Padre Matheus de Lima, e não se continha mais no dito testamento, a que me reporto, o qual fez o Padre Pedro da Motta Ferras, Vigário de São Pedro Fins de Parada, de que fiz este assento, hoje, dia, mês ut supra. O Abade Joam Pereyra.",
+   "margem": "Testamento de Pedro Gonçalves, viúvo, lugar da Cruz",
+   "seguro": "média",
+   "aviso": "«Moleiro» tanto pode ser alcunha como ofício. O nome do campo não é seguro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8bac9b56199645d19ffed86f2fd6901d?isRepresentation=false&selectedFile=85099162&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1748,
+   "tipo": "testamento",
+   "numero": "",
+   "imagens": [
+    10,
+    11
+   ],
+   "pessoas": [
+    "Manoel Gonçalves",
+    "Maria Esteves",
+    "Francisco Gonçalves",
+    "Domingos Gonçalves",
+    "Francisco Esteves",
+    "Joam Pereyra"
+   ],
+   "resumo": "Resumo do testamento de Manoel Gonçalves, viúvo, do lugar do Bárrio. Morreu a 1 de outubro de 1748. Deixa um lagar, uma terra e uma caixa de castanho à filha Maria Esteves.",
+   "texto": "Manoel Gonçalves, viúvo, do lugar do Bárrio, desta freguesia de São Miguel do Bárrio, termo de Ponte do Lima, comarca de Valença, Arcebispado de Braga Primaz, faleceu em o primeiro dia do mês de Outubro do ano de mil sete centos e quarenta e oito anos. Fez testamento, cujas verbas são as seguintes: item disse que seu corpo fosse envolto em uma túnica de Santo Antonio e sepultado na Igreja donde é freguês; item disse lhe mandariam dizer dez missas por sua alma e dez pela alma de sua mulher e dez pelas almas de seus Pais e dez pelas almas de seus filhos já defuntos, e estas todas de esmola de três vinténs cada uma; item disse lhe fariam três ofícios de vinte Padres cada um, todos de Missa; item disse que dois porcos que custaram quinze tostões que ficam em poder de sua filha Maria Esteves, destes lhe não pediriam partilhas deles, que o dinheiro foi seu dela; item disse mais ele testador que uma manta nova negra deixava a seus netos, filhos de Francisco Gonçalves, em desconto do uso das suas que lhe rompeu; item disse mais lhes deixava uma pipa de cinquenta cabaços; item disse mais deixava uma caixa nova de castanho a sua filha Maria Esteves, e pelo trabalho da sua doença, e mais um lagar e lagareta e seus aparelhos; item disse que a terra da Sortam [?] a deixava a sua filha Maria Esteves, conhecendo ela a senhoria com a pensão, e todos os mais legados que a ela ficam nomeados; item disse que um vestido que vendeu e uma véstia azul que fica nomeado em um rol, que o dinheiro ainda se não deu [?], que ela o arrecade e entregue a seus netos, filhos de Francisco Gonçalves; item disse deixava por seu testamenteiro a seu filho Domingos Gonçalves e por seu trabalho lhe deixava dois mil réis, e não se continha mais no dito testamento, a que me reporto, feito o dito testamento em os vinte e sete dias do mês de Setembro do ano de mil sete centos e quarenta e oito anos, feito por Francisco Esteves, da Labruja, hoje, dia, mês ut supra. O Abade Joam Pereyra.",
+   "margem": "Testamento de Manoel Gonçalves, do Bárrio",
+   "seguro": "média",
+   "aviso": "O nome da terra deixada à filha e a palavra a seguir a «ainda se não» não são seguros.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8bac9b56199645d19ffed86f2fd6901d?isRepresentation=false&selectedFile=85099162&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1748,
+   "tipo": "testamento",
+   "numero": "",
+   "imagens": [
+    11,
+    12
+   ],
+   "pessoas": [
+    "André Alvares da Fonseca",
+    "Vitoriano Guomes Pimenta",
+    "Manoel Rodrigues Lima",
+    "Antonio Duarte Brandam",
+    "Anna Barbosa",
+    "Joam Pereyra"
+   ],
+   "resumo": "Resumo do testamento de André Alvares da Fonseca, do lugar de Amorim. Morreu a 1 de dezembro de 1748. Deixa duas mil missas pela sua alma e quer que só os testamenteiros as repartam, sem o pároco se meter nisso.",
+   "texto": "André Alvares da Fonseca, do lugar de Amorim, desta freguesia de São Miguel do Bárrio, termo de Ponte do Lima, comarca de Valença, Arcebispado Primaz, faleceu da vida presente em o primeiro dia do mês de Dezembro do ano de mil sete centos e quarenta e oito anos. Fez testamento, cujas verbas são as seguintes: deixo pela minha Alma duas mil Missas por uma só vez; deixo pela alma de meus avós cem Missas por uma só vez; deixo pelas almas de meus Pais cem Missas por uma só vez; deixo pela alma de uma obrigação seis centas Missas por uma só vez; deixo a Nossa Senhora do Amparo dez Missas; deixo a Nossa Senhora do Rosário dez Missas por uma só vez; deixo a Nossa Senhora do Rosário um Manto; deixo pelas almas geralmente vinte Missas por uma só vez; deixo ao Patriarca São Domingos dez Missas por uma só vez; declaro que todas as missas acima ditas as deixo por uma só vez e ditas em qualquer parte, de esmola de oitenta réis cada uma; deixo me farão três ofícios nesta freguesia donde sou freguês, cada um de trinta Padres, de missa, na forma do uso e costume; nomeio por meus testamenteiros a Vitoriano Guomes Pimenta, da freguesia da Labruja, e ao Padre Manoel Rodrigues Lima, desta freguesia do Bárrio, e Antonio Duarte Brandam, da freguesia de Cepões, para que todos juntos e cada um deles possam dar cumprimento a esta minha disposição de última vontade; e declaro que as missas acima ditas serão distribuídas e mandadas dizer à vontade e disposição de meus testamenteiros, e estes as poderão mandar dizer e distribuir pelos sacerdotes que muito quiserem e lhes parecer, sem nelas se entrometer a reparti-las o Reverendo Pároco, que a este e à sua disposição só lhe deixo vinte missas, e querendo-se o Reverendo Pároco entrometer a reparti-las as hei por não deixadas, por ser esta a minha última vontade, que só as distribuirão meus testamenteiros, ao que darão inteiro cumprimento no tempo de oito meses depois de meu falecimento; e declaro que estas missas que disponho neste testamento são excetuadas de uma condição que fez em uma escritura de dote que fiz quando casei com minha mulher Anna Barbosa, e é minha vontade que por morte e falecimento dela se cumpra o que na dita escritura se contém; deixo que meus herdeiros me tomem três Bulas de defuntos por minha alma; deixo mais ao Anjo da minha guarda cinco missas por uma só vez; deixo ao Santo do meu Nome cinco missas; deixo mais me tomem uma Bula de composição; e declaro que por este testamento hei por revogados todos os mais e só quero que este valha e tenha todas as forças, por ser assim esta minha última vontade. Não se continha mais no dito testamento que fosse pio, a cujo testamento me reporto, o qual testamento fez o Padre Manoel Rodrigues Lima, desta freguesia, em os vinte e nove dias do mês de Novembro do ano de mil sete centos e quarenta e oito anos, de que fiz este assento, dia, mês, era ut supra. O Abade Joam Pereyra.",
+   "margem": "Testamento de André Alvares da Fonseca, do lugar de Amorim. Herdeiros seus filhos",
+   "seguro": "alta",
+   "aviso": "A tinta do verso atravessa o papel e uma mancha de água cobre a ponta das linhas na segunda página. Na frase da escritura de dote, o abade escreveu «fez» na primeira vez e «fiz» na segunda.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8bac9b56199645d19ffed86f2fd6901d?isRepresentation=false&selectedFile=85099167&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1749,
+   "tipo": "testamento",
+   "numero": "",
+   "imagens": [
+    12,
+    13
+   ],
+   "pessoas": [
+    "Matheus de Lima Fiuza",
+    "Jozé",
+    "Maria dos Pessegueiros",
+    "Joam Gonçalves",
+    "Joam Antunes",
+    "Antonio Rodrigues",
+    "Paula Francisca",
+    "Faustina Barbosa",
+    "Damasia Ferreyra",
+    "Susana",
+    "Feliciana Ventura",
+    "Manoel Rodrigues Lima",
+    "Joam Pereyra"
+   ],
+   "resumo": "Resumo do testamento do Padre Matheus de Lima Fiuza, do lugar da Cruz, feito a 5 de janeiro de 1749. Morreu a 10 do mesmo mês. Reparte vinhas, um campo e um moinho pelas irmãs, sobrinhas e cunhado.",
+   "texto": "Testamento do Padre Matheus de Lima Fiuza, do lugar da Cruz, desta freguesia de São Miguel do Bárrio, termo de Ponte do Lima, que faleceu em os dez dias do mês de Janeiro do ano de mil sete centos e quarenta e nove anos, e fez testamento, cujas verbas são as seguintes: deixo pela minha três ofícios de vinte sacerdotes cada um; deixo que meu corpo seja sepultado na Igreja desta freguesia; deixo por minha alma sessenta missas, que se me dirão no altar do Santíssimo Sacramento desta freguesia e no de Nossa Senhora da Abadia desta freguesia nos dias em que os altares são privilegiados, e que as missas sejam repartidas pelos sacerdotes da freguesia, de esmola de oitenta réis; deixo pela alma de meu Pai dez missas e outras dez por minha Mãe e cinco pela alma de meu Irmão Jozé, e pela alma de minha Irmã Maria dos Pessegueiros duas missas, e pela alma de seu marido Joam Gonçalves duas missas, e pela alma de meu tio Joam Antunes duas missas, e que todas estas missas são por uma vez somente e de esmola de sessenta réis; mais uma missa à Senhora do Rosário, outra à Senhora do Amparo, outra à Senhora da Boa Morte; mais deixo à Confraria do Senhor desta freguesia duzentos réis; mais deixo que as vinte missas que me tocam da minha Irmandade de Ponte do Lima mas mandem dizer de tenção; mais deixo por meu testamenteiro a meu cunhado Antonio Rodrigues e que depois de meu falecimento me tome duas Bulas de defunto por minha alma; deixo mais a minha Irmã Paula Francisca, desta freguesia, as minhas vinhas chamadas da Froja para que as desfrute enquanto viva, e por sua morte tornarão para minha Irmã Faustina Barbosa, e sendo falecida, ficando dela herdeiros, virão os ditos bens para os herdeiros da dita Faustina; deixo a minha sobrinha Damasia Ferreyra, moradora na Labruja, a minha vinha chamada dos Pessegueiros, tendo ela legítimos herdeiros, e não os tendo a desfrutará na sua vida e por morte dela tornará para os herdeiros de minha Irmã Faustina; disse mais: deixo por meus universais herdeiros a minha Irmã Faustina Barbosa e a minha Irmã Susana, solteira, que repartirão entre ambas tudo o que ficar cumprido o meu testamento; declaro que a meação que de meus bens deixo a minha Irmã Susana, não tendo ela filhos de legítimo Matrimónio, os desfrutará em vida e por sua morte tornarão os ditos bens a minha sobrinha e afilhada Feliciana Ventura, filha de minha Irmã Faustina Barbosa, e não sendo viva, a sua Mãe Faustina Barbosa e a seus herdeiros, e não os tendo, os poderá distribuir em missas por mim e por si e em quem lhe parecer; deixo mais a meu compadre e cunhado Antonio Rodrigues, pelo seu trabalho de ser testamenteiro, o meu campo da Ponte Nova; deixo mais por meus avós oito missas; deixo mais que o meu Moinho e seus rossios à roda, que constam de terra lavradia, uveiras e o mais, a minha Irmã Faustina, com obrigação de que em cada um ano me tomará uma Bula de defuntos pela minha alma, e andará na dita propriedade, e por sua morte poderá dispor da dita propriedade em quem lhe parecer com o dito ónus, e não se continha mais no dito testamento que fosse pio, a que me reporto, o qual testamento fez o Padre Manoel Rodrigues Lima, desta freguesia, o qual fez em os cinco dias do mês de Janeiro do ano de mil sete centos e quarenta e nove anos, de que fiz este assento, hoje, dia, mês ut supra. O Abade Joam Pereyra.",
+   "margem": "Testamento do Padre Matheus de Lima",
+   "seguro": "alta",
+   "aviso": "No princípio, depois de «pela minha», falta no original a palavra «alma».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8bac9b56199645d19ffed86f2fd6901d?isRepresentation=false&selectedFile=85099171&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1749,
+   "tipo": "testamento",
+   "numero": "",
+   "imagens": [
+    13
+   ],
+   "pessoas": [
+    "Matheus de Lima",
+    "Matheus",
+    "Maria Rodrigues",
+    "Joam",
+    "Manoel Rodrigues Lima",
+    "Joam Pereyra"
+   ],
+   "resumo": "Codicilo do Padre Matheus de Lima. Deixa uma devesa na Labruja ao sobrinho Matheus e outra no Bárrio ao sobrinho Joam, que estava no Brasil.",
+   "texto": "Codicilo do Padre Matheus de Lima, conteúdo no testamento supra. Deixo que o meu testamento se cumpra como nele se contém, e além do disposto nele deixo a meu sobrinho e afilhado Matheus, solteiro, filho de minha meia Irmã Maria Rodrigues, já defunta, da freguesia da Labruja, lhe deixo a minha devesa de Prestelo [?], sita na Labruja, e meus herdeiros a desfrutarão este ano, e caso que o dito faleça sem tomar posse, em tal caso ficará a meus herdeiros; disse mais: deixo a meu sobrinho Joam, solteiro, a minha devesa de São Silvestre, do caminho para cima, sita nesta freguesia do Bárrio, e caso que ele faleça no Brasil, tornará a meus herdeiros, e a desfrutarão entre ele vir, e não se continha mais no dito codicilo que fosse pio, o qual fez o Padre Manoel Rodrigues Lima, de que fiz este assento, hoje, dia, mês ut supra. O Abade Joam Pereyra.",
+   "margem": "Codicilo",
+   "seguro": "média",
+   "aviso": "O codicilo não diz o dia; vem logo a seguir ao testamento, com as mesmas datas. «Entre ele vir» quer dizer enquanto ele não vier. O nome da primeira devesa não é seguro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8bac9b56199645d19ffed86f2fd6901d?isRepresentation=false&selectedFile=85099175&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

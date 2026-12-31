@@ -12,8 +12,8 @@ Este repositório tem o que uso para isso: **as regras**, **os prompts** e **um 
 de página** que funciona.
 
 Não tem a minha árvore: essa é privada, e a sua também deve ser. Tem **documentos já
-transcritos** de várias partes do país: [294 registos](transcricoes/) de 95 livros, em
-26 freguesias de 12 distritos, para que a próxima pessoa que abrir aquelas páginas não
+transcritos** de várias partes do país: [446 registos](transcricoes/) de 105 livros, em
+36 freguesias de 17 distritos, para que a próxima pessoa que abrir aquelas páginas não
 tenha de as decifrar outra vez. É a parte que mais vale a pena crescer, e os
 [PRs](CONTRIBUTING.md) são bem-vindos.
 
@@ -144,8 +144,8 @@ Um assento de 1607 leva uma hora a decifrar, e depois fica numa gaveta. No ano
 seguinte, outra pessoa que descende do mesmo casal abre a mesma imagem e começa do
 zero.
 
-A pasta [`transcricoes/`](transcricoes/) existe para quebrar isso: **294 registos, de
-95 livros, em 26 freguesias, entre 1607 e 1910**, cada um com a ligação para a página do
+A pasta [`transcricoes/`](transcricoes/) existe para quebrar isso: **446 registos, de
+105 livros, em 36 freguesias, entre 1607 e 1910**, cada um com a ligação para a página do
 arquivo. Há batismos, casamentos, óbitos, testamentos e as cartas em que os padres
 contaram, em 1758, como era a sua terra. São documentos públicos, já em linha.
 

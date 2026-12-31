@@ -1,0 +1,402 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Santa Susana, 1659–1676",
+  "freguesia": "Santa Susana",
+  "concelho": "Alcácer do Sal",
+  "distrito": "Setúbal",
+  "tipo": "casamento",
+  "anos": [
+   1659,
+   1676
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADSTB/PRQ/PASL02/002/00002",
+  "docId": "41d46b79c6334195b7908abcba61c454",
+  "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1665,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    205
+   ],
+   "pessoas": [
+    "Manoel Vicente",
+    "Maria Luis",
+    "Rodriguo Aires",
+    "Antonio Luis",
+    "Pedro Ferreyra de Meyra"
+   ],
+   "resumo": "Manoel Vicente casou com Maria Luis, ambos solteiros, a 11 de Outubro de 1665.",
+   "texto": "Aos 11 [?] dias do mês de Outubro de 1665 anos eu o Padre Pedro Ferreyra de Meyra freire do hábito de São Tiago capelão e Cura nesta Igreja de Santa Susana termo da vila de Alcácer do Sal. Recebi por marido e mulher em minhas mãos com palavras de presente, feitas as denunciações do estilo, na forma do sagrado Concílio Tridentino a Manoel Vicente, e a Maria Luis ambos solteiros foram padrinhos e testemunhas Rodriguo Aires, e Antonio Luis das Alcáçovas [?], e outras mais testemunhas que presente estavam. e por ser ao domingo e por verdade fiz este termo dia era ut supra. O Padre Pedro Ferreyra de Meyra Cura.",
+   "margem": "Manoel Vicente com Maria Luis [...]",
+   "seguro": "média",
+   "aviso": "Uma nódoa de tinta cai entre as duas primeiras linhas e o dia lê-se mal. Por baixo da nota da margem há outra linha, muito apagada.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false&selectedFile=56392438&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1665,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    205
+   ],
+   "pessoas": [
+    "João Vicente",
+    "Prisca Gião",
+    "Manoel Martins",
+    "Andre Dias",
+    "Pedro Ferreyra de Meyra"
+   ],
+   "resumo": "João Vicente, solteiro, casou com Prisca Gião, viúva, a 22 de Novembro de 1665.",
+   "texto": "Aos 22 dias de Novembro de 1665 anos eu o Padre Pedro Ferreyra de Meyra freire do hábito de São Tiago, capelão, e Cura nesta Igreja de Santa Susana termo de Alcácer do Sal; Recebi por marido e mulher, em minhas mãos com palavras de presente, feitas as diligências, e denunciações do estilo, na forma do sagrado Concílio Tridentino e Constituições deste Arcebispado a João Vicente solteiro, e a Prisca Gião viúva; foram padrinhos e testemunhas Manoel Martins e Andre Dias todos desta freguesia e outras mais testemunhas que presentes estavam por ser ao domingo, e por verdade fiz este termo dia era acima ut supra. O Padre Pedro Ferreyra de Meyra Cura.",
+   "margem": "João Vicente com Prisca Gião",
+   "seguro": "média",
+   "aviso": "A tinta falha em várias palavras. O apelido «Martins» está abreviado.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false&selectedFile=56392438&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1666,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    205
+   ],
+   "pessoas": [
+    "João Luis",
+    "Maria Martins",
+    "Francisco Mendes",
+    "Luis Martins",
+    "Pedro Ferreyra de Meyra"
+   ],
+   "resumo": "João Luis, solteiro, casou com Maria Martins, viúva, a 31 de Janeiro de 1666.",
+   "texto": "Aos 31 dias do mês de Janeiro de 1666 anos eu o Padre Pedro Ferreyra de Meyra do hábito de São Tiago capelão e Cura nesta Igreja de Santa Susana termo de Alcácer do Sal. Recebi por marido e mulher em minhas mãos com palavras de presentes, feitas as denunciações do estilo, na forma do sagrado Concílio Tridentino a João Luis solteiro, e a Maria Martins viúva, foram padrinhos e testemunhas Francisco Mendes de Alberge, e Luis Martins [?] moradores em Bros [?] freguesia de São Martinho, e outras mais testemunhas que presentes estavam por ser ao domingo, e por verdade fiz este termo dia era ut supra. O Padre Pedro Ferreyra de Meyra Cura.",
+   "margem": "João Luis com Maria Martins",
+   "seguro": "média",
+   "aviso": "O apelido do segundo padrinho está abreviado e apertado contra a palavra seguinte; esse apelido e o nome do lugar lêem-se com dúvida. Uma nódoa tapa «do Sal». A página tem um carimbo da Biblioteca Pública e Arquivo Distrital de Évora.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false&selectedFile=56392438&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1666,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    205
+   ],
+   "pessoas": [
+    "Antonio Carvalho",
+    "Nattaria Rodrigues",
+    "Bras Figueyra",
+    "Manoel Fernandes da Portagem",
+    "Pedro Ferreyra de Meyra"
+   ],
+   "resumo": "Antonio Carvalho casou com Nattaria Rodrigues, ambos solteiros, a 7 de Março de 1666.",
+   "texto": "Aos 7 dias do mês de Março de 1666 anos eu o Padre Pedro Ferreyra de Meyra freire do hábito de São Tiago capelão e Cura nesta Igreja de Santa Susana termo de Alcácer do Sal. Recebi por marido e mulher em minhas mãos com palavras de presente, feitas as denunciações do estilo, tudo na forma do sagrado Concílio Tridentino a Antonio Carvalho, e a Nattaria Rodrigues ambos solteiros, foram padrinhos e testemunhas Bras Figueyra, e Manoel Fernandes da Portagem, e outras mais testemunhas que presente estavam por ser ao domingo e por verdade fiz este termo dia era ut supra. O Padre Pedro Ferreyra de Meyra Cura.",
+   "margem": "Antonio Carvalho com Nattaria Rodrigues",
+   "seguro": "média",
+   "aviso": "Os apelidos «Martins», «Fernandes» e «Rodrigues» estão abreviados no original.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false&selectedFile=56392438&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1666,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    206
+   ],
+   "pessoas": [
+    "Sebastião Feio",
+    "Izabel Luis",
+    "Manoel Cordeiro",
+    "Andre Coelho",
+    "Pedro Ferreyra de Meyra"
+   ],
+   "resumo": "Sebastião Feio, viúvo, casou com Izabel Luis, solteira, a 6 de Junho de 1666.",
+   "texto": "Aos 6 dias do mês de Junho de 1666 anos eu o Padre Pedro Ferreyra de Meyra freire do hábito de São Tiago capelão e Cura nesta Igreja curada de Santa Susana termo de Alcácer do Sal. Recebi por marido e mulher em minhas mãos com palavras de presente, feitas as denunciações do estilo, tudo na forma do sagrado Concílio Tridentino a Sebastião Feio, e a Izabel Luis, ele viúvo e ela solteira. foram padrinhos Manoel Cordeiro e Andre Coelho de São Tiago e outras mais testemunhas que presentes estavam por ser ao domingo e por verdade fiz este termo dia era ut supra. O Padre Pedro Ferreyra de Meyra Cura.",
+   "margem": "Sebastião Feio com Izabel Luis",
+   "seguro": "média",
+   "aviso": "As primeiras linhas estão muito apagadas.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false&selectedFile=56392439&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1666,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    206
+   ],
+   "pessoas": [
+    "Manoel Luis",
+    "Joanna Martins",
+    "Antonio Vas",
+    "Antonio Mendes",
+    "Pedro Ferreyra de Meyra"
+   ],
+   "resumo": "Manoel Luis casou com Joanna Martins, ambos solteiros, a 13 de Junho de 1666.",
+   "texto": "Aos 13 dias do mês de Junho de 1666 anos eu o Padre Pedro Ferreyra de Meyra freire do hábito de São Tiago capelão e Cura nesta Igreja de Santa Susana termo de Alcácer do Sal. Recebi por marido e mulher em minhas mãos com palavras de presente, feitas as denunciações do estilo, tudo na forma do sagrado Concílio Tridentino a Manoel Luis e a Joanna Martins, ambos solteiros, foram padrinhos, e testemunhas Antonio Vas, e Antonio Mendes moradores em São Cristóvão. e outras mais testemunhas que presentes estavam por ser ao domingo e por verdade fiz este termo dia era ut supra. O Padre Pedro Ferreyra de Meyra Cura.",
+   "margem": "Manoel Luis com Joanna Martins",
+   "seguro": "média",
+   "aviso": "O apelido «Martins» está abreviado.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false&selectedFile=56392439&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1666,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    206
+   ],
+   "pessoas": [
+    "Pedro Ferreira de Meira",
+    "Manoel Fernandes",
+    "Isabel Rodrigues",
+    "Diogo Gago",
+    "Domingos Luis"
+   ],
+   "resumo": "Manoel Fernandes casou com Isabel Rodrigues em Julho de 1666, perante o padre Diogo Gago, com licença do prior.",
+   "texto": "Aos 1[?] de Julho de 1666 nesta igreja de Santa Susana de licença do reverendo prior Pedro Ferreira de Meira se receberam em minha presença por marido e mulher Manoel Fernandes e Isabel Rodrigues de que fiz este termo dia mês era ut supra. O Padre Diogo Gago. Domingos Luis [?]. Manoel [...] testemunha [?].",
+   "margem": "Manoel Fernandes e Isabel Rodrigues",
+   "seguro": "baixa",
+   "aviso": "Assento de outra mão, no fundo da página. O dia começa por 1; o segundo algarismo tanto pode ser 2 como 7. As duas assinaturas das testemunhas são toscas e a última só se lê em parte. Os apelidos dos noivos estão muito abreviados.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false&selectedFile=56392439&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1666,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    206
+   ],
+   "pessoas": [
+    "Pedro Lourenço",
+    "Joanna Pires",
+    "Estevão Martins",
+    "Pedro Ferreyra de Meyra"
+   ],
+   "resumo": "Pedro Lourenço casou com Joanna Pires, ambos solteiros, a 1 de Agosto de 1666.",
+   "texto": "Ao primeiro de Agosto de 1666, eu o Padre Pedro Ferreyra de Meyra freire do hábito de São Tiago, capelão, e Cura nesta Igreja de Santa Susana termo da vila de Alcácer do Sal, Recebi por marido e mulher, em minhas mãos com palavras de presente, feitas as denunciações do estilo, tudo na forma do sagrado Concílio Tridentino a Pedro Lourenço, e a Joanna Pires ambos solteiros, foram padrinhos e testemunhas Affonso [?] Fernandes [?], e Estevão Martins ambos moradores no termo das Alcáçovas [?], e outras mais testemunhas que presentes estavam por ser ao domingo e por verdade fiz este termo dia era ut supra. O Padre Pedro Ferreyra de Meyra Cura.",
+   "margem": "Pedro Lourenço com Joanna Pires",
+   "seguro": "média",
+   "aviso": "O nome do primeiro padrinho está quase apagado. A nota da margem também está muito sumida.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false&selectedFile=56392439&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1666,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    206
+   ],
+   "pessoas": [
+    "Francisco Rodrigues",
+    "Maria Rodrigues",
+    "Bras Figueira Gigante",
+    "Domingos Luis",
+    "Pedro Ferreyra de Meyra"
+   ],
+   "resumo": "Francisco Rodrigues casou com Maria Rodrigues, ambos viúvos, a 5 de Setembro de 1666.",
+   "texto": "Aos 5 dias do mês de Setembro de 1666 eu o Padre Pedro Ferreyra de Meyra freire do hábito de São Tiago capelão e Cura nesta Igreja de Santa Susana termo de Alcácer do Sal. Recebi por marido e mulher em minhas mãos com palavras de presente, feitas as denunciações do estilo, tudo juxta formam Concilii Tridentini a Francisco Rodrigues e a Maria Rodrigues ambos viúvos, foram padrinhos e testemunhas Bras Figueira Gigante e Domingos Luis, e outras mais testemunhas que presentes estavam por ser ao domingo e por verdade fiz este termo dia era ut supra. O Padre Pedro Ferreyra de Meyra Cura.",
+   "margem": "Francisco Rodrigues com Maria Rodrigues",
+   "seguro": "média",
+   "aviso": "A fórmula sobre o Concílio está em latim e muito abreviada. O apelido do primeiro padrinho está abreviado. «Gigante» parece ser alcunha.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false&selectedFile=56392439&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1666,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    207
+   ],
+   "pessoas": [
+    "Manoel Dias",
+    "Anna Nunes",
+    "João Gonçalves",
+    "Manoel Fernandes da Portagem",
+    "Pedro Ferreyra de Meyra"
+   ],
+   "resumo": "Manoel Dias casou com Anna Nunes, solteiros, a 19 de Setembro de 1666.",
+   "texto": "Aos 19 dias do mês de Setembro de 1666 eu o Padre Pedro Ferreyra de Meyra freire do hábito de São Tiago capelão e Cura nesta Igreja Curada de Santa Susana termo da vila de Alcácer do Sal. Recebi por marido e mulher em minhas mãos com palavras de presente, feitas as denunciações do estilo, tudo na forma do sagrado Concílio Tridentino a Manoel Dias e a Anna Nunes, solteiros, foram padrinhos João Gonçalves, e Manoel Fernandes da Portagem, e outras mais testemunhas que presentes estavam por ser ao domingo e por verdade fiz este termo dia era ut supra. O Padre Pedro Ferreyra de Meyra Cura.",
+   "margem": "Manoel Dias com Anna Nunes",
+   "seguro": "média",
+   "aviso": "Os apelidos «Gonçalves» e «Fernandes» estão abreviados.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false&selectedFile=56392440&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1666,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    207
+   ],
+   "pessoas": [
+    "Andre Vas",
+    "Maria Dias",
+    "João Vas",
+    "Sebastião Rodrigues",
+    "Pedro Ferreyra de Meyra"
+   ],
+   "resumo": "Andre Vas casou com Maria Dias a 26 de Setembro de 1666. Um dos padrinhos era da freguesia de Palma.",
+   "texto": "Aos 26 dias do mês de Setembro de 1666 eu o Padre Pedro Ferreyra de Meyra frei do hábito de São Tiago capelão e Cura nesta Igreja de Santa Susana termo da vila de Alcácer do Sal. Recebi por marido e mulher em minhas mãos com palavras de presente, feitas as denunciações do estilo, tudo na forma do sagrado Concílio Tridentino a Andre Vas, e a Maria Dias foram padrinhos e testemunhas João Vas, e Sebastião Rodrigues da freguesia de Palma, e outras mais testemunhas por ser ao domingo e por verdade fiz este termo dia era ut supra. O Padre Pedro Ferreyra de Meyra Cura.",
+   "margem": "Andre Vas com Maria Dias",
+   "seguro": "média",
+   "aviso": "O nome do mês está emendado por cima de outra palavra. O assento não diz o estado dos noivos.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false&selectedFile=56392440&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1666,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    207
+   ],
+   "pessoas": [
+    "João Vicente",
+    "Joanna Fernandes",
+    "Manoel Fernandes da Torre",
+    "Manoel Vicente",
+    "Pedro Ferreyra de Meyra"
+   ],
+   "resumo": "João Vicente casou com Joanna Fernandes, ambos solteiros, a 31 de Outubro de 1666.",
+   "texto": "Aos 31 dias do mês de Outubro de 1666 eu o Padre Pedro Ferreyra de Meyra freire do hábito de São Tiago capelão e Cura nesta Igreja de Santa Susana termo de Alcácer do Sal. Recebi por marido e mulher em minhas mãos com palavras de presente, feitas as denunciações do estilo, tudo na forma do sagrado Concílio Tridentino a João Vicente e a Joanna Fernandes solteiros foram padrinhos e testemunhas Manoel Fernandes da Torre, e Manoel Vicente, e outras mais testemunhas que presentes estavam por ser ao domingo e por verdade fiz este termo dia era ut supra. O Padre Pedro Ferreyra de Meyra Cura.",
+   "margem": "João Vicente com Joanna Fernandes",
+   "seguro": "média",
+   "aviso": "O apelido «Fernandes» está abreviado.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false&selectedFile=56392440&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1667,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    207
+   ],
+   "pessoas": [
+    "Martim Fernandes",
+    "Margarida Luis",
+    "Balthezar Serrão",
+    "Andre Dias",
+    "Pedro Ferreyra de Meyra"
+   ],
+   "resumo": "Martim Fernandes casou com Margarida Luis, ambos viúvos, a 9 de Janeiro de 1667.",
+   "texto": "Aos 9 dias do mês de Janeiro de 1667 eu o Padre Pedro Ferreyra de Meyra freire do hábito de São Tiago capelão e Cura nesta Igreja de Santa Susana termo de Alcácer do Sal. Recebi por marido e mulher em minhas mãos com palavras de presente, feitas as denunciações do estilo, tudo na forma do sagrado Concílio Tridentino a Martim Fernandes, e a Margarida Luis ambos viúvos, foram padrinhos, e testemunhas Balthezar Serrão, e Andre Dias, e outras mais testemunhas que presentes estavam por ser ao domingo e por verdade fiz este termo dia era ut supra. O Padre Pedro Ferreyra de Meyra Cura.",
+   "margem": "Martim Fernandes com Margarida Luis",
+   "seguro": "média",
+   "aviso": "O apelido «Fernandes» e o nome «Margarida» estão abreviados.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false&selectedFile=56392440&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1667,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    208
+   ],
+   "pessoas": [
+    "João Nunes",
+    "Elena da Crus",
+    "Matteus Rodrigues",
+    "Antonio Rodrigues",
+    "Pedro Ferreyra de Meyra"
+   ],
+   "resumo": "João Nunes, viúvo, casou com Elena da Crus, solteira, a 22 de Maio de 1667.",
+   "texto": "Aos 22 dias do mês de Maio de 1667 eu o Padre Pedro Ferreyra de Meyra freire do hábito de São Tiago capelão e Cura nesta Igreja paroquial de Santa Susana termo da vila de Alcácer do Sal. Recebi por marido e mulher em minhas mãos com palavras de presente, feitas as denunciações do estilo, tudo na forma do sagrado Concílio Tridentino a João Nunes e a Elena da Crus ele viúvo e ela solteira foram padrinhos Matteus Rodrigues e Antonio Rodrigues, e outras mais testemunhas que presentes estavam por ser ao domingo e por verdade fiz este termo que assinei dia era ut supra. O Padre Pedro Ferreyra de Meyra Cura.",
+   "margem": "João Nunes com Elena da Crus",
+   "seguro": "média",
+   "aviso": "O apelido «Rodrigues» está abreviado.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false&selectedFile=56392441&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1667,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    208
+   ],
+   "pessoas": [
+    "Lourenço Dias",
+    "Maria Dias",
+    "Sebastião Pinto dos Collos",
+    "Balthezar Velho",
+    "Pedro Ferreyra de Meyra"
+   ],
+   "resumo": "Lourenço Dias casou com Maria Dias, ambos solteiros, a 23 de Outubro de 1667.",
+   "texto": "Aos 23 dias do mês de Outubro de 1667 eu o Padre Pedro Ferreyra de Meyra freire do hábito de São Tiago capelão e Cura nesta Igreja paroquial de Santa Susana termo da vila de Alcácer do Sal. Recebi por marido e mulher em minhas mãos com palavras de presente, feitas as denunciações do estilo, tudo na forma do sagrado Concílio Tridentino a Lourenço Dias e a Maria Dias ambos solteiros, foram padrinhos e testemunhas Sebastião Pinto dos Collos, e Balthezar Velho morador na Vila, e outras mais testemunhas que presentes estavam por ser ao domingo e por verdade fiz este termo dia era ut supra. O Padre Pedro Ferreyra de Meyra Cura.",
+   "margem": "Lourenço Dias com Maria Dias",
+   "seguro": "média",
+   "aviso": "«Vila» está abreviado («V.a»), depois do nome do segundo padrinho.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false&selectedFile=56392441&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1667,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    208
+   ],
+   "pessoas": [
+    "Simão Mendes",
+    "Domingas Dias",
+    "Sebastião Pinto dos Collos",
+    "Gaspar Nunes",
+    "Pedro Ferreyra de Meyra"
+   ],
+   "resumo": "Simão Mendes casou com Domingas Dias, ambos solteiros, a 30 de Outubro de 1667.",
+   "texto": "Aos 30 dias do mês de Outubro de 1667 eu o Padre Pedro Ferreyra de Meyra freire do hábito de São Tiago capelão e Cura nesta paroquial Igreja de Santa Susana termo da vila de Alcácer do Sal. Recebi por marido e mulher em minhas mãos com palavras de presente, feitas as denunciações do estilo, tudo na forma do sagrado Concílio Tridentino a Simão Mendes e a Domingas Dias ambos solteiros foram padrinhos e testemunhas Sebastião Pinto dos Collos, e Gaspar Nunes, e outras mais testemunhas que presentes estavam por ser ao domingo e por verdade fiz este termo dia era ut supra. O Padre Pedro Ferreyra de Meyra Cura.",
+   "margem": "Simão Mendes com Domingas Dias",
+   "seguro": "média",
+   "aviso": "Antes de «30» há um algarismo riscado. Os nomes «Domingas» e «Gaspar» estão abreviados.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/41d46b79c6334195b7908abcba61c454?isRepresentation=false&selectedFile=56392441&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

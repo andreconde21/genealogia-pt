@@ -1,0 +1,448 @@
+{
+ "livro": {
+  "titulo": "Batismos de Vila Flor, 1738–1751",
+  "freguesia": "Vila Flor",
+  "concelho": "Nisa",
+  "distrito": "Portalegre",
+  "tipo": "batismo",
+  "anos": [
+   1738,
+   1751
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADPTG/PRQ/PNIS10/01/01B",
+  "docId": "c700f764c22b447fb647008ec04ede14",
+  "url": "https://digitarq.arquivos.pt/fileViewer/c700f764c22b447fb647008ec04ede14?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1738,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Manoel",
+    "Manoel Mendes Marques",
+    "Joanna Caldeyra",
+    "Francisco Dias Marques",
+    "Maria Mendes",
+    "Manoel Caldeyra",
+    "Anna Marques",
+    "Francisco Vas Estaço",
+    "Antonio Vas Estaço",
+    "Jozefa",
+    "Manoel Mendes de Lima",
+    "Frei Manoel Rodrigues Fialho Morcego"
+   ],
+   "resumo": "Batismo de Manoel, filho de Manoel Mendes Marques e de Joanna Caldeyra, nascido a 12 e batizado a 19 de Outubro de 1738 pelo deão da Sé de Portalegre, que andava em visita. Diz os nomes dos avós.",
+   "texto": "Manoel filho do segundo matrimónio pela parte do Pai, primeiro pela parte da Mãe, de Manoel Mendes Marques e de Joanna Caldeyra moradores em esta Vila; neto via paterna de Francisco Dias Marques, e de Maria Mendes ambos já Defuntos naturais da vila de Nisa e via Materna de Manoel Caldeyra natural da vila de Nisa, e de Anna Marques natural da vila de Amieira Priorado do Crato; Nasceu em os doze dias do mês de Outubro da era de mil sete centos e trinta e oito anos e foi batizado solenemente em esta Igreja em os dezanove dias do mesmo mês e era acima pelo Reverendo Francisco Vas Estaço Deão na Sé de Portalegre, e Visitador geral deste Bispado em o mesmo acto de Visitação. foram padrinhos o Doutor Antonio Vas Estaço de Portalegre e Jozefa solteira filha do Doutor Manoel Mendes de Lima de Amieira Priorado do Crato de que fiz este termo que assinei com o mesmo batizante, dia mês ano ut supra. O Deão Francisco Vas Estaço. O Vigário Frei Manoel Rodrigues Fialho Morcego. Concedi Licença, Vigário Fialho.",
+   "margem": "Manoel — 12",
+   "seguro": "alta",
+   "aviso": "Há uma mancha na segunda linha, que não tapa nenhuma palavra inteira.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c700f764c22b447fb647008ec04ede14?isRepresentation=false&selectedFile=47642920&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1739,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Scholastica",
+    "João Martins Vas",
+    "Maria Dias",
+    "Manoel Martins",
+    "Maria Vas",
+    "Manoel Dias",
+    "Antonia Dias",
+    "Manoel Rodrigues",
+    "Maria Mendes",
+    "Frei Manoel Rodrigues Fialho Morcego"
+   ],
+   "resumo": "Batismo de Scholastica, filha de João Martins Vas e de Maria Dias, do monte de Alburrol, nascida a 20 de Fevereiro e batizada a 1 de Março de 1739. Diz os nomes dos avós.",
+   "texto": "Scholastica legítima filha do primeiro Matrimónio de entre ambos de João Martins Vas e de Maria Dias naturais e moradores em o Monte de Alburrol desta freguesia; neta via paterna de Manoel Martins já defunto natural do mesmo Monte de Alburrol. e de Maria Vas natural do monte de Gardete freguesia do Fartel do Bispado da Guarda. e neta via materna de Manoel Dias Alfaiate e de Antonia Dias ambos naturais do monte de Gardete freguesia do Fartel do Bispado da Guarda: Nasceu em os vinte dias do mês de Fevereiro da era de mil sete Centos e trinta e nove anos, e foi batizada em esta Igreja solenemente em o primeiro dia do mês de Março da mesma era acima por mim Frei Manoel Rodrigues Fialho Vigário actual desta Igreja, foram padrinhos Manoel Rodrigues solteiro filho de Manoel Rodrigues do monte da Falagueira. e Maria Mendes solteira filha de Maria Mendes de Alburrol de que fiz este termo que assinei dia mês ano ut supra. O Vigário Frei Manoel Rodrigues Fialho Morcego.",
+   "margem": "Scholastica — 20",
+   "seguro": "média",
+   "aviso": "A palavra «legítima» está escrita por cima da linha. «Alfaiate» pode ser o ofício ou a alcunha do avô. A freguesia dos avós está escrita «Fartel», duas vezes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c700f764c22b447fb647008ec04ede14?isRepresentation=false&selectedFile=47642921&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1739,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "João",
+    "Bras Correya",
+    "Maria Freyre",
+    "Francisco Correya",
+    "Maria Cordeyra",
+    "João Freyre",
+    "Catherina Dias",
+    "Manoel Marques de Carvalho",
+    "Thereza",
+    "Frei Manoel Rodrigues Fialho Morcego"
+   ],
+   "resumo": "Batismo de João, filho de Bras Correya e de Maria Freyre, moradores em Vila Flor, nascido a 4 e batizado a 11 de Março de 1739. Diz os nomes dos avós.",
+   "texto": "João filho do primeiro Matrimónio de entre ambos digo filho Legítimo do primeiro Matrimónio de entre ambos de Bras Correya, e de Maria Freyre moradores nesta vila, e o pai natural de Flor da Rosa freguesia da vila do Crato, e a Mãe natural desta Vila; neto via paterna de Francisco Correya, e de Maria Cordeyra naturais de Flor da Rosa freguesia da Vila do Crato; e via Materna neto de João Freyre natural do monte dos Claros freguesia de São Matias termo da vila de Nisa; e de Catherina Dias natural desta Vila. Nasceu em os quatro dias do Mês de Março da era de mil sete Centos e trinta, e nove anos e foi batizado solenemente em esta Igreja por mim Frei Manoel Rodrigues Fialho Vigário, actual da mesma em os onze dias do mesmo Mês e era acima. Foram padrinhos Manoel Marques de Carvalho e Thereza solteira filha de João Freyre todos desta vila de que fiz este termo que assinei, dia mês e ano ut supra. O Vigário Frei Manoel Rodrigues Fialho Morcego.",
+   "margem": "João — 4 — 11",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c700f764c22b447fb647008ec04ede14?isRepresentation=false&selectedFile=47642921&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1739,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Maria",
+    "Antonio Migueis",
+    "Maria Carrilha",
+    "Manoel Miguens",
+    "Izabel Dias",
+    "Manoel Carrilho",
+    "Anna Carrilha",
+    "Thereza",
+    "João Freyre",
+    "Manoel Caldeyra",
+    "Anna Martins Grilla",
+    "Frei Manoel Rodrigues Fialho Morcego"
+   ],
+   "resumo": "Batismo de Maria, filha de Antonio Migueis e de Maria Carrilha, nascida a 27 de Março e batizada a 8 de Abril de 1739. Uma declaração no fim corrige o nome da avó materna.",
+   "texto": "Maria Legítima filha do segundo Matrimónio pela parte do Pai e primeiro pela parte da Mãe de Antonio Migueis e de Maria Carrilha moradores em esta Vila e natural o pai da vila de Nisa e a Mãe desta Vila: neta via paterna de Manoel Miguens, e de Izabel Dias ambos naturais da Vila de Nisa deste Bispado; e via materna neta de Manoel Carrilho, e de Anna Carrilha naturais e moradores desta Vila de Vila Flor: Nasceu em os vinte e sete dias do mês de Março da era de mil sete Centos e trinta e nove anos. e foi batizada solenemente em esta Igreja em os oito dias do Mês de Abril da era acima por mim Frei Manoel Rodrigues Fialho Vigário actual desta Igreja, foram padrinhos Manoel Nunes B[...]bete [?] de Amieira e Thereza Solteira filha de João Freyre desta Vila de que fiz este termo que assinei dia, mês, e ano ut supra. O Vigário Frei Manoel Rodrigues Fialho Morcego. Declaro que Manoel Caldeyra digo Manoel Carrilho é natural da Vila de Nisa: e Anna Martins Grilla avó da mesma é natural da vila de Amieira: e que me assinei dia ut supra. Vigário Fialho.",
+   "margem": "Maria — 27 — 8 — avó materna Anna Martins Grilla",
+   "seguro": "média",
+   "aviso": "O texto chama Anna Carrilha à avó materna; a margem e a declaração final dão-lhe o nome de Anna Martins Grilla. O apelido do padrinho lê-se com dúvida. O pai está escrito «Migueis» e o avô paterno «Miguens».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c700f764c22b447fb647008ec04ede14?isRepresentation=false&selectedFile=47642922&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1739,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Ricardo",
+    "Manoel Ribeyro",
+    "Thereza Caldeyra",
+    "Joam Ribeyro",
+    "João Ribeyro Semedo",
+    "Maria Rodrigues",
+    "Antonio Gonsalves Gallaxo",
+    "Frei Manoel Rodrigues Fialho Morcego"
+   ],
+   "resumo": "Batismo de Ricardo, filho de Manoel Ribeyro e de Thereza Caldeyra, nascido a 27 de Agosto de 1739 e batizado de urgência. Recebeu os santos óleos a 17 de Setembro.",
+   "texto": "Ricardo filho Legítimo do segundo Matrimónio pela parte do Pai e primeiro pela parte da Mãe de Manoel Ribeyro e de Thereza Caldeyra moradores em esta Vila e o Pai natural do monte dos Claros freguesia de São Matias do termo de Nisa. e a Mãe natural desta Vila; neto via paterna de Joam Ribeyro natural do monte do digo [declaro que é filho do segundo matrimónio pela parte de Ambos assim do Pai como da Mãe] neto via paterna de João Ribeyro Semedo natural do monte do Cotto [?] freguesia de São Matias. e de Maria Rodrigues natural do monte do Chão da Velha da mesma freguesia. e neto via materna de Antonio Gonsalves Gallaxo natural da vila de Amieira. e de Thereza Caldeyra natural desta Vila. Nasceu em os vinte e sete dias do mês de Agosto da era de mil sete Centos e trinta, e nove anos e foi batizado in casu necessitatis por mim Frei Manoel Rodrigues Fialho Morcego Vigário actual desta Igreja, e lhe pus os Santos Óleos em os dezassete dias do mês de Setembro da era acima de que fiz este termo que assinei dia, mês, ano ut supra. O Vigário Frei Manoel Rodrigues Fialho Morcego.",
+   "margem": "Ricardo — digo, Fialho — 27 — e foi batizado, Fialho — 17",
+   "seguro": "média",
+   "aviso": "A palavra «digo» e as palavras «e foi batizado» estão na margem, com sinal de chamada, assinadas «Fialho», e entram aqui no seu lugar. Os parênteses rectos em volta da declaração estão no original. O nome do monte do avô paterno lê-se com dúvida.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c700f764c22b447fb647008ec04ede14?isRepresentation=false&selectedFile=47642922&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1739,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "Maria",
+    "Manoel Ribeyro",
+    "Antonia Dias",
+    "Domingos Ribeyro",
+    "Maria Gonssalves",
+    "Manoel Dias Queimado",
+    "Manoel Martins do Santo",
+    "Antonio Fernandes",
+    "Frei Manoel Rodrigues Fialho Morcego"
+   ],
+   "resumo": "Batismo de Maria, filha de Manoel Ribeyro e de Antonia Dias, do monte de Alburrol, nascida a 14 e batizada a 25 de Outubro de 1739. Diz os nomes dos avós.",
+   "texto": "Maria filha Legítima do primeiro Matrimónio pela parte da Mãe, e segundo pela parte do Pai filha de Manoel Ribeyro, e de Antonia Dias moradores em o monte de Alburrol desta freguesia e naturais ambos do monte da Falagueira freguesia de São Matias. neta via paterna de Domingos Ribeyro, e de Maria Gonssalves ambos naturais do mesmo monte da Falagueira. e via materna neta de Manoel Dias Queimado também natural da Falagueira; e de Maria Dias natural da Vila de Tolosa do Priorado do Crato: Nasceu em os quatorze dias do mês de Outubro da era de mil sete Centos, e trinta e nove anos, e foi batizada solenemente em esta Igreja em os vinte e cinco dias do mesmo mês, e era acima por mim Frei Manoel Rodrigues Fialho Morcego Vigário actual desta Igreja foram padrinhos Manoel Martins do Santo, e Coloma [?] Fernandes mulher de Antonio Fernandes do monte dos Claros de que fiz este termo que assinei dia mês ano ut supra. O Vigário Frei Manoel Rodrigues Fialho Morcego.",
+   "margem": "Maria — 25 — digo que se [?] chama Maria Dias da Falagueira e não [?] de Tolosa [?]. Vigário Fialho",
+   "seguro": "média",
+   "aviso": "O nome da madrinha lê-se com dúvida. A nota da margem, em tinta muito apagada e assinada por Fialho, parece corrigir a terra da avó Maria Dias; só se lê em parte.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c700f764c22b447fb647008ec04ede14?isRepresentation=false&selectedFile=47642923&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1739,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "João",
+    "Manoel Marcham Roza",
+    "Catherina Pires",
+    "Joam Pires",
+    "Salvador Marcham",
+    "Izabel Pestana",
+    "Izabel Carrilha",
+    "João de Mattos e Almeyda",
+    "Margarida",
+    "Manoel Fernandes de Niz",
+    "Pedro Dias Soares",
+    "Manoel Dias de Oliveyra",
+    "Frei Manoel Rodrigues Fialho Morcego"
+   ],
+   "resumo": "Batismo de João, filho de Manoel Marcham Roza e de Catherina Pires, moradores em Vila Flor, nascido a 5 e batizado a 13 de Dezembro de 1739. O padrinho era familiar do Santo Ofício.",
+   "texto": "João filho Legítimo do primeiro Matrimónio de entre ambos de Manoel Marcham Roza e de Catherina Pires ambos naturais e moradores desta Vila; neto via paterna de Joam Pires natural da Vila de Amieira do Priorado do Crato. declaro que é neto via paterna de Salvador Marcham e de Izabel Pestana ambos naturais desta Vila; e via materna é neto de Joam Pires natural da Vila de Amieira do Priorado do Crato; e de Izabel Carrilha natural desta Vila: Nasceu em os cinco dias do mês de Dezembro da era de mil, sete Centos e trinta e nove anos; e foi batizado solenemente em esta Igreja por mim Frei Manoel Rodrigues Fialho Morcego Vigário actual desta Igreja; em os treze dias do mesmo mês, e era acima; foram padrinhos o Capitão João de Mattos e Almeyda familiar do Santo Ofício; e Margarida [...] donzela filha de Manoel Fernandes de Niz ambos da Vila de Amieira; e testemunhas presentes Pedro Dias Soares, e Manoel Dias de Oliveyra de que fiz este termo que todos comigo assinaram dia, mês, ano ut supra. O Vigário Frei Manoel Rodrigues Fialho Morcego. Pedro Dias Soares. Manoel Dias de Oliveyra.",
+   "margem": "João — 5 — 13 — Margarida Marchoa Madrinha [...] Morcego",
+   "seguro": "média",
+   "aviso": "O segundo nome da madrinha está riscado e emendado; a nota da margem chama-lhe Margarida Marchoa. Os avós paternos foram primeiro escritos por engano e corrigidos na linha seguinte («declaro que é neto»).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c700f764c22b447fb647008ec04ede14?isRepresentation=false&selectedFile=47642923&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1740,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    8
+   ],
+   "pessoas": [
+    "Luiza",
+    "Francisco Ribeyro",
+    "Maria Fernandes",
+    "Simam Ribeyro",
+    "Francisca Mendes",
+    "Pedro Annes",
+    "Joam Martins Gardette",
+    "Maria Mendes",
+    "Manoel Lopes",
+    "Manoel Dias de Oliveyra",
+    "Antonio Dias da Velha",
+    "Frei Manoel Rodrigues Fialho Morcego"
+   ],
+   "resumo": "Batismo de Luiza, filha de Francisco Ribeyro e de Maria Fernandes, do monte de Alburrol, nascida a 3 e batizada a 14 de Fevereiro de 1740. Diz os nomes dos avós.",
+   "texto": "Luiza filha do primeiro Matrimónio pela parte do Pai; e segundo pela parte da Mãe de Francisco Ribeyro. e de Maria Fernandes moradores em o Monte de Alburrol desta freguesia e é natural o pai da Vila do Carvoeiro. e a mãe natural do monte da Mata Cimeira freguesia dos Envendos tudo do Priorado do Crato; neta via paterna de Simam Ribeyro natural da Vila do Carvoeiro; e de Francisca Mendes natural da Vila de Álvaro tudo do Priorado do Crato; e via materna neta de Pedro Annes natural do monte do Padrão freguesia de São Pedro do Esteval; e de Maria Fernandes natural da Mata Cimeira tudo do Priorado do Crato: Nasceu em os três dias do mês de Fevereiro da era de mil sete Centos, e quarenta anos; e foi batizada solenemente em esta Igreja em os quatorze dias do mesmo mês; e era acima por mim Frei Manoel Rodrigues Fialho Morcego Vigário actual desta Igreja; foram padrinhos Joam Martins Gardette solteiro; e Maria Mendes solteira filha de Manoel Lopes já defunto ambos de Alburrol; e Testemunhas Manoel Dias de Oliveyra; e Antonio Dias da Velha de que fiz este termo que comigo assinaram dia mês ano ut supra. O Vigário Frei Manoel Rodrigues Fialho Morcego. Antonio Dias da Velha. Manoel Dias de Oliveyra.",
+   "margem": "Luiza — 3 — 14",
+   "seguro": "média",
+   "aviso": "A assinatura de Antonio Dias da Velha está borrada e o fim lê-se mal. A margem marca os dias 3 e 14.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c700f764c22b447fb647008ec04ede14?isRepresentation=false&selectedFile=47642924&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1741,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    9
+   ],
+   "pessoas": [
+    "Joam",
+    "Manoel Ribeyro",
+    "Thereza Caldeyra",
+    "Joam Ribeyro",
+    "Maria Rodrigues",
+    "Antonio Gonssalves Galaixo",
+    "Manoel Basso Marcham de Carvalho",
+    "Margarida Thereza",
+    "Manoel Fernandes de Niz",
+    "Margarida Marchoa",
+    "Manoel Dias de Oliveyra",
+    "Simam Rodrigues Gueyfão",
+    "Frei Manoel Rodrigues Fialho"
+   ],
+   "resumo": "Batismo de Joam, filho de Manoel Ribeyro e de Thereza Caldeyra, moradores em Vila Flor, nascido a 20 e batizado a 30 de Julho de 1741. Diz os nomes dos avós.",
+   "texto": "Joam filho do segundo Matrimónio pela parte de ambos de Manoel Ribeyro, e de Thereza Caldeyra moradores em esta Vila. e neto via paterna de Joam Ribeyro, e de Maria Rodrigues naturais do Monte dos Claros freguesia de São Matias do termo de Nisa deste Bispado. e via materna neto de Antonio Gonssalves Galaixo e de Thereza Caldeyra naturais desta Vila Flor. Nasceu em os vinte dias do mês de Julho da era de mil sete Centos e quarenta, e um anos; e foi batizado solenemente em esta Igreja em os trinta dias do mesmo mês, e era acima por mim Frei Manoel Rodrigues Fialho Vigário actual desta Igreja, foram Padrinhos Manoel Basso Marcham de Carvalho morador em o monte de Alburrol desta freguesia, e Margarida Thereza donzela filha de Manoel Fernandes de Niz já defunto, e de Margarida Marchoa da Vila de Amieira do Priorado do Crato e testemunhas presentes Manoel Dias de Oliveyra desta Vila e Simam Rodrigues Gueyfão da Vila de Mação do Bispado da Guarda, de que fiz este termo que todos comigo assinaram dia, mês ano ut supra. O Vigário Frei Manoel Rodrigues Fialho. Simão Rodrigues Gueyfão. Manoel Dias de Oliveyra.",
+   "margem": "João — 20 — 30",
+   "seguro": "média",
+   "aviso": "O apelido Gueyfão lê-se com alguma dúvida.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c700f764c22b447fb647008ec04ede14?isRepresentation=false&selectedFile=47642925&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1741,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    9
+   ],
+   "pessoas": [
+    "Joanna",
+    "Joam Marques",
+    "Joanna Caldeyra",
+    "Manoel Caldeyra",
+    "Anna Marques",
+    "Manoel Fernandes",
+    "Domingas Marques",
+    "Antonio Vas",
+    "Maria da Graça",
+    "Domingos Araujo",
+    "Manoel Dias de Oliveyra",
+    "Pedro Dias Soares",
+    "Frei Manoel Rodrigues Fialho"
+   ],
+   "resumo": "Batismo de Joanna, filha de Joam Marques e de Joanna Caldeyra, moradores em Vila Flor, nascida a 31 de Agosto e batizada a 10 de Setembro de 1741. O próprio vigário foi padrinho.",
+   "texto": "Joanna filha do segundo Matrimónio pela parte da Mãe, e primeiro pela parte do Pai filha de Joam Marques, e de Joanna Caldeyra moradores nesta Vila Flor; neta via materna de Manoel Caldeyra natural da Vila de Nisa deste Bispado e de Anna Marques natural da Vila de Amieira do Priorado do Crato; e via paterna neta de Manoel Fernandes natural do monte da Vela [?] do Grou da freguesia da Vila dos Envendos do Priorado do Crato. e de Domingas Marques natural do monte do Castelo da freguesia do Mação do Bispado da Guarda: Nasceu em os trinta e um dias do mês de Agosto da era de mil sete Centos, e quarenta, e um anos, e foi batizada solenemente em esta Igreja em os dez dias do mês de Setembro da era acima pelo Reverendo Padre Antonio Vas Beneficiado em a Matriz de Amieira Com licença minha; foram padrinhos eu Frei Manoel Rodrigues Fialho Vigário actual desta Igreja e Maria da Graça solteira filha de Domingos Araujo de Amieira; e testemunhas que presentes estavam Manoel Dias de Oliveyra e Pedro Dias Soares de que fiz este termo que todos assinamos dia mês ano ut supra. O Vigário Frei Manoel Rodrigues Fialho. Manoel Dias de Oliveyra. Pedro Dias Soares.",
+   "margem": "Joanna — 31 — 10",
+   "seguro": "média",
+   "aviso": "O nome do monte do avô paterno parece «Vela do Grou», mas a última letra está borrada.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c700f764c22b447fb647008ec04ede14?isRepresentation=false&selectedFile=47642925&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1741,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    10
+   ],
+   "pessoas": [
+    "Antonio",
+    "Antonio Marcham Barboza",
+    "Thereza de Moura",
+    "Antonio Marcham Roza",
+    "Francisca da Gama e Abreu",
+    "Manoel da Roza Canssado",
+    "Izabel Moura",
+    "Feliciano Vieyra e Silveyra",
+    "Manoel Basso Marcham",
+    "Joanna Maria",
+    "Domingos de Araujo",
+    "Antonio Vieyra Abreu",
+    "Joam Basso de Moura",
+    "Martins",
+    "Frei Manoel Rodrigues Fialho"
+   ],
+   "resumo": "Batismo de Antonio, filho de Antonio Marcham Barboza e de Thereza de Moura, nascido a 12 e batizado a 21 de Outubro de 1741. Diz os nomes dos avós.",
+   "texto": "Antonio filho do primeiro Matrimónio de entre ambos de Antonio Marcham Barboza e de sua Legítima mulher Thereza de Moura ambos naturais e moradores nesta freguesia; neto via paterna de Antonio Marcham Roza desta freguesia natural. e de Francisca da Gama e Abreu já defunta natural da Vila de Amieira do Priorado do Crato; e via Materna neto de Manoel da Roza Canssado natural da Vila de Arez deste Bispado; e de Izabel Moura natural desta freguesia; Nasceu em os doze dias do mês de Outubro da era de mil sete Centos, e quarenta e um anos; e foi batizado solenemente em esta Igreja em os vinte e um dias do mesmo Mês e era acima Com licença minha pelo Reverendo Padre Feliciano Vieyra e Silveyra da Vila de Amieira. Foram padrinhos Manoel Basso Marcham e Joanna Maria solteira filha de Domingos de Araujo da Vila de Amieira; e testemunhas o Reverendo Padre Antonio Vieyra Abreu e o Padre Joam Basso de Moura todos da Vila de Amieira, de que fiz este termo que assinei dia mês ano ut supra. O Vigário Frei Manoel Rodrigues Fialho. O Padre João Basso de Moura. O Padre Antonio Vieyra e Abreu. Escrito em visita [?] na ordem de 22 de Novembro de 1741. Martins.",
+   "margem": "Antonio — 12 — 21",
+   "seguro": "média",
+   "aviso": "O apelido do avô materno lê-se com dúvida («Roza» ou «Rota»). A última frase é uma nota de outra mão, por baixo das assinaturas, e lê-se mal.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c700f764c22b447fb647008ec04ede14?isRepresentation=false&selectedFile=47642926&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1742,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    10
+   ],
+   "pessoas": [
+    "Catherina",
+    "Manoel Marcham Roza",
+    "Catherina Pires",
+    "Salvador Marcham",
+    "Izabel Pestanna",
+    "Joam Pires Moreno",
+    "Izabel Carrilha",
+    "Manoel Venseslao Cardozo de Britto",
+    "Manoel de Almeyda Cordeyro",
+    "Maria Dias Fialha Donna",
+    "Manoel Alveres de Gouveya",
+    "Pedro Dias Soares",
+    "Frei Manoel Rodrigues Fialho"
+   ],
+   "resumo": "Batismo de Catherina, filha de Manoel Marcham Roza e de Catherina Pires, nascida a 17 e batizada a 25 de Janeiro de 1742. O padrinho foi representado por procuração e a madrinha era mãe do vigário.",
+   "texto": "Catherina filha do primeiro Matrimónio de entre ambos de Manoel Marcham Roza e de Catherina Pires ambos naturais e moradores desta freguesia. neta via paterna de Salvador Marcham e de Izabel Pestanna ambos naturais desta freguesia; e via materna neta de Joam Pires Moreno natural da Vila de Amieira do Priorado do Crato; e de Izabel Carrilha natural desta freguesia: Nasceu em os dezassete dias do mês de Janeiro da era de mil sete Centos e quarenta, e dois anos e foi batizada solenemente em esta Igreja em os vinte e cinco do mesmo mês, e era acima por mim Frei Manoel Rodrigues Fialho Notário Apostólico e Vigário actual desta Igreja; foram Padrinhos Manoel Venseslao Cardozo de Britto Com procuração que deu ao Capitão Manoel de Almeyda Cordeyro [?]; e este substabeleceu em o Padre Manoel Gonçalves [?] Curado de Tolosa e Maria Dias Fialha Donna viúva de [...] Dias Serpe e Mãe do Vigário actual; e testemunhas presentes o Capitão Manoel Alveres de Gouveya de Tolosa e Pedro Dias Soares de que fiz este termo que comigo assinaram dia mês, ano ut supra. O Vigário Frei Manoel Rodrigues Fialho. Pedro Dias Soares. Manoel Alveres de Gouveya.",
+   "margem": "Catherina — Risquei, Vigário Fialho",
+   "seguro": "média",
+   "aviso": "A palavra «esta», repetida, está riscada com uma cruz, e a margem diz «Risquei». O último apelido do capitão que levava a procuração e o nome do meio do padre de Tolosa estão abreviados e lêem-se com dúvida. O primeiro nome do marido da madrinha está emendado e não se lê.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c700f764c22b447fb647008ec04ede14?isRepresentation=false&selectedFile=47642926&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1742,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Maria",
+    "Manoel Rodrigues Ruivo",
+    "Izabel Fernandes",
+    "Thereza Marchoa",
+    "Antonio Martins da Roza",
+    "Maria Fernandes",
+    "Manoel Martins da Roza",
+    "Antonio Martins",
+    "Pedro Dias Soares",
+    "Frei Manoel Rodrigues Fialho"
+   ],
+   "resumo": "Batismo de Maria, filha de Manoel Rodrigues Ruivo e de Izabel Fernandes, do monte de Alburrol, nascida a 28 de Janeiro e batizada a 4 de Fevereiro de 1742. Diz os nomes dos avós.",
+   "texto": "Maria Filha do primeiro Matrimónio de entre ambos de Manoel Rodrigues Ruivo e de Izabel Fernandes moradores em o monte de Alburrol desta freguesia e o Pai natural do monte da Falagueira da freguesia de São Matias do termo de Nisa deste Bispado; neta via paterna de Manoel Rodrigues Ruivo natural do mesmo monte acima da Falagueira e de Thereza Marchoa natural desta Vila de Vila Flor; e via materna neta de Antonio Martins da Roza natural do monte de Alburrol desta freguesia. e de Maria Fernandes natural do monte dos Matos da freguesia de São Matias acima nomeada; Nasceu em os vinte e oito dias do mês de Janeiro da era de mil sete Centos e quarenta, e dois anos e foi batizada solenemente em esta Igreja em os quatro dias de Fevereiro da era acima por mim Frei Manoel Rodrigues Fialho Notário Apostólico e Vigário actual desta Igreja foram padrinhos Manoel Martins da Roza e Maria Solteira filha de Antonio Martins do mesmo Monte, e testemunhas Antonio Martins da Vila de Arez, e Pedro Dias Soares de que fiz este termo que comigo assinaram dia mês ano ut supra. O Vigário Frei Manoel Rodrigues Fialho. Pedro Dias Soares. Da testemunha Antonio [sinal de cruz] Martins.",
+   "margem": "Maria — 28",
+   "seguro": "média",
+   "aviso": "A página tem manchas escuras no meio, e uma delas toca na palavra «natural» da avó paterna.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c700f764c22b447fb647008ec04ede14?isRepresentation=false&selectedFile=47642927&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1742,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Dionizio",
+    "Domingos Pains",
+    "Thereza Freyre",
+    "Miguel Ferreyra",
+    "Maria Pains",
+    "João Freyre",
+    "Catherina Dias",
+    "Andre Marques",
+    "Margarida Thereza",
+    "Antonio Pires",
+    "Manoel Dias de Oliveyra",
+    "Diogo Dias",
+    "Frei Manoel Rodrigues Fialho"
+   ],
+   "resumo": "Batismo de Dionizio, filho de Domingos Pains e de Thereza Freyre, moradores em Vila Flor, nascido a 8 e batizado a 15 de Outubro de 1742. Diz os nomes dos avós.",
+   "texto": "Dionizio, filho do primeiro Matrimónio de entre ambos de Domingos Pains [?] e de Thereza Freyre naturais, e moradores desta Vila neto Via paterna de Miguel Ferreyra, e de Maria Pains [?] já defuntos naturais ambos desta Vila; e pela parte materna neto de João Freyre natural do Monte dos Claros da freguesia de São Matias deste Bispado; e de Catherina Dias natural desta Vila: Nasceu em os oito dias do mês de Outubro da era de mil sete Centos, e quarenta e dois anos e foi batizado solenemente em esta Igreja em os quinze dias do mesmo mês e era acima por mim Frei Manoel Rodrigues Fialho Notário Apostólico e Vigário actual desta Igreja Foram padrinhos o Reverendo Padre Andre Marques [?] do monte do Faro [?] e Margarida Thereza solteira filha de Antonio Pires defunto da Vila de Amieira; e testemunhas presentes Manoel Dias de Oliveyra e Diogo Dias do Chão da Velha de que fiz este termo que comigo assinaram dia mês ano ut supra. O Vigário Frei Manoel Rodrigues Fialho. Da testemunha Diogo [sinal de cruz] Dias. Manoel Dias de Oliveyra.",
+   "margem": "Dionizio — 8 — 15",
+   "seguro": "média",
+   "aviso": "O apelido Pains, no pai e na avó, e o nome do padrinho lêem-se com dúvida. Antes do apelido da avó há umas letras riscadas. Por cima do assento está uma nota de visita de 15 de Junho de 1742, assinada pelo Doutor Maya.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c700f764c22b447fb647008ec04ede14?isRepresentation=false&selectedFile=47642927&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}
