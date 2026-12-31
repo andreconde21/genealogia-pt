@@ -1,0 +1,96 @@
+{
+ "livro": {
+  "titulo": "Batismos de Adoufe, 1715–1753",
+  "freguesia": "Adoufe",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "batismo",
+  "anos": [
+   1715,
+   1753
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL02/001/002",
+  "docId": "6781df67eca94e6aa958e42eb0c31508",
+  "url": "https://digitarq.arquivos.pt/fileViewer/6781df67eca94e6aa958e42eb0c31508?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1729,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    63
+   ],
+   "pessoas": [
+    "Domingos",
+    "Domingos Francisco",
+    "Domingas Fernandes",
+    "Joam Fernandes Carollo",
+    "Anna",
+    "Manoel de Azevedo Dias"
+   ],
+   "resumo": "Domingos, filho de Domingos Francisco e de sua mulher Domingas Fernandes, do lugar do Couto, nasceu a 26 de Julho de 1729 e foi batizado pelo abade Manoel de Azevedo Dias, segundo o texto a 24 do mesmo mês. Padrinhos: Joam Fernandes Carollo, de Gravellos, e Anna, solteira, filha de Miguel Domingues, de Minhâva.",
+   "texto": "Em os vinte e seis dias do mês de Julho de mil e setecentos e vinte e nove anos nasceu Domingos, filho de Domingos Francisco e de sua mulher Domingas Fernandes, do lugar do Couto.\nE eu, o Abade Manoel de Azevedo Dias, o batizei e pus os santos óleos em os vinte e quatro dias do dito mês.\nForam padrinhos Joam Fernandes Carollo, do lugar de Gravellos, e Anna, solteira, filha de Miguel Domingues, de Minhâva. Fiz e assinei dia, mês e era ut supra.\nJoão [sinal: cruz] Fernandes — O Abade Manoel de Azevedo Dias",
+   "margem": "Domingos do Couto",
+   "seguro": "alta",
+   "aviso": "O assento é contraditório: diz que nasceu a vinte e seis de Julho e que recebeu os santos óleos a vinte e quatro do dito mês. Os dois dias leem-se bem.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/6781df67eca94e6aa958e42eb0c31508?isRepresentation=false&selectedFile=53549394&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1735,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    83
+   ],
+   "pessoas": [
+    "Anna",
+    "Roza",
+    "Domingos Jorge",
+    "Luiza Alves",
+    "Andre Pires",
+    "Domingas Fernandes Coutinha",
+    "Antonio Alves de Meyrelles"
+   ],
+   "resumo": "Rosa, filha natural de Anna, solteira, e neta de Domingos Jorge e Luiza Alves, do lugar do Couto, nasceu a 10 de Janeiro de 1735 e foi batizada a 16 pelo padre António Alves de Meireles, de Borbelinha. Padrinhos: André Pires e Domingas Fernandes Coutinha, mulher de António Fernandes.",
+   "texto": "Em os dez dias do mês de Janeiro do ano de mil e setecentos e trinta e cinco nasceu Roza, filha natural de Anna, solteira, e esta filha de Domingos Jorge e de Luiza Alves, do lugar do Couto desta freguesia.\nE eu, o Padre Antonio Alves de Meyrelles, de Borbelinha, de licença do Reverendo Abade, a batizei e pus os santos óleos em os dezasseis dias do sobredito mês.\nForam padrinhos Andre Pires, e madrinha Domingas Fernandes Coutinha, mulher de Antonio Fernandes, todos do lugar do Couto. Fiz e assinei dia, mês e ano ut supra.\nO Padre Antonio Alves de Meyrelles\nAndre Pires",
+   "margem": "Roza",
+   "seguro": "alta",
+   "aviso": "O pai não é nomeado.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/6781df67eca94e6aa958e42eb0c31508?isRepresentation=false&selectedFile=53549417&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1740,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    112
+   ],
+   "pessoas": [
+    "Domingas",
+    "Antonio",
+    "Fransisco Pimenta",
+    "Marja Lourensa",
+    "Domingos",
+    "Izabel Coutinha",
+    "Manoel Ayres de Azevedo"
+   ],
+   "resumo": "António, filho de Domingas, solteira, do lugar do Couto, e de pai incerto, nasceu a 10 de Junho de 1740 e foi batizado a 17 pelo abade Manoel Ayres de Azevedo. Domingas era filha de Francisco Pimenta e de Maria Lourença. Padrinhos: Domingos, solteiro, filho de Andre Fernandes, de Testeyra (leitura duvidosa), e Isabel Coutinha, filha de António Gonçalves, já defunto.",
+   "texto": "Em os dez dias do mês de Junho de mil e setecentos e quarenta anos nasceu Antonio, filho de Domingas, solteira, do lugar do Couto, pai incerto; e esta Domingas, solteira, filha de Fransisco Pimenta e de Marja Lourensa.\nE eu, o Abade Manoel Ayres de Azevedo, o batizei e pus os santos óleos em os dezassete dias do dito mês.\nForam padrinhos Domingos, solteiro, filho de Andre Fernandes, de Testeyra [?], e madrinha Izabel Coutinha, filha de Antonio Gonsalves, já defunto, todos do lugar do Couto desta freguesia de Santa Maria de Adoufe. Fiz e assinei dia, mês e era ut supra.\nDomingos Alveres — O Abade Manoel Ayres de Azevedo",
+   "margem": "Antonio [?]",
+   "seguro": "média",
+   "aviso": "O pai é declarado incerto. «Testeyra», partido em duas linhas, é a leitura mais provável, mas a letra que abre a segunda linha é duvidosa. O nome na margem está muito sumido. O padrinho é no texto só «Domingos, solteiro, filho de Andre Fernandes»; a assinatura diz Domingos Alveres. O nome «Azevedo» no canto da folha é a rubrica do livro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/6781df67eca94e6aa958e42eb0c31508?isRepresentation=false&selectedFile=53549443&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

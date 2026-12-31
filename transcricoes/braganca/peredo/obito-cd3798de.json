@@ -1,0 +1,60 @@
+{
+ "livro": {
+  "titulo": "Óbitos de Peredo, 1681–1743",
+  "freguesia": "Peredo",
+  "concelho": "Macedo de Cavaleiros",
+  "distrito": "Bragança",
+  "tipo": "obito",
+  "anos": [
+   1681,
+   1743
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBM/PRQ/MCD24/003/00001",
+  "docId": "cd3798de9db84000aa26e746a46d76f6",
+  "url": "https://digitarq.arquivos.pt/fileViewer/cd3798de9db84000aa26e746a46d76f6?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1705,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    49
+   ],
+   "pessoas": [
+    "Matheus Luis"
+   ],
+   "resumo": "Mateus Luís morreu a 14 de outubro de 1705, com todos os sacramentos. Fez testamento e deixou ofícios de dez padres e missas pela sua alma.",
+   "texto": "Aos quatorze de outubro de mil e setecentos e cinco anos faleceu Matheus Luis, freguês desta igreja, com todos os sacramentos, como fiel cristão. Fez testamento, deixou por sua alma dois ofícios de dez padres, missas das Chagas e agonia e as mais missas que constarem de seu testamento, e oferenda [?]. E para lembrança fiz este assento, que assinei, dia, mês e era ut supra.",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "A palavra «oferenda» está emendada. O registo não diz a terra, a idade, o estado nem o nome da mulher. A assinatura do padre não se vê na imagem.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/cd3798de9db84000aa26e746a46d76f6?isRepresentation=false&selectedFile=38514170&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1711,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    64
+   ],
+   "pessoas": [
+    "Margarida Alves",
+    "Manoel Luis"
+   ],
+   "resumo": "Margarida Alves, viúva, morreu a 23 de fevereiro de 1711 e foi enterrada dentro da igreja. Encarregou do testamento o filho Manoel Luis, solteiro.",
+   "texto": "Margarida Alves, viúva, freguesa desta igreja de Santa Caterina, faleceu desta vida presente aos vinte e três dias do mês de fevereiro da era de mil e setecentos e onze. Fez testamento, deixou dois ofícios de oito padres, e as missas das Chagas e agonia, e outras mais por sua alma. Foi enterrada dentro desta igreja. É seu testamenteiro seu filho Manoel Luis, solteiro. E por verdade fiz este, que assino, mês, era ut supra.\nO Padre Domingos da Rocha [...]",
+   "margem": "Fevereiro [abreviado]",
+   "seguro": "alta",
+   "aviso": "O registo não diz de quem era viúva. O último apelido do padre não se lê.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/cd3798de9db84000aa26e746a46d76f6?isRepresentation=false&selectedFile=38514195&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

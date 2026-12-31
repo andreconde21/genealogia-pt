@@ -1,0 +1,45 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Adoufe, 1811–1819",
+  "freguesia": "Adoufe",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "casamento",
+  "anos": [
+   1811,
+   1819
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL02/002/043",
+  "docId": "d463baf5cf92421d91187156621245ed",
+  "url": "https://digitarq.arquivos.pt/fileViewer/d463baf5cf92421d91187156621245ed?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1815,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Manoel Fernandes",
+    "Joze Fernandes",
+    "Maria Fernandes",
+    "Joanna Alves Pimenta",
+    "Manoel Alves Pimenta",
+    "Thereza Fernandes Coutinha",
+    "Manoel Alves Coutinho"
+   ],
+   "resumo": "Manoel Fernandes casou com Joanna Alves Pimenta, ambos do Couto, em Fevereiro, ao que parece no dia 6, de 1815. Eram parentes em segundo grau e tiveram dispensa. Os pais do noivo já tinham morrido.",
+   "texto": "Aos seis [?] dias do mês de Fevereiro do ano de mil e oitocentos e quinze [?], nesta Igreja de Santa Maria de Adoufe, eu, o Padre Pedro Joze Fernandes dos Santos, Coadjutor desta freguesia de Adoufe, assisti ao Matrimónio que, com todas as formas, solenidades, denunciações e dispensa do Excelentíssimo Delegado de [...] Santidade, cometida ao Excelentíssimo Vigário Capitular do Arcebispado, no segundo grau de consanguinidade, aí celebrou\nManoel Fernandes, filho de Joze Fernandes e Maria Fernandes, ambos já defuntos,\ncom Joanna Alves Pimenta, filha legítima de Manoel Alves Pimenta e Thereza Fernandes Coutinha, todos do lugar do Couto, desta freguesia.\nForam testemunhas o Reverendo Padre Joze Manoel Alves Pires e Manoel Alves Coutinho, solteiro, ambos do lugar do Couto, desta freguesia. Para constar fiz este assento, era ut supra.\nO Padre Joze Manoel Alves Pires\nO Coadjutor Pedro Joze Fernandes dos Santos\nManoel Alves",
+   "margem": "Manoel Fernandes, Joanna [...]",
+   "seguro": "média",
+   "aviso": "O dia e o ano foram emendados por cima: lê-se «seis» (antes parece ter estado «sete») e «quinze» (antes parece ter estado «quatorze»). Uma palavra antes de «Santidade» e parte da nota da margem estão tapadas.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/d463baf5cf92421d91187156621245ed?isRepresentation=false&selectedFile=53546439&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

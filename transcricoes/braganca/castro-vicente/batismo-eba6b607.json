@@ -1,0 +1,43 @@
+{
+ "livro": {
+  "titulo": "Batismos de Castro Vicente, 1689–1715",
+  "freguesia": "Castro Vicente",
+  "concelho": "Mogadouro",
+  "distrito": "Bragança",
+  "tipo": "batismo",
+  "anos": [
+   1689,
+   1715
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/MGD08/001/0004M",
+  "docId": "eba6b607ad4744b8baea71deebf8a4e2",
+  "url": "https://digitarq.arquivos.pt/fileViewer/eba6b607ad4744b8baea71deebf8a4e2?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1690,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Joseph",
+    "João Pires",
+    "Maria",
+    "Maria M",
+    "Alvaro de Saa"
+   ],
+   "resumo": "Joseph, filho de João Pires e de sua mulher Maria, nasceu a 1 de abril de 1690 e foi batizado no dia 9, na vila de Castro Vicente. O padrinho era cavaleiro da Ordem de Cristo e familiar do Santo Ofício (a Inquisição); a madrinha era irmã dele.",
+   "texto": "Aos nove dias do mês de abril de mil e seisc[...]ta anos, nesta vila de Castro [?] Vicente e igreja matriz [...]cente, eu, Alvaro de Saa, abade desta vila, bapt[...] a Joseph, filho de João Pires e de sua mulher Maria M[...], desta vila, solenemente. Só não levou os santos óleos por não ser em tempo.\nE foram seus padrinhos Vicente de Sa[...] e Moraes, desta dita vila, cavaleiro professo da Ordem de Christo e familiar do Santo Ofício, e madrinha A[...]tazia de Moraes, irmã do dito Vicente de Sa[...]; e nasceu ao primeiro do dito mês e ano. E por verdade fiz este assento em o mesmo dia, mês e ano acima.\nO Abade Alvaro de Sá",
+   "margem": "Vila\nJoseph\nano de 1690\nLevou os santos óleos tanto que chegaram.\nSá",
+   "seguro": "média",
+   "aviso": "A borda direita da folha está rasgada: a dezena do ano só se lê na margem (1690) e do apelido da mãe só resta o M inicial. Do nome da madrinha leem-se a inicial A e o fim «tazia». O apelido do pai está abreviado («Piz»). A margem diz que os santos óleos foram dados mais tarde, quando chegaram.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/eba6b607ad4744b8baea71deebf8a4e2?isRepresentation=false&selectedFile=38235577&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

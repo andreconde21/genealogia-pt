@@ -1,0 +1,210 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Borbela, 1645–1694",
+  "freguesia": "Borbela",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "casamento",
+  "anos": [
+   1645,
+   1694
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL05/002/014",
+  "docId": "83955649849041cb919a67f14da2cb66",
+  "url": "https://digitarq.arquivos.pt/fileViewer/83955649849041cb919a67f14da2cb66?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1651,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    21,
+    22
+   ],
+   "pessoas": [
+    "Diogo Gaspar",
+    "Maria Francisca",
+    "Dioguo Gaspar",
+    "Maria Gonçalves",
+    "Francisco Martins",
+    "Domingas Jorge",
+    "Gaspar da Fonseca",
+    "Francisco Fernandes",
+    "Manoel da Costa Aranha"
+   ],
+   "resumo": "Diogo Gaspar, da Cruz, viúvo de Domingas Dias, casou com Maria Francisca, da Portela, em Borbela, a 18 de junho de 1651. O pai do noivo e a mãe da noiva já tinham morrido.",
+   "texto": "Ano do Senhor de mil e seiscentos e cinquenta e um ano, e aos dezoito dias do mês de junho do dito ano, eu, Manoel da Costa Aranha, Abade desta paroquial igreja de Santa Maria de Borbella, termo e comarca de Villa Real, Arcebispado de Braga, dadas primeiro as denunciações na forma do sagrado Concílio Tridentino, sessão 24, cap. 1.º de reformatione Matrimonii, e não houve impedimento, e havido primeiro mútuo consentimento de um e outro contraentes, ajuntei legitimamente em Matrimónio:\na Diogo Gaspar, viúvo, que foi casado com Domingas Dias, filha de Domingos Dias, o velho, e de sua legítima mulher Catharina Joam, já defuntos, e moradores que foram no lugar da Timpeira, desta minha freguesia, e assim [?] o declarei [?] nas denunciações, e filho de Dioguo Gaspar, já defunto, e de sua legítima mulher Maria Gonçalves, moradores à Cruz,\ne Maria Francisca, filha de Francisco Martins e de sua legítima mulher Domingas Jorge, já defunta, moradores na Portella, todos desta minha freguesia;\nestando a tudo por testemunhas presentes, que eu nominatim tomei, Gaspar da Fonseca, morador na Cruz, e Francisco Fernandes, morador na Portella, e Lionardo [?] Gomez, morador no Paço, todos desta dita freguesia. E não tomaram as bênçãos nupciais.\nEm testemunho do qual fiz este termo que assinei. Hoje ut supra.\nManoel da Costa Aranha",
+   "margem": "Diogo Gaspar",
+   "seguro": "média",
+   "aviso": "A página está muito manchada. São duvidosas as palavras «assim o declarei» e a forma do nome da última testemunha (Lionardo ou Leonardo).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/83955649849041cb919a67f14da2cb66?isRepresentation=false&selectedFile=53556932&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1657,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    34
+   ],
+   "pessoas": [
+    "Antonio Fernandez",
+    "Anna Fernandez",
+    "Maria Gonçalves",
+    "Domingos Rodrigues",
+    "Francisco Fernandez",
+    "Dioguo Dias",
+    "Manoel da Costa Aranha"
+   ],
+   "resumo": "Antonio Fernandez, do Souto, casou com Anna Fernandez, do Ribeiro, em Borbela, a 28 de janeiro de 1657. O pai do noivo já tinha morrido. Tomaram as bênçãos nupciais.",
+   "texto": "Ano do Senhor de mil e seiscentos e cinquenta e sete anos, e aos vinte e oito dias do mês de janeiro do dito ano, eu, Manoel da Costa Aranha, Pároco nesta paroquial igreja de Santa Maria de Borbella, termo e comarca de Villa Real, Arcebispado de Braga, dadas primeiro as denunciações na forma do sagrado Concílio Tridentino, sessão 24, cap. 1.º de reformatione Matrimonii, e havido primeiro mútuo consentimento de ambos os contraentes, e não houve impedimento, assisti e ajuntei legitimamente em Matrimónio:\na Antonio Fernandez, filho de Antonio Fernandez, já defunto, e de sua legítima mulher Maria Gonçalves, moradores no Souto,\ne a Anna Fernandez, filha de Domingos Rodrigues e de sua legítima mulher Anna Fernandez, moradores no Ribeiro, todos deste lugar e freguesia de Santa Maria de Borbella;\nestando a tudo por testemunhas presentes, que eu nominatim tomei, Francisco Fernandez, morador na Portella, e Dioguo Dias, morador no Casal, e Joam Dias, morador no Eido, todos desta dita freguesia. E tomaram as bênçãos nupciais.\nEm testemunho do qual fiz este termo que assinei. Hoje ut supra.\nManoel da Costa Aranha",
+   "margem": "Antonio Fernandes.\n[Ao lado, visto do visitador, de outra mão:] Visto na visitação de 656. [assinatura]",
+   "seguro": "alta",
+   "aviso": "A assinatura do visto do visitador não se lê com segurança.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/83955649849041cb919a67f14da2cb66?isRepresentation=false&selectedFile=53556961&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1657,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    35
+   ],
+   "pessoas": [
+    "Antonio Barreiro",
+    "Britis Pimenta",
+    "Pedro Barreiro",
+    "Ines",
+    "Simão Pimenta",
+    "Anna Francisca",
+    "Domingos Pimenta",
+    "João Francisco",
+    "Manoel da Costa Aranha"
+   ],
+   "resumo": "Britis Pimenta, dos Quartos, casou com Antonio Barreiro, viúvo, do Couto, a 1 de maio de 1657. O pai dela, Simão Pimenta, já tinha morrido. Não receberam as bênçãos por se casarem à tarde.",
+   "texto": "Ano do Senhor de mil e seiscentos e cinquenta e sete anos, e ao primeiro dia do mês de maio do dito ano, eu, Manoel da Costa Aranha, Pároco nesta paroquial igreja de Santa Maria de Borbella, termo e comarca de Villa Real, Arcebispado de Braga, dadas primeiro as denunciações na forma do sagrado Concílio Tridentino, sessão 24, cap. 1.º de reformatione Matrimonii, e por certidão do Pároco do contraente me constou serem denunciados na sua paróquia na mesma forma e não haver impedimento em ambas as paróquias, e havidos primeiro mútuos consentimentos de ambos os contraentes, assisti e ajuntei legitimamente em Matrimónio:\na Antonio Barreiro, viúvo, e morador no lugar do Couto, freguesia de Santa Maria de Adoufe, do dito termo e comarca, filho de Pedro Barreiro e de sua legítima mulher Ines Antonia, moradores no dito lugar do Couto,\ne Britis Pimenta, filha de Simão Pimenta, já defunto, e de sua legítima mulher Anna Francisca, moradores nos Quartos, desta dita freguesia;\nestando a tudo por testemunhas presentes, que eu nominatim tomei, Domingos Pimenta, e João Francisco, e Francisco Dias, o Molho [?], todos desta freguesia. E não têm as bênçãos nupciais por se receberem à tarde.\nEm testemunho do qual fiz este termo que assinei. Hoje ut supra.\nManoel da Costa Aranha",
+   "margem": "Antonio Barreiro",
+   "seguro": "média",
+   "aviso": "A seguir ao nome da última testemunha lê-se «o Molho», mas a primeira letra está borrada.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/83955649849041cb919a67f14da2cb66?isRepresentation=false&selectedFile=53556962&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1659,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    41
+   ],
+   "pessoas": [
+    "Domingos Pimenta",
+    "Isabel Gomez",
+    "Simão Pimenta",
+    "Anna Francisca",
+    "Miguel da Cunha",
+    "Maria Gomez",
+    "Francisco Alvarez",
+    "Francisco",
+    "Manoel da Costa Aranha"
+   ],
+   "resumo": "Domingos Pimenta casou com Isabel Gomez, em Borbela, a 27 de novembro de 1659. O pai do noivo e o pai da noiva já tinham morrido. Antonio Barreiro, do Couto, foi testemunha.",
+   "texto": "Ano do Senhor de mil e seiscentos e cinquenta e nove anos, e aos vinte e sete dias do mês de novembro do dito ano, eu, Manoel da Costa Aranha, Pároco nesta igreja de Santa Maria de Borbella, termo e comarca de Villa Real, deste Arcebispado de Braga, dadas primeiro as denunciações na forma do sagrado Concílio Tridentino, sessão 24, cap. 1.º de reformatione Matrimonii, e não houve impedimento, e havido primeiro mútuo consentimento de ambos os contraentes, assisti e ajuntei legitimamente por palavras de presente in matrimonio:\na Domingos Pimenta, filho legítimo de Simão Pimenta, já defunto, e de sua legítima mulher Anna Francisca,\ne a Isabel Gomez, filha legítima de Miguel da Cunha, já defunto, e de sua legítima mulher Maria Gomez, todos moradores na Lagea, desta dita freguesia;\nestando a tudo por testemunhas presentes, que eu nominatim tomei, Francisco Alvarez, morador na Rocadas, e Francisco, filho de Joam Dias, morador no Eido, ambos desta freguesia, e Antonio Barreiro, morador no lugar do Couto, freguesia de Santa Maria de Adoufe, do dito termo.\nE tomaram as bênçãos nupciais. Em testemunho do que fiz este termo que assinei. Hoje ut supra.\nManoel da Costa Aranha",
+   "margem": "[...] Pimenta [canto da folha roto]",
+   "seguro": "alta",
+   "aviso": "O canto da folha está roto e falta o nome próprio na margem.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/83955649849041cb919a67f14da2cb66?isRepresentation=false&selectedFile=53556969&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1664,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    55
+   ],
+   "pessoas": [
+    "Antonio Gaspar",
+    "Anna Lourença",
+    "Diogo Gaspar",
+    "Maria Lourença",
+    "Sebastião Vas",
+    "Domingos Ferreira",
+    "Lionardo Gomes"
+   ],
+   "resumo": "Antonio Gaspar, da Cruz, casou com Anna Lourença, da Laja, em Borbela, a 25 de fevereiro de 1664. A mãe do noivo e os dois pais da noiva já tinham morrido.",
+   "texto": "Aos vinte e cinco dias do mês de fevereiro e ano de mil e seiscentos e sessenta e quatro anos, eu, o Padre Antonio da Costa, Cura nesta igreja de Santa Maria de Borbella, termo e comarca de Villa Real, dadas primeiro as denunciações na forma do sagrado Concílio Tridentino, sessão 24, cap. 1.º de Reformatione Matrimonii, e não houve impedimento, e havido primeiro mútuo consentimento de ambos os contraentes, assisti e ajuntei legitimamente em matrimónio:\na Antonio Gaspar, filho de Diogo Gaspar e de sua legítima mulher Dominguas Dias, já defunta, moradores à Cruz,\ne a Anna Lourença, filha de Sebastião Vas e de sua legítima mulher Maria Lourença, já defuntos, e moradores que foram na Laja, todos deste lugar e freguesia de Santa Maria de Borbella;\nestando a tudo por testemunhas presentes, que eu nominatim tomei, Domingos Ferreira [?], e Antonio Rodrigues [?], e Lionardo Gomes [?], todos do dito lugar e freguesia.\nE tomaram as bênçãos nupciais. Em testemunho do que fiz este termo que assinei. Hoje ut supra.\nO Padre Antonio da Costa",
+   "margem": "Antonio Gaspar",
+   "seguro": "média",
+   "aviso": "A zona das testemunhas e da assinatura está coberta de tinta repassada: os três nomes das testemunhas são leitura provável. As palavras «as denunciações» estão repetidas na mudança de página; escreveram-se uma só vez.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/83955649849041cb919a67f14da2cb66?isRepresentation=false&selectedFile=53556980&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1685,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    78,
+    79
+   ],
+   "pessoas": [
+    "Antonio Fernandes",
+    "Marinha Fernandes",
+    "Francisco Fernandes",
+    "Pedro Martins",
+    "Anna George",
+    "Izabel Gaspar",
+    "Pedro Ribeiro",
+    "Domingos Ferreira"
+   ],
+   "resumo": "Antonio Fernandes, de Borbela, filho de Francisco Fernandes e de Izabel Gaspar, solteira, casou com Marinha Fernandes a 1 de abril de 1685. Os pais da noiva já tinham morrido e moravam no lugar da Relva.",
+   "texto": "Ao primeiro dia do mês de abril do ano de mil e seis[...] e oitenta e cinco anos, nesta igreja de Santa Maria [...] Borbella, dadas primeiro as denunciações na forma do sagrado Concílio Tridentino, assisti e juntei em matrimónio:\nAntonio Fernandes, filho de Francisco Fernandes e de Izabel Gaspar, solteira, deste lugar de Borbella,\ne Marinha Fernandes, filha de Pedro Martins e de sua mulher Anna George, já defuntos, moradores no lugar da Relva, todos desta freguesia.\nTestemunhas, que nominatim tomei, Pedro Ribeiro e Antonio Ribeiro, deste lugar de Borbella.\nFiz e assinei, era ut supra.\nDomingos Ferreira",
+   "margem": "Antonio Fernandes e [...] [borrão]",
+   "seguro": "alta",
+   "aviso": "Um borrão tapa o fim de «seiscentos» na data, uma palavra curta antes de «Borbella» e o nome da noiva na margem. «Oitenta e cinco» lê-se bem.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/83955649849041cb919a67f14da2cb66?isRepresentation=false&selectedFile=53556992&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1689,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    85
+   ],
+   "pessoas": [
+    "Antonio Fernandes",
+    "Anna Lourença",
+    "Anna Fernandes",
+    "Antonio Gaspar",
+    "João Vas",
+    "Francisco Alvares",
+    "Domingos Ferreira"
+   ],
+   "resumo": "Antonio Fernandes, do Souto, casou com Anna Lourença, da Laja, em Borbela, a 27 de julho de 1689. Foram dispensados em dobrado quarto grau de consanguinidade. Os pais do noivo já tinham morrido.",
+   "texto": "Aos vinte e sete dias do mês de julho do ano de mil e seiscentos e oitenta e nove, na forma do sagrado Concílio Tridentino recebi:\na Antonio Fernandes, filho de Antonio Fernandes, do Souto, e de sua mulher Anna Fernandes, já defuntos,\ncom Anna Lourença, filha de Antonio Gaspar e de sua mulher Anna Lourença, moradores na Laja, deste lugar de Borbella; e estes foram dispensados em dobrado quarto grau de consanguinidade.\nTestemunhas João Vas, Francisco Alvares [?] e Antonio Francisco, todos deste lugar e freguesia de Santa Maria de Borbella.\nFiz e assinei, dia, mês e era ut supra.\nDomingos Ferreira",
+   "margem": "Antonio Fernandes e Anna Lourença.",
+   "seguro": "média",
+   "aviso": "O nome da segunda testemunha está em parte tapado por um borrão e o apelido é duvidoso.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/83955649849041cb919a67f14da2cb66?isRepresentation=false&selectedFile=53557011&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

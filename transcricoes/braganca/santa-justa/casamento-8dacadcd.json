@@ -1,0 +1,100 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Santa Justa, 1860–1911",
+  "freguesia": "Santa Justa",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "casamento",
+  "anos": [
+   1860,
+   1911
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE19/002/00021",
+  "docId": "8dacadcd80c147c8a889c8a026276ea7",
+  "url": "https://digitarq.arquivos.pt/fileViewer/8dacadcd80c147c8a889c8a026276ea7?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1877,
+   "tipo": "casamento",
+   "numero": "1",
+   "imagens": [
+    23,
+    24
+   ],
+   "pessoas": [
+    "Antonio Salgueiro",
+    "Ricardina de Sá",
+    "Francisco Salgueiro Senior",
+    "Joana Rita",
+    "Manoel de Sá",
+    "Maria Romana",
+    "Angelina Gonçala",
+    "Manoel Antonio Lopes",
+    "Francisco Joze de Mesquita",
+    "Manoel Antonio Romano"
+   ],
+   "resumo": "Antonio Salgueiro, de 34 anos, viúvo de Angelina Gonçala, casou em Santa Justa a 10 de Julho de 1877 com Ricardina de Sá, jornaleira de 24 anos. Nem os noivos nem as testemunhas sabiam escrever.",
+   "texto": "Aos dez dias do mês de Julho do ano de mil oitocentos e setenta e sete, nesta Igreja Paroquial de Santa Justa, concelho de Alfândega da Fé, Diocese de Braga, na minha presença compareceram os nubentes Antonio Salgueiro e Ricardina de Sá, os quais sei serem os próprios, com todos os papéis do estilo correntes, sem impedimento algum canónico ou civil para o casamento:\nele de idade de trinta e quatro anos, viúvo de Angelina Gonçala, que faleceu nesta freguesia, natural e morador na mesma e batizado nesta Igreja, filho legítimo de Francisco Salgueiro Senior e de Joana Rita, naturais desta freguesia;\nela de idade de vinte quatro anos, solteira, natural desta freguesia, profissão jornaleira, moradora e batizada nesta freguesia, filha legítima de Manoel de Sá e de Maria Romana, naturais desta freguesia;\nos quais nubentes se receberam por marido e mulher e os uni em matrimónio, procedendo em todo este ato conforme o rito da santa madre igreja católica, apostólica, romana.\nForam testemunhas presentes, que sei serem os próprios, Manoel Antonio Lopes e Francisco Joze de Mesquita, casados, naturais desta freguesia.\nE para constar lavrei em duplicado este assento, que, depois de ser lido e conferido perante os cônjuges e testemunhas, nenhum assinou por não saber escrever. Era ut supra.\nO Encomendado Manoel Antonio Romano",
+   "margem": "N.º 1. Antonio Salgueiro, Ricardina de Sá.",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8dacadcd80c147c8a889c8a026276ea7?isRepresentation=false&selectedFile=37872196&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1906,
+   "tipo": "casamento",
+   "numero": "1",
+   "imagens": [
+    81
+   ],
+   "pessoas": [
+    "Diogo Salgueiro",
+    "Adelina do Nascimento",
+    "Antonio Joaquim Salgueiro",
+    "Ricardina Beatriz de Sá",
+    "Joanna da Encarnação"
+   ],
+   "resumo": "Diogo Salgueiro, de 22 anos, e Adelina do Nascimento, de 21, ambos jornaleiros, casaram em Santa Justa em 1906. Adelina nascera em Eucísia e vivia em Santa Justa desde criança. Não pagaram selo por serem pobres.",
+   "texto": "Aos dezoito dias do mês de Julho do ano de mil novecentos e seis, nesta igreja paroquial de Santa Justa, concelho de Alfândega da Fé, Diocese de Bragança, na minha presença compareceram os nubentes Diogo Salgueiro e Adelina do Nascimento, os quais sei serem os próprios, munidos dum alvará de licença passado em Bragança aos cinco dias do mês e ano supra, e sem impedimento algum canónico ou civil para o casamento;\nele de idade de vinte e dois anos, solteiro, natural, batizado, jornaleiro e morador nesta freguesia, filho legítimo de Antonio Joaquim Salgueiro e de Ricardina Beatriz de Sá, naturais e paroquianos desta freguesia;\ne ela de vinte e um anos de idade, solteira, natural e batizada em Eucísia, deste concelho e Diocese, jornaleira e moradora desde a infância nesta freguesia, filha ilegítima de Joanna da Encarnação, natural de Eucísia, paroquiana nesta freguesia;\nos quais nubentes se receberam por marido e mulher e os uni em matrimónio, proceden[do] [continua noutra página, que não está nas imagens]",
+   "margem": "N.º 1. [D]iogo Salgueiro e [A]delina do Nascimento.\n[Se]m selo por [ser]em pobres. Gomes.\n[O] cônjuge Adelina do Nascimento faleceu ontem em Vilarelhos [?], deste concelho. Registo de óbito n.º 58 do ano corrente. Alfândega da Fé, 5/[...]/1951. O Conservador [assinatura]",
+   "seguro": "média",
+   "aviso": "O fim do assento (testemunhas e assinaturas) está noutra página, que não faz parte das imagens. Na nota da morte de Adelina, a terra (parece Vilarelhos) é duvidosa e o mês não se lê: tanto pode ser 4 como 11.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8dacadcd80c147c8a889c8a026276ea7?isRepresentation=false&selectedFile=37872254&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1910,
+   "tipo": "casamento",
+   "numero": "1",
+   "imagens": [
+    111,
+    112
+   ],
+   "pessoas": [
+    "Antonio Guilherme",
+    "Perpetua do Espirito Santo",
+    "Matheus dos Santos",
+    "Maria Mathilde",
+    "Manoel Ignacio",
+    "Joanna da Encarnação",
+    "Maria Amelia"
+   ],
+   "resumo": "Antonio Guilherme, jornaleiro de 38 anos, casou em Santa Justa a 14 de Março de 1910 com Perpetua do Espirito Santo, jornaleira de 20 anos. Eram parentes e precisaram de uma dispensa da Igreja. O pai dela, Manoel Ignacio, esteve presente e assinou.",
+   "texto": "Aos quatorze dias do mês de Março do ano de mil novecentos e dez, nesta igreja paroquial de Santa Justa, concelho de Alfândega da Fé, diocese de Bragança, na minha presença compareceram os nubentes Antonio Guilherme e Perpetua do Espirito Santo, os quais sei serem os próprios, com todos os papéis do estilo correntes e sem impedimento algum canónico ou civil para o casamento, visto acharem-se os nubentes dispensados do impedimento de terceiro grau de consanguinidade por Breve da Nunciatura Apostólica de seis de Dezembro do ano de mil novecentos e nove;\nele de idade de trinta e oito anos, solteiro, jornaleiro, natural e batizado na freguesia da Gouveia, deste concelho e diocese, filho legítimo de Matheus dos Santos, natural da Cabreira, anexa da Gouveia, deste concelho e diocese, e de Maria Mathilde, natural de Valverde, deste concelho e diocese;\ne ela de idade de vinte anos, solteira, devidamente autorizada por seu pai, que assistiu ao casamento e deu o seu consentimento, jornaleira, natural e batizada na freguesia da Eucísia, deste concelho e diocese, moradora desde a infância nesta freguesia, filha legítima de Manoel Ignacio e Joanna da Encarnação, naturais da Eucísia;\nos quais nubentes se receberam por marido e mulher e os uni em matrimónio, procedendo em todo este ato conforme o rito da Santa Madre Igreja Católica, Apostólica, Romana.\nForam testemunhas presentes, que sei serem os próprios, Jose Francisco e sua mulher Maria Amelia, proprietários e moradores nesta freguesia.\nE para constar lavrei em duplicado este assento, que, depois de lido e conferido perante o pai da cônjuge, os cônjuges e testemunhas, só o assino com a primeira testemunha e o pai da cônjuge, por os outros não saberem escrever. Era ut supra.\nO Pai da Cônjuge Manoel Ignacio\nA Testemunha Jose Francisco\nO Pároco Raphael dos Santos Amiães [?]",
+   "margem": "N.º 1. Antonio Guilherme e Perpetua do Espirito Santo.\nO cônjuge Antonio Guilherme faleceu hoje [?] na freguesia de Eucísia, deste concelho. Registo de óbito n.º 165 do ano corrente, desta Conservatória. Alfândega da Fé, 29/12/1956. O Conservador [assinatura]\nPor baixo do assento, de outra letra: Aprovo este assento de casamento da freguesia de Santa Justa no ano de 1910. Peredo, 20 de fevereiro de 1911. O arcipreste Antonio Joaquim Villa",
+   "seguro": "média",
+   "aviso": "O apelido do pároco não é seguro. Na nota da morte de Antonio Guilherme, a palavra «hoje» é duvidosa.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8dacadcd80c147c8a889c8a026276ea7?isRepresentation=false&selectedFile=37872284&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "livro": {
+  "titulo": "Óbitos de Adoufe, 1660–1710",
+  "freguesia": "Adoufe",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "obito",
+  "anos": [
+   1660,
+   1710
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL02/003/024",
+  "docId": "32a30647f4a5410cbbc325a2c2b59123",
+  "url": "https://digitarq.arquivos.pt/fileViewer/32a30647f4a5410cbbc325a2c2b59123?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1665,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    22
+   ],
+   "pessoas": [
+    "Sufia Antonia",
+    "Domingos Gonçalves",
+    "Catherina",
+    "Joseph Gomes da Costa"
+   ],
+   "resumo": "Sofia Antónia, mulher de Domingos Gonçalves, «o genro», de Borbelinha, morreu a 15 de junho de 1665. A filha Catherina ficou herdeira.",
+   "texto": "Aos quinze dias do mês de junho de mil e seiscentos e sessenta e cinco faleceu Sufia Antonia, mulher de Domingos Gonçalves, o genro, de Borbelinha. Fez testamento, não deixou legados. Ficou herdeira sua filha Catherina do que lhe cabia.\nO Abade Joseph Gomes da Costa",
+   "margem": "Sophia Antonia. Borbelinha. Ditas as três missas. Costa. Tem quitação.",
+   "seguro": "alta",
+   "aviso": "O nome «Catherina» está escrito por cima da linha. O assento não diz de quem Domingos Gonçalves era genro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/32a30647f4a5410cbbc325a2c2b59123?isRepresentation=false&selectedFile=53545357&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1665,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    22
+   ],
+   "pessoas": [
+    "Anna Lourença",
+    "Mathias Lourenço",
+    "Joseph Gomes da Costa"
+   ],
+   "resumo": "Anna Lourença, mulher de Mathias Lourenço, de Gravelos, morreu a 15 de fevereiro de 1665. O marido ficou herdeiro.",
+   "texto": "Aos quinze de fevereiro de mil e seiscentos e sessenta e cinco faleceu Anna Lourença, mulher de Mathias Lourenço, do lugar de Gravelos. Fez testamento, não deixou legados. Herdeiro seu marido.\nO Abade Joseph Gomes da Costa",
+   "margem": "Tem quitação. Gravelos. Ditas as três missas. Anna Lourença.",
+   "seguro": "alta",
+   "aviso": "O mês está abreviado («fr.º»).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/32a30647f4a5410cbbc325a2c2b59123?isRepresentation=false&selectedFile=53545357&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1669,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    28
+   ],
+   "pessoas": [
+    "Domingos Barreiro",
+    "Domingos de Azevedo"
+   ],
+   "resumo": "Domingos Barreiro, do Couto, morreu a 3 de março, sem testamento. O ano está escrito «setenta e nove», mas a ordem dos assentos mostra que é 1669.",
+   "texto": "Aos três dias do mês de março de mil e seiscentos e setenta [assim, por sessenta] e nove anos se faleceu Domingos Barreiro, do Couto, sem testamento.\nDomingos de Azevedo",
+   "margem": "Ditas as três missas. Tem quitação.",
+   "seguro": "média",
+   "aviso": "A dezena do ano lê-se «setenta». O assento está, porém, entre um de 17 de fevereiro e outro de 23 de abril («sesenta e nove»), antes do visto de 4 de junho de 1669; dois outros assentos da mesma página têm a mesma troca. O ano é, por isso, 1669.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/32a30647f4a5410cbbc325a2c2b59123?isRepresentation=false&selectedFile=53545382&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1677,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    35
+   ],
+   "pessoas": [
+    "Gonçalo Vaz",
+    "Domingos de Azevedo"
+   ],
+   "resumo": "Gonçalo Vaz, de Gravelos, morreu a 7 de junho de 1677. Fez testamento de viva voz e deixou a mulher por herdeira.",
+   "texto": "Aos sete dias do mês de junho da era de mil e seiscentos e setenta e sete anos se faleceu Gonçalo Vaz, de Gravelos.\nFez testamento verbal, deixou a sua mulher por sua herdeira e testamenteira, e disse que seus bens d'alma se lhe fizessem conforme o uso e costume da igreja. Dia, mês, era ut supra.\nDomingos de Azevedo",
+   "margem": "Gravelos. Ditas as três missas. Tem quitação.",
+   "seguro": "alta",
+   "aviso": "O registo não diz o nome da mulher.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/32a30647f4a5410cbbc325a2c2b59123?isRepresentation=false&selectedFile=53545390&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1679,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    37
+   ],
+   "pessoas": [
+    "Domingos Gonçalves",
+    "Domingos de Azevedo"
+   ],
+   "resumo": "Domingos Gonçalves, conhecido por «genro», de Borbelinha, morreu a 22 de março de 1679, sem testamento.",
+   "texto": "Aos vinte e dois dias do mês de março de mil e seiscentos e setenta e nove anos se faleceu Domingos Gonçalves, genro, de Borbelinha, sem testamento. Dia, mês, era ut supra.\nDomingos de Azevedo",
+   "margem": "Borbelinha. Ditas as três missas. Tem quitação.",
+   "seguro": "alta",
+   "aviso": "O assento não diz de quem Domingos Gonçalves era genro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/32a30647f4a5410cbbc325a2c2b59123?isRepresentation=false&selectedFile=53545392&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1682,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    40
+   ],
+   "pessoas": [
+    "Mathias Lourenço",
+    "Domingos de Azevedo"
+   ],
+   "resumo": "Mathias Lourenço, de Gravelos, morreu a 21 de novembro de 1682. Fez testamento de viva voz e deixou os filhos por herdeiros.",
+   "texto": "Aos vinte e um dia do mês de dezembro, digo de novembro, de mil e seiscentos e oitenta e dois anos se faleceu Mathias Lourenço, de Gravelos.\nFez testamento verbal, deixou a seus filhos por seus herdeiros e testamenteiros, e disse que seus bens d'alma se lhe fizessem conforme o uso e costume da igreja. Dia, mês, era ut supra.\nDomingos de Azevedo",
+   "margem": "[Di]tas [as] três [missas] [...] [q]uitação [margem quase toda tapada por um papel]",
+   "seguro": "alta",
+   "aviso": "O padre escreveu dezembro e emendou para novembro. O registo não diz os nomes dos filhos. A margem está tapada por um papel: só se veem fins de palavras.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/32a30647f4a5410cbbc325a2c2b59123?isRepresentation=false&selectedFile=53545395&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1699,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    61
+   ],
+   "pessoas": [
+    "Francisca Lourença",
+    "Francisco Alvares",
+    "Domingos de Azevedo"
+   ],
+   "resumo": "Francisca Lourença, mulher de Francisco Alvares, do Couto, morreu a 14 de setembro de 1699. Fez testamento de viva voz e foi sepultada dentro da igreja.",
+   "texto": "Aos catorze dias do mês de setembro de mil e seiscentos e noventa e nove anos se faleceu Francisca Lourença, mulher de Francisco Alvares, do Couto. Está sepultada dentro da igreja.\nFez testamento verbal, disse que seus bens d'alma se lhe fizessem conforme o uso e costume da igreja. Está sepultada dentro da igreja.\nDia, mês, era ut supra.\nDomingos de Azevedo",
+   "margem": "Couto. Ditas as três missas. Tem quitação.",
+   "seguro": "alta",
+   "aviso": "A parte de cima da abreviatura do nome do marido («fr.co») está emendada; lê-se Francisco.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/32a30647f4a5410cbbc325a2c2b59123?isRepresentation=false&selectedFile=53545415&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1700,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    67
+   ],
+   "pessoas": [
+    "Caterinha Gonçalves",
+    "Antonio Pimenta",
+    "Domingos de Azevedo"
+   ],
+   "resumo": "Caterinha (Catharina) Gonçalves, de Borbelinha, ao que parece mulher de António Pimenta, morreu a 2 de maio de 1700. Não fez testamento e foi sepultada no adro da igreja.",
+   "texto": "Aos dois dias do mês de maio de mil e setecentos se faleceu Caterinha Gonçalves, mulher [?] de Antonio Pimenta, de Borbelinha. Está sepultada no adro da igreja. Não fez testamento.\nDia, mês, era ut supra.\nDomingos de Azevedo",
+   "margem": "Borbelinha. Ditas as três missas. Tem quitação.",
+   "seguro": "média",
+   "aviso": "A palavra entre «Gonçalves» e «de Antonio Pimenta» está abreviada e borrada: parece «m.er» (mulher), mas a mancha pode tapar letras.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/32a30647f4a5410cbbc325a2c2b59123?isRepresentation=false&selectedFile=53545421&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1704,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    74
+   ],
+   "pessoas": [
+    "Catharina Fernandes",
+    "Gonçalo Vaz",
+    "Domingos de Azevedo"
+   ],
+   "resumo": "Catharina Fernandes, viúva de Gonçalo Vaz, de Gravelos, morreu a 9 de agosto de 1704. Deixou um ofício com seis padres, três missas e outros legados, e foi sepultada no adro da igreja.",
+   "texto": "Aos nove dias do mês de agosto de mil e setecentos e quatro anos se faleceu Catharina Fernandes, viúva, mulher que ficou de Gonçalo Vaz, de Gravelos.\nFez manda, deixou um ofício de seis clérigos e três missas a vários santos, e alguns legados que constarão da manda. Está sepultada no adro da igreja. Dia, mês, era ut supra.\nDomingos de Azevedo",
+   "margem": "Gravelos. Ditas as missas. Ditas as três missas do legado. Tem satisfeito.",
+   "seguro": "alta",
+   "aviso": "«Viúva» está abreviado («va»). Depois de «ficou» há uma palavra riscada. Os legados constavam de uma «manda» à parte.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/32a30647f4a5410cbbc325a2c2b59123?isRepresentation=false&selectedFile=53545428&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1706,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    80
+   ],
+   "pessoas": [
+    "Maria",
+    "Antonio Jorge",
+    "Antonio Pires",
+    "Francisco Pimenta",
+    "Anna Coutinha",
+    "Andre Coutinho, o novo",
+    "Antonio",
+    "Padre Manoel Borges da Costa"
+   ],
+   "resumo": "Maria Pires, do Couto, morreu a 11 de outubro de 1706. Fez testamento de viva voz, pediu quatro missas pagas a tostão e deixou o marido por herdeiro.",
+   "texto": "Aos onze dias do mês de outubro de mil e setecentos e seis anos faleceu Maria [emendado; por cima: digo Maria] Pires, do lugar do Couto, desta freguesia de Santa Maria de Adoufe, comarca de Vila Real. Faleceu com todos os Sacramentos. Está sepultada na igreja.\nFez testamento verbal, deixou os usos da igreja e mais quatro missas rezadas: uma a São Bento da Cabugeira, outra à Senhora do Estremo, outra a São Domingos de Gravelos, e outra à Senhora da Guia, pagas todas a tostão. Deixou a seu marido por herdeiro e testamenteiro.\nForam testemunhas Antonio Jorge, Antonio Pires, Francisco Pimenta, Domingos Alves, filho de Antonio Gonçalves, Anna Coutinha, Andre Coutinho, o novo, e Antonio, solteiro, filho de Catharina Fernandes, viúva, todos do lugar do Couto, da dita freguesia.\nO Padre Manoel Borges da Costa",
+   "margem": "Ditas as três missas. Dita a missa de São Domingos. Tem satisfeito. Azevedo.",
+   "seguro": "alta",
+   "aviso": "O nome próprio está emendado, e o padre repetiu por cima, entre cruzes, «digo Maria». Uma mancha tapa parte de «setecentos». O apelido de Domingos «Alves» está abreviado («Alz»), e tanto pode ser Alves como Alvares. O registo não diz o nome do marido.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/32a30647f4a5410cbbc325a2c2b59123?isRepresentation=false&selectedFile=53545433&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1708,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    87
+   ],
+   "pessoas": [
+    "Antonio",
+    "Antonio Coutinho",
+    "Maria Pires"
+   ],
+   "resumo": "António, solteiro, do Couto, morreu a 15 de dezembro de 1708, com todos os sacramentos e sem testamento, e foi sepultado dentro da igreja. O pai era António Coutinho; a mãe, Maria Pires, já tinha morrido.",
+   "texto": "Em os quinze dias do mês de dezembro de mil e setecentos e oito anos faleceu com todos os sacramentos Antonio, solteiro, filho de Antonio Coutinho e de Maria Pires, já defunta, do lugar do Couto, desta freguesia.\nNão fez testamento. Está sepultado dentro na igreja. Em verdade que fiz este que assinei, era ut supra.\nO Padre Leandro Teixeira",
+   "margem": "Couto\nAntonio, solteiro\n[três traços]",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/32a30647f4a5410cbbc325a2c2b59123?isRepresentation=false&selectedFile=53545440&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1709,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    91
+   ],
+   "pessoas": [
+    "Antonio Pimenta",
+    "Joam Pires",
+    "Gonçallo Gonçalves",
+    "Manoel Rodrigues",
+    "Joam Gonçalves",
+    "Manoel de Azevedo Dias"
+   ],
+   "resumo": "António Pimenta, viúvo, de Borbelinha, morreu a 4 de dezembro de 1709. Fez testamento de viva voz, pediu várias missas e deixou meio terço ao filho António Pimenta. Foi sepultado dentro da igreja.",
+   "texto": "Antonio Pimenta, viúvo, do lugar de Borbelinha, desta freguesia de Santa Maria de Adoufe, faleceu com todos os Sacramentos em os quatro dias do mês de dezembro de mil e setecentos e nove anos.\nFez testamento por palavra. Deixou que por sua alma lhe fizessem os usos e costumes da Igreja, e que seus herdeiros lhe mandassem dizer três missas: uma a Nossa Senhora do Estremo, outra a Nossa Senhora da Guia, outra a Nossa Se..., digo outra a São Gonçalo; e a estas missas não declarou a esmola. Mais deixou que lhe mandassem dizer as missas das Chagas, e que deixava o seu meio terço a seu filho Antonio Pimenta.\nEstá sepultado dentro na igreja.\nForam testemunhas Joam Pires, e Gonçallo Gonçalves, e Manoel Rodrigues, e Joam Gonçalves, barbeiro, todos de Borbelinha.\nDeixou por seus herdeiros a seus filhos, e por testamenteiro a seu filho Antonio Pimenta.\nJoam + Pires. Gonçallo + Gonçalves. Manoel Rodrigues. Joam Gonçalves.\nO Abade Manoel de Azevedo Dias",
+   "margem": "Missas ditas [três traços]",
+   "seguro": "alta",
+   "aviso": "O registo não diz o nome da mulher.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/32a30647f4a5410cbbc325a2c2b59123?isRepresentation=false&selectedFile=53545444&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

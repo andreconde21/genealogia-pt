@@ -1,0 +1,47 @@
+{
+ "livro": {
+  "titulo": "Batismos de Pombal, 1861",
+  "freguesia": "Pombal",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "batismo",
+  "anos": [
+   1861,
+   1861
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE09/001/00002",
+  "docId": "1815ca36845a4897bb74e317f334ce54",
+  "url": "https://digitarq.arquivos.pt/fileViewer/1815ca36845a4897bb74e317f334ce54?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1861,
+   "tipo": "batismo",
+   "numero": "3",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Antonio José",
+    "Manoel José Leitão",
+    "Francisca d'Assumpção",
+    "Bernardo Leitão",
+    "Maria do Carmo",
+    "João Baptista",
+    "Maria Carrelota Martins",
+    "José Joaquim Ferreira",
+    "João Francisco d'Oliveira Rainha"
+   ],
+   "resumo": "Antonio José nasceu a 18 de fevereiro de 1861 e foi batizado no dia 28, no Pombal, filho de Manoel José Leitão e de Francisca d'Assumpção, jornaleiros. O padrinho era secretário da Câmara de Alfandega da Fé.",
+   "texto": "Aos vinte oito dias de fevereiro de mil oitocentos sessenta e um, pelas duas horas da tarde, na igreja paroquial desta freguesia de Santa Marinha do Pombal, concelho de Alfandega da Fé, arciprestado do mesmo nome, arcebispado de Braga, eu, o presbítero João Francisco d'Oliveira Rainha, reitor desta freguesia, batizei solenemente e pus os Santos Óleos a uma criança do sexo masculino a que dei o nome de Antonio José, que nasceu no dia dezoito do dito mês e ano;\nfilho legítimo de Manoel José Leitão e de sua mulher Francisca d'Assumpção, jornaleiros, recebidos e paroquianos nesta freguesia;\nneto paterno de Bernardo Leitão e de sua mulher Maria do Carmo, da Sarseda, na Beira, e materno de João Baptista, natural de Val de Lobo, no bispado de Bragança, e de sua mulher Maria Carrelota Martins, desta freguesia do Pombal.\nPadrinho José Joaquim Ferreira, secretário da Câmara de Alfandega da Fé, dita, os quais todos conheço serem os próprios.\nE para constar lavrei em duplicado o presente assento de batismo, que, depois de lido e conferido perante o padrinho, comigo assinou. Era ut supra.\nO reitor João Francisco d'Oliveira Rainha\nO padrinho José Joaquim Ferreiras [?]",
+   "margem": "N.º 3\nDia 28\nMês fevereiro\nAno 1861",
+   "seguro": "alta",
+   "aviso": "O nome próprio do padrinho está emendado no texto; a assinatura confirma José Joaquim. Não é claro se «da Sarseda, na Beira» se refere só à avó paterna ou também ao avô.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/1815ca36845a4897bb74e317f334ce54?isRepresentation=false&selectedFile=37853025&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

@@ -1,0 +1,287 @@
+{
+ "livro": {
+  "titulo": "Batismos de Aboim das Choças, 1711–1776",
+  "freguesia": "Aboim das Choças",
+  "concelho": "Arcos de Valdevez",
+  "distrito": "Viana do Castelo",
+  "tipo": "batismo",
+  "anos": [
+   1711,
+   1776
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVCT/PRQ/PAVV01/001/00004",
+  "docId": "9b99fe2fd790448ebd4abd87e4f6fc4f",
+  "url": "https://digitarq.arquivos.pt/fileViewer/9b99fe2fd790448ebd4abd87e4f6fc4f?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1763,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    150
+   ],
+   "pessoas": [
+    "Constança Maria",
+    "Antonio Fernandes Lima",
+    "Joanna Maria Rodrigues"
+   ],
+   "resumo": "Batismo de Constança Maria, do lugar do Souto, filha de Antonio Fernandes Lima e de Joanna Maria Rodrigues. O próprio abade foi padrinho; a madrinha foi uma sobrinha dele, D. Constança de Lira e Lima Sotomayor, de Lapela, termo de Monção.",
+   "texto": "Constança Maria filha legitima de Antonio Fernandes Lima, e de sua molher Joanna Maria Rodrigues do lugar do Souto desta freguezia de Santo Estevão de Aboim, termo dos Arcos, neta pella parte paterna de Santos Fernandes, e de sua molher Paula Barboza do dito lugar, e freguezia, e pella materna neta de Bento Dantas, e de sua molher Catharina Rodrigues da freguezia de Sam Thome da Aguiã, do mesmo termo, Nasceu aos sette dias de Março de mil sette centos sacenta e tres annos, e aos treze dias do dito mez foi baptizada solemnemente por mim Francisco Xavier de Lima Barboza Sottomayor Abade desta Igreja, e fui Padrinho, e Madrinha minha sobrinha Dona Constança de Lira, e Lima Sotomayor filha legitima de Luis Antonio de Barros Lima Sotomayor, e de Dona Jacinta Andrèa de Lira Preira e Castro Sotomayor da freguezia de Lapela, termo de Monção, estando por testemunhas meu sobrinho Jozè de Lima, e Castro Sottomayor, e João Lopes Barros desta freguezia e para constar fis este termo que asigno dia, mez, era, ut supra. / O Abade Francisco Xavier de Lima Barboza Sotomayor / D. Constansa Maria de Lira / Joze de Lima e Castro Sottomayor / João Lopes Barros",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "O texto chama à madrinha «Constança de Lira, e Lima Sotomayor»; ela assina «Constansa Maria de Lira». O apelido «Preira» está escrito assim.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9b99fe2fd790448ebd4abd87e4f6fc4f?isRepresentation=false&selectedFile=51826272",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1763,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    150,
+    151
+   ],
+   "pessoas": [
+    "Jozè",
+    "Francisco de Brito",
+    "Izabel Pereira Fernandes"
+   ],
+   "resumo": "Batismo de Jozè, do lugar do Villar, filho de Francisco de Brito e de Izabel Pereira Fernandes. O avô paterno era padre e a avó paterna solteira. A madrinha foi Maria, meia-irmã do pai.",
+   "texto": "Jozè filho legitimo de Francisco de Brito, e de sua molher Izabel Pereira Fernandes do lugar do Villar, desta freguezia de Santo Estevão de Aboim, termo dos Arcos, neta [assim, por neto] pella parte Paterna do Padre Francisco de Brito, e de Maria Barboza solteira da freguezia de Sabadim, e pella materna neto de João Fernandes, e de sua segunda molher Ines Pereira do dito lugar do Villar, e freguezia, e todos do dito termo: nasceu aos tres dias do mez de Junho de mil sette centos sacenta e tres annos, foi Baptizado solemnemente aos sinco dias do dito mez, e anno, por mim Francisco Xavier de Lima Barboza Sotomayor Abade desta freguezia, forão Padrinhos digo e foi Madrinha Maria solteira meya Irmã do Pay do Baptizado, filha de Manoel Cerqueira, e de sua molher a sobredita Maria Barboza da freguezia de Sabadim, e de prezente moradora nesta, estando por testemunhas meu sobrinho Antonio de Lima Pereira Sotomayor, e João Luis de Abreu, e Brito, e João Affonso desta freguezia, e para constar fis este assento dia, mez, e anno ut supra / O Abade Francisco Xavier de Lima Barboza Sotomayor / João Luis de Abreu e Brito / Antonio de Lima Pereira Sottomayor / João Affonso",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "A tinta está muito sumida na passagem de uma página para a outra; «tres» (dia do nascimento) lê-se com esforço. O padre escreveu «forão Padrinhos» e corrigiu-se com «digo e foi Madrinha».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9b99fe2fd790448ebd4abd87e4f6fc4f?isRepresentation=false&selectedFile=51826272",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1763,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    151
+   ],
+   "pessoas": [
+    "Bento",
+    "Manoel de Barros",
+    "Gracia de Faria"
+   ],
+   "resumo": "Batismo de Bento, do lugar do Villar, filho de Manoel de Barros e de Gracia de Faria. A madrinha foi Leonarda, solteira, irmã da mãe.",
+   "texto": "Bento filho legitimo de Manoel de Barros, e de sua molher Gracia de Faria do lugar do Villar desta freguezia de Aboim, termo dos Arcos, neto pella parte paterna de Dionizio de Barros, e de sua molher Angela Barboza do dito lugar, e pella materna, neto de Jeronimo de Faria, e de sua molher Guiomar Gomes do lugar da Longra desta dita freguezia, nasceo aos coatro de Julho de mil sete centos, sacenta, e tres annos, foi baptizado solemnemente, aos onze dias do dito mez, solemnemente por mim Francisco Xavier de Lima Barboza Sotomayor Abade desta freguezia; foi Madrinha Leonarda solteira filha dos sobreditos Jeronimo de Faria, e Guiomar Gomes, estando mais por testemunhas o Padre Sylvestre Gomes, e juntamente meus sobrinhos Felis de Barros Lyra Sotomayor, Antonio de Lima Pereira Sotomayor, e Joze de Lima e Castro Sotomayor. e para constar fis este termo dia, mez, era ut supra / O Abade Francisco Xavier de Lima Barboza Sotomayor / O Padre Silvestre Gomes / Felix de Barros Lira Sottomayor / Antonio de Lima Pereira Sottomayor / Joze de Lima e Lira Sottomayor",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "«Solemnemente» está escrito duas vezes no original. O sobrinho do abade é «Joze de Lima e Castro» no texto e assina «Joze de Lima e Lira».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9b99fe2fd790448ebd4abd87e4f6fc4f?isRepresentation=false&selectedFile=51826273",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1763,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    151
+   ],
+   "pessoas": [
+    "Joanna Luiza",
+    "Joam Luis de Abreu",
+    "Maria Thereza Sanches de Araujo"
+   ],
+   "resumo": "Batismo de Joanna Luiza, do lugar do Villar, filha de Joam Luis de Abreu e de Maria Thereza Sanches de Araujo. O avô paterno era sargento-mor; os avós maternos eram da vila de Monção.",
+   "texto": "Joanna Luiza filha legitima de Joam Luis de Abreu, e de sua molher Maria Thereza Sanches de Araujo, do lugar do Villar desta freguezia, de Santo Estevão de Aboim, termo dos Arcos, neta do Sargento Mayor Manoel dos Guimarains, e Brito, e de sua molher D. Anna Alves Gondim esta natural da freguezia de Serdal, termo de Vallença, e aquelle do dito lugar do Villar, e freguezia, estes pella parte paterna; E pella materna netta de Miguel Vàs de Araujo, e de sua molher Francisca dos Santos da Villa de Monção: Nasceo aos dois de Setembro de mil sette centos sacenta, e tres annos, e foi baptizada solemnemente pello Padre Sylvestre Gomes Cura desta freguezia aos sinco do dito mez, e anno. forão Padrinhos Manoel Luis de Araujo, e sua filha Luiza Maria da freguezia de Alvora, prezente as testemunhas Gonçalo de Freitas, e João Affonso meus freguezes. E para constar fis este termo que asigno com o Padre Cura, e com o Padrinho, e testemunhas, dia mez, era ut supra. / O Abbade Francisco Xavier de Lima Barboza Sotomayor / O Padre Silvestre Gomes / Manoel Luis de Araujo Barros / Gonçalo de Freitas / João Affonso",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "«Alvora», freguesia dos padrinhos, está mal formado na letra. Na assinatura do padrinho, «Araujo» está em abreviatura.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9b99fe2fd790448ebd4abd87e4f6fc4f?isRepresentation=false&selectedFile=51826273",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1763,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    152
+   ],
+   "pessoas": [
+    "Antonio",
+    "Antonia",
+    "João Rodrigues Carvalho",
+    "Domingas Fernandes"
+   ],
+   "resumo": "Batismo de Antonio, do lugar de Aboim, filho de Antonia, solteira, e de pai incerto. Uma nota posterior emenda o assento: filho legítimo de Antonio de Brito e de Antonia Rodrigues.",
+   "texto": "Antonio filho de Antonia solteira, filha esta de João Rodrigues Carvalho, e de sua molher Domingas Fernandes ja defunta do lugar de Aboim desta freguezia de Santo Estevão de Aboim, termo dos Arcos; Pay incerto; Nasceu aos seis de Septembro de mil sette centos sacenta e tres annos, foi Baptizado solemnemente aos doze do dito mez, e anno, pello Padre Sylvestre Gomes Cura desta Igreja. forão Padrinhos João Paulo de Araujo Veuvo, e Antonia de Brito molher de Francisco de Barros Fernandes do sobredito lugar de Aboim, e par constar fis este assento que asigno dia mez, hera ut supra / O Abade Francisco Xavier de Lima Barboza Sotomayor / O Padre Cura Silvestre Gomes",
+   "margem": "[por cima da primeira linha, letra posterior] He Filho legitimo de Antonio de Brito e de Antonia Rodrigues [rubrica] / [margem esquerda, letra posterior] Vaj a ordem pera emenda [?] no fim deste livro [rubrica]",
+   "seguro": "média",
+   "aviso": "O corpo do assento lê-se bem; a dúvida está nas duas notas posteriores, esbatidas, e nas rubricas que as fecham.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9b99fe2fd790448ebd4abd87e4f6fc4f?isRepresentation=false&selectedFile=51826274",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1763,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    152
+   ],
+   "pessoas": [
+    "Francisco",
+    "Manoel Rodrigues",
+    "Maria Rodrigues"
+   ],
+   "resumo": "Batismo de Francisco, do lugar das Choças, filho de Manoel Rodrigues e de Maria Rodrigues. Foram padrinhos o padre Francisco Ferreira da Costa e a sobrinha dele, Francisca Luiza.",
+   "texto": "Francisco filho legitimo de Manoel Rodrigues, e de sua molher Maria Rodrigues do lugar das Choças desta freguezia de Santo Estevão de Aboim, termo dos Arcos, netto pella parte paterna de Estevão Rodrigues, e de sua molher Theadozia Rodrigues; e pella materna neto de João Rodrigues, e de sua molher Maria Rodrigues todos moradores do dito lugar das Choças, desta freguezia, Nasceu aos quinze de Setembro de mil sete centos sacenta, e tres annos, foi Baptizado solemnemente aos dezoito dias do dito mez, e anno, por mim Francisco Xavier de Lima Barboza Sotomayor Abade desta dita freguezia: forão Padrinhos o Padre Francisco Ferreira da Costa, e sua sobrinha Francisca Luiza solteira do lugar das choças, freguezia de Alvora: estando por testemunhas o Padre Sylveste Gomes, e Manoel Villar de Faria meus freguezes. E para constar fis este termo que com elles asigno, dia, mez, hera, ut supra. / O Abade Francisco Xavier de Lima Barboza Sotomayor / Padre Francisco Ferreira da Costa / O Padre Silvestre Gomes / Manoel Vilar de Faria",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "«Theadozia» e «Sylveste» estão escritos assim. A mãe e a avó materna têm ambas o nome Maria Rodrigues.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9b99fe2fd790448ebd4abd87e4f6fc4f?isRepresentation=false&selectedFile=51826274",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1763,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    152
+   ],
+   "pessoas": [
+    "Bento",
+    "Francisco Rodrigues",
+    "Maria Rodrigues"
+   ],
+   "resumo": "Batismo de Bento, do lugar de Sà, filho de Francisco Rodrigues e de Maria Rodrigues. O avô materno, Santos Rodrigues, e o filho deste, Estevão, foram testemunhas. Uma nota de margem regista a morte da criança a 15 de outubro de 1765.",
+   "texto": "Bento filho legitimo de Francisco Rodrigues, e de sua molher Maria Rodrigues, do lugar de de Sà, desta freguezia de Santo Estevão de Aboim, termo dos Arcos, neto pella parte paterna de João Rodrigues, e de sua molher Maria Rodrigues do lugar do Cazal freguezia de Santo Andre da Portela, e pella materna neto de Santos Rodrigues, e de sua molher Andreza Gomes, do lugar da Longra, desta dita freguezia de Aboim, e todos do dito termo, Nasceu aos doze dias do mes de Novembro de mil sette centos sacenta, e tres annos, foi baptizado solemnemente aos dezasete dias do dito mez, e anno, por mim Francisco Xavier de Lima Barboza Sottomayor Abbade desta Igreja de Aboim, forão Padrinhos Manoel Mendes Galvão, e sua molher Izabel Maria Mendes da Costa da freguezia de Eyras, estando mais prezente por testemunhas Santos Rodrigues Avo materno do Baptizado, e seu filho Estevão, e para constar fis este termo que asigno, dia, mez era ut supra / O Abbade Francisco Xavier de Lima Barboza Sotomayor / Manoel Mendes Galvão / da testemunha Santos (sinal) Rodrigues / De Estevão Rodrigues",
+   "margem": "falecido a 15 de 8br.º [outubro] de 1765",
+   "seguro": "alta",
+   "aviso": "«de de Sà»: a palavra «de» está repetida na mudança de linha. Só Santos Rodrigues assina com um sinal; Estevão escreveu o nome.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9b99fe2fd790448ebd4abd87e4f6fc4f?isRepresentation=false&selectedFile=51826274",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1764,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    153
+   ],
+   "pessoas": [
+    "Roza",
+    "João de Souza",
+    "Brizida Soares"
+   ],
+   "resumo": "Batismo de Roza, do lugar do Villar de Baixo, filha de João de Souza e de Brizida Soares. As duas avós têm o mesmo nome, Maria de Souza. A seguir ao assento está um visto de visitação de 2 de março de 1764.",
+   "texto": "Roza filha legitima de João de Souza, e de sua molher Brizida Soares do lugar do Villar de Baixo desta freguezia de Santo Estevão de Aboim, termo dos Arcos, netta pella parte paterna de Francisco Cerqueira natural desta dita freguezia, e de sua molher Maria de Souza da freguezia de Santa Maria de Alvora, e pella materna neta de Francisco Mendes Soares, e de sua molher Maria de Souza do dito lugar do Vilar, nasceu aos dezanove dias do mez de Janeiro de mil sete centos sacenta e coatro annos, foi baptizada solemnemente aos vinte, e tres dias do dito mes, e anno, por mim Francisco Xavier de Lima Barboza Sotomayor Abbade desta Igreja, forão Padrinhos Francisco Rodrigues Carvalho, e sua molher Roza Maria Soares meus freguezes. Estando por testemunhas o Alferes João Luis de Abreu, e Brito, e Francisco Soares solteiro tyo da Baptizada todos do dito lugar, e freguezia. E para constar fis este termo que asigno com o Padrinho, e testemunhas dia, mez, era ut supra. / O Abbade Francisco Xavier de Lima Barboza Sotomayor / do Padrinho Francisco (sinal de cruz) Rodrigues / João Luis de Abreu / Francisco Soares de [...]",
+   "margem": "[à cabeça da página] 1764 / [por baixo do assento] Visto em Vizitação de 2 de Março de 1764 O Arcipreste [?]",
+   "seguro": "média",
+   "aviso": "O «i» do meio de «Brizida» pode ser um «e». O fim da assinatura de Francisco Soares não se lê. O visto está por baixo do assento, não na margem lateral.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9b99fe2fd790448ebd4abd87e4f6fc4f?isRepresentation=false&selectedFile=51826275",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1764,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    153
+   ],
+   "pessoas": [
+    "Francisco Jozè",
+    "Jozè Narcizo de Queiros",
+    "Roza Fernandes",
+    "Antonio de Queiros",
+    "Dona Barbora Maria de Cobian, e Baldéz"
+   ],
+   "resumo": "Batismo de Francisco Jozè, filho de Jozè Narcizo de Queiros e de Roza Fernandes, familiares da Caza da Arrotea, em Sabadim. O avô paterno era natural de «Sanse», cidade da província de «Bergonha», no reino de França, e a avó paterna de Salamanca. O pai chamava-se antes Manoel de Queirós: para poder casar, o arcebispo de Braga mandou-o batizar sub conditione, por não constar o seu batismo por causa de guerras.",
+   "texto": "Francisco Jozè filho legitimo de Jozè Narcizo de Queiros e de sua molher Roza Fernandes da freguezia de Sabadim, e assistentes por familiares na Caza da Arrotea da dita freguezia, e de prezente freguezes nesta freguezia de Santo Estevão de Aboim, termo dos Arcos, por Decreto de Sua Alteza Serenissima, Neto pella parte paterna de Antonio de Queiros natural de Sanse Cidade da Provincia de Bergonha no Reyno de França, e de sua molher Dona Barbora Maria de Cobian, e Baldéz natural da Cidade de Salamanca, Reyno de Espanha; e pella materna neto de Antonio Fernandes, e de sua molher Maria Rodrigues, esta natural da freguezia de Sabadim do dito termo dos Arcos, e aquelle natural da Villa de Ponte do Lima, Rua do Pinheiro, Nasceo aos vinte e coatro de Março de mil sette centos sacenta, e coatro annos, foi Baptizado solemnemente aos doze de Abril do dito anno por mim Francisco Xavier de Lima Barboza Sotomayor Abbade desta freguezia de Aboim, e lhe pus os Santos Oleos; forão Padrinhos Francisco de Pallares Brandão, e sua molher Dona Jozefa Bernarda de Mello, e com procuração desta asestiu ao Baptismo Luis de Pallares Brandão Irmão do Padrinho da Caza da Arrotea freguezia de Sabadim, e de prezente meus freguezes. E declaro que o sobredito Jozè Narcizo de Queiros, se chama assim por ser mandado Baptizar sub conditione por Sua Alteza o Senhor Dom Gaspar Arcebispo de Braga, para haver de cazar, e por cauza de Guerras não constar de seu Baptismo, que de antes se chamava Manoel de Queirós. E para constar fis este termo que com os Padrinhos, e meu sobrinho Jozè de Lima asignamos dia mez, era ut supra. / O Abbade Francisco Xavier de Lima Barboza Sotomayor / Francisco de Pallares Brandão / Luis de Pallares Brandão / Joze de Lima Lira Sottomayor",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "«Narcizo de Queiros», na primeira linha, está apertado no fim da linha, em letra mais miúda; o nome repete-se por inteiro na declaração final. «Sanse» e «Bergonha» leem-se bem e ficam como o padre os escreveu. «Cobian» é a leitura mais provável do apelido da avó paterna.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9b99fe2fd790448ebd4abd87e4f6fc4f?isRepresentation=false&selectedFile=51826275",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1764,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    154
+   ],
+   "pessoas": [
+    "Quiteria",
+    "Jeronimo Barboza",
+    "Maria de Faria"
+   ],
+   "resumo": "Batismo de Quiteria, do lugar da Longra, filha de Jeronimo Barboza e de Maria de Faria. O padre cura não lhe pôs os santos óleos por ainda os não haver; uma nota de margem diz que veio recebê-los a 27 de maio de 1764.",
+   "texto": "Quiteria filha legitima de Jeronimo Barboza, e de sua molher Maria de Faria do lugar da Longra desta freguezia de Santo Estevão de Aboim termo dos Arcos, neta pella parte paterna de Manoel Barboza, e de sua molher Antonia Fernandes do lugar da Rotea; e pella materna de Jeronimo de Faria, e de sua molher Guiomar Gomes do dito lugar da Longra, e todos desta freguezia de Aboim, nasceo aos tres do mez de Mayo de mil sete centos sacenta, e coatro annos, foi baptizada aos sete dias do dito mez, e anno pello Padre Cura Sylvestre Gomes solenemente, e lhe não pos os Santos Oleoz por hinda os não haver; forão Padrinhos Bonifacio Gomes, e Quiteria solteira filha de Manoel de Barros todos meus freguezes, e por testemunhas asestirão Antonio de Lima Preira Sotomayor, e Joze de Lima Lyra Sotomayor meus sobrinhos, e para constar Eu Francisco Xavier de Lima Barboza Sotomayor Abbade desta Igreja, que com os ditos, e meu Padre Cura asigno dia mes era ut supra / O Abbade Francisco Xavier de Lima Barboza Sotomayor / O Padre Cura Silvestre Gomes / Bonifacio Gomes / Antonio de Lima Sottomayor / Jozé de Lima Lira Sottomayor",
+   "margem": "Veyo aos Santos oleos em 27 de Mayo de 1764 Lima Sotomayor [rubrica]",
+   "seguro": "alta",
+   "aviso": "O Q maiúsculo deste padre parece um G: «Quiteria» tem a mesma inicial que ele usa em «Queiros» no assento anterior. Falta no original o «fis este termo» depois de «para constar Eu».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9b99fe2fd790448ebd4abd87e4f6fc4f?isRepresentation=false&selectedFile=51826261",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1764,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    154
+   ],
+   "pessoas": [
+    "Francisco",
+    "Manoel da Costa Malheiro",
+    "Roza Cerqueira"
+   ],
+   "resumo": "Batismo de Francisco, do lugar das Choças, filho de Manoel da Costa Malheiro e da sua terceira mulher, Roza Cerqueira. Os padrinhos foram João da Costa, solteiro, e uma tia dele. Não lhe puseram os santos óleos por ainda os não haver; veio recebê-los a 27 de maio.",
+   "texto": "Francisco filho legitimo de Manoel da Costa Malheiro, e de sua terceira molher Roza Cerqueira do Lugar das Choças desta freguezia de Santo Estevão de Aboim, termo dos Arcos, netto pella parte paterna de Paulo da Costa, e de sua molher Maria Rodrigues da freguezia de Alvora, e pella materna neto de Francisco Affonso, e de sua molher Antonia Cerqueira da freguezia de Loureda do dito termo, Nasceo aos dous dias do mez de Mayo de mil sette centos sacenta, e coatro annos, foi Baptizado solemnemente aos doze dias do dito mez, e anno por mim Francisco Xavier de Lima Barboza Sotomayor Abbade desta Igreja, e lhe não puz os santos oleos, por hinda os não haver: forão Padrinhos João da Costa solteiro, e sua tya Izabel Rodrigues Veuva de Manoel da Costa ferreiro do dito lugar das Choças, estando por testemunhas João Troncozo, e Sebastião Passeiro meus familiares, e para constar fiz este asento que com elles asigno dia, mez, era, ut supra / O Abbade Francisco Xavier de Lima Barboza Sotomayor / João da Costa Ferreira [?] / da testemunha Sebastião (sinal de cruz) Passeiro / da testemunha João (sinal de cruz) Troncozo",
+   "margem": "Veyo aos Santos oleos Mayo 27 de 1764 Lima Sotomayor [rubrica]",
+   "seguro": "média",
+   "aviso": "O padrinho é «João da Costa» no texto; na assinatura há mais uma abreviatura, talvez «Ferreira». «Passeiro» pode ler-se também «Parreiro».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9b99fe2fd790448ebd4abd87e4f6fc4f?isRepresentation=false&selectedFile=51826261",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1764,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    154
+   ],
+   "pessoas": [
+    "Antonio Jozè",
+    "Antonio Joze Esteves de Araujo",
+    "Maria Fernandes"
+   ],
+   "resumo": "Batismo de Antonio Jozè, do lugar da Rothea, filho de Antonio Joze Esteves de Araujo e de Maria Fernandes. A madrinha fez-se representar por procuração. Uma nota de margem regista a morte da criança a 30 de novembro do mesmo ano.",
+   "texto": "Antonio Jozè filho legitimo de Antonio Joze Esteves de Araujo, e de sua molher Maria Fernandes do lugar da Rothea desta freguezia de Santo Estevão de Aboim, termo dos Arcos, Neto pella parte paterna de Belchior Esteves, e de sua molher Izabel de Araujo, e pella materna Neto de Manoel Barboza, e de sua molher Antonia Fernandes todos desta dita freguezia; só o Avo Paterno natural da Petada freguezia de Cabreiro do mesmo termo: Nasceo aos doze dias, dias do mez de Julho de mil sete centos sacenta, e coatro annos, foi Baptizado solemnemente, e com os sanctos oleos aos quinze do dito mez, e anno, por mim Francisco Xavier de Lima Barboza Sotomayor Abbade desta Parochial Igreja de Aboim: forão Padrinhos Antonio Joze de Brito Lyria, e sua Irmã [palavra riscada] Maria de Brito, filhos de Luis Alves Prègo, e de sua molher Laura Maria de Brito Lyria, da freguezia de Santa Maria de Alvora; e com Procuração da Madrinha assestiu ao Baptismo o Padre Sylvestre Gomes Cura desta Igreja, estando mais prezente João Luis de Abreu e Britto meu freguez; E para constar fis este termo que com elles asigno dia, mez era ut supra / O Abbade Francisco Xavier de Lima Barboza Sotomayor / Antonio de Brito Lyria / O Padre Silvestre Gomes / João Luis de Abreu e Brito",
+   "margem": "falesceu aos 30 de 9br.º [novembro] de dito anno de 1764",
+   "seguro": "alta",
+   "aviso": "A palavra «dias» está repetida na data do nascimento. A palavra riscada antes de «Maria de Brito» parece ser «inteira». Na nota de margem, o último algarismo do ano está sumido, mas a nota diz «do dito ano».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9b99fe2fd790448ebd4abd87e4f6fc4f?isRepresentation=false&selectedFile=51826261",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

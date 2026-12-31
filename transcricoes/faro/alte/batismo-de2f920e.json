@@ -1,0 +1,361 @@
+{
+ "livro": {
+  "titulo": "Batismos de Alte, 1621–1673",
+  "freguesia": "Alte",
+  "concelho": "Loulé",
+  "distrito": "Faro",
+  "tipo": "batismo",
+  "anos": [
+   1621,
+   1673
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/TT/PRQ/PLLE02/001/B1",
+  "docId": "de2f920e3cad45f4820c2a93ca0135e5",
+  "url": "https://digitarq.arquivos.pt/fileViewer/de2f920e3cad45f4820c2a93ca0135e5?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1621,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    61
+   ],
+   "pessoas": [
+    "Margarida",
+    "Domingos Vaz",
+    "Ines Dias",
+    "Domingos da Ponte",
+    "Maria Vaz",
+    "Francisco Dias"
+   ],
+   "resumo": "Batismo de Margarida, filha de Domingos Vaz e Ines Dias, moradores na Peninha, a 19 de dezembro de 1621.",
+   "texto": "Aos dezanove dias do mês de dezembro de 1621 anos, baptizei a Margarida, filha de Domingos Vaz e de Ines Dias, moradores na Peninha. Foram padrinhos Domingos da Ponte, morador na freguesia da vila de Loulé, e Maria Vaz, moradora nesta freguesia; e por verdade assinei. [...] Francisco Dias.",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "Entre «assinei» e a assinatura há uma palavra borrada que não se lê.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/de2f920e3cad45f4820c2a93ca0135e5?isRepresentation=false&selectedFile=26386737&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1621,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    61
+   ],
+   "pessoas": [
+    "Thome",
+    "Estevão Luis",
+    "Simoa",
+    "Andre Vaz",
+    "Balthesar dos Reis"
+   ],
+   "resumo": "Batismo de Thome, filho de Estevão Luis e de Simoa [...], pelo cura Balthesar dos Reis, a 23 (?) de dezembro de 1621. O padrinho era das Cernadas e a madrinha da Corte.",
+   "texto": "Thome, filho de Estevão Luis e de Simoa [...], foi baptizado pelo padre Balthesar dos Reis, cura em esta igreja de Alte. Foram padrinhos Andre Vaz [?], das Cernadas, e Ines [?] Vaz, da Corte. Por verdade fiz este termo, que assinei, em 23 [?] de dezembro de 621 anos. Balthesar dos Reis.",
+   "margem": "Thome",
+   "seguro": "baixa",
+   "aviso": "Tinta da página oposta decalcada por cima do assento. O apelido da mãe está numa abreviatura terminada em «co» que não se desdobra com segurança. O apelido do padrinho, o nome da madrinha e o segundo algarismo do dia (3 ou 5) são duvidosos.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/de2f920e3cad45f4820c2a93ca0135e5?isRepresentation=false&selectedFile=26386737&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1622,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    61
+   ],
+   "pessoas": [
+    "Maria",
+    "Maria Mendes",
+    "Domingos Fernandes",
+    "Barbora Vicente",
+    "Francisco Dias"
+   ],
+   "resumo": "Batismo de Maria, filha de Francisco Jorge e de Maria Mendes, a 3 de janeiro de 1622, na igreja de Nossa Senhora da Assunção de Alte, pelo padre coadjutor Francisco Dias.",
+   "texto": "Era de 1622. Aos três dias do mês de janeiro da era de mil e seiscentos e vinte e dois anos, o padre Francisco Dias, coadjutor nesta igreja de Nossa Senhora da Assunção de Alte, baptizou a Maria, filha de Francisco [?] Jorge e de Maria Mendes [?], sua mulher. Foram padrinhos Domingos Fernandes e Barbora Vicente; e por verdade mandou fazer este termo, que assinou. Francisco Dias.",
+   "margem": "Maria",
+   "seguro": "média",
+   "aviso": "O nome próprio do pai está numa abreviatura no canto da página («f.co») e o apelido da mãe parece abreviado «Mides»; nenhum dos dois é seguro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/de2f920e3cad45f4820c2a93ca0135e5?isRepresentation=false&selectedFile=26386737&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1622,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    61
+   ],
+   "pessoas": [
+    "Manoell",
+    "Catherina Guomes",
+    "Antonio Simois",
+    "Maria Correa",
+    "Balthesar dos Reis"
+   ],
+   "resumo": "Batismo de Manoell, filho de Br.to Simois e de Catherina Guomes, a 6 de janeiro de 1622, pelo cura Balthesar dos Reis.",
+   "texto": "Aos seis dias do mês de janeiro da era de mil e seiscentos e vinte e dois anos, o padre Balthesar dos Reis, cura nesta igreja de Alte, baptizou a Manoell, filho de Br.to [?] Simois e de Catherina Guomes. Foram padrinhos Antonio Simois e Maria Correa; e por verdade mandei fazer este termo, que assinei. Reis.",
+   "margem": "Manoel",
+   "seguro": "média",
+   "aviso": "O nome próprio do pai está abreviado («Br.to» ou «B.to») e não se desdobra com segurança. A assinatura é só «Reis», com uma cruz por cima.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/de2f920e3cad45f4820c2a93ca0135e5?isRepresentation=false&selectedFile=26386737&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1622,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    61
+   ],
+   "pessoas": [
+    "Barbora",
+    "Pedro Gomes",
+    "Izabel Gonçalves",
+    "Bartolomeu Vaz",
+    "Margarida Afonso",
+    "Balthesar dos Reis"
+   ],
+   "resumo": "Batismo de Barbora, filha de Pedro Gomes e de Izabel Gonçalves, a 16 de janeiro de 1622; o padrinho era de Messines.",
+   "texto": "Barbora, filha de Pedro Gomes e de Izabel Gonçalves, foi baptizada pelo padre Balthesar dos Reis, cura em a igreja de Alte. Foram padrinhos Bartolomeu Vaz, de Messines, e Margarida Afonso, deste lugar. Por verdade fiz este termo, que assinei, em 16 de janeiro de 622 anos. O cura Balthesar dos Reis.",
+   "margem": "Barbora",
+   "seguro": "alta",
+   "aviso": "Nomes abreviados no original: «p.o» (Pedro ou Pero), «glz» (Gonçalves), «Beu» (Bartolomeu), «a.o» (Afonso).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/de2f920e3cad45f4820c2a93ca0135e5?isRepresentation=false&selectedFile=26386737&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1622,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    61
+   ],
+   "pessoas": [
+    "Gaspar",
+    "Ines Velha",
+    "Domingos Afonso",
+    "Domingos Luis",
+    "Balthesar dos Reis"
+   ],
+   "resumo": "Batismo de Gaspar, filho de Bar. Queimado e de Ines Velha, a 23 de janeiro de 1622; o padrinho era da freguesia de São Bartolomeu de Messines.",
+   "texto": "Gaspar, filho de Bar. [?] Queimado e de Ines Velha, foi baptizado pelo padre Balthesar dos Reis, cura em esta igreja de Alte. Foram padrinhos Domingos Afonso, da freguesia de São Bartolomeu de Messines, e Domingos Luis, desta freguesia. Por verdade fiz este termo, que assinei, em 23 de janeiro de 622. O cura Balthesar dos Reis.",
+   "margem": "Gaspar",
+   "seguro": "média",
+   "aviso": "O nome do pai está abreviado: se for «bar», é a abreviatura que este cura usa para Balthesar; se for «bart», é Bartolomeu. O apelido da mãe parece escrito «Velhe». O nome do batizado está abreviado «Gar» no texto e na margem.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/de2f920e3cad45f4820c2a93ca0135e5?isRepresentation=false&selectedFile=26386737&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1622,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    62
+   ],
+   "pessoas": [
+    "Bartolomeu",
+    "Pedro Gomes",
+    "Leanor Gonçalves",
+    "Gaspar Afonso Cavaquo",
+    "Izabel Martins",
+    "Balthesar dos Reis"
+   ],
+   "resumo": "Batismo de Bartolomeu, filho de Pedro Gomes e de Leanor Gonçalves, a 30 de janeiro de 1622.",
+   "texto": "Bartolomeu, filho de Pedro Gomes e de Leanor Gonçalves, foi baptizado pelo padre Balthesar dos Reis, cura em esta igreja de Alte. Foram padrinhos Gaspar Afonso Cavaquo e Izabel Martins [?]. Por verdade fiz este termo, que assinei, em 30 de janeiro de 622. O cura Balthesar dos Reis.",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "O apelido da madrinha está abreviado e pode ser «miz» (Martins) ou «nuz» (Nunes). Outros nomes abreviados: «Beu» (Bartolomeu), «p.o» (Pedro ou Pero), «glz» (Gonçalves).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/de2f920e3cad45f4820c2a93ca0135e5?isRepresentation=false&selectedFile=26386738&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1622,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    62
+   ],
+   "pessoas": [
+    "Antonio",
+    "Francisco Martins",
+    "Gracia Marques",
+    "Manoel Afonso Barregam",
+    "Maria Esteves",
+    "Balthesar dos Reis"
+   ],
+   "resumo": "Batismo de Antonio, filho de Francisco Martins e de Gracia Marques, a 2 (?) de fevereiro de 1622. Uma nota no fim do assento de Maria diz que os três, Antonio, Maria e João, foram batizados «numa água».",
+   "texto": "Antonio, filho de Francisco Martins e de Gracia Marques, foi baptizado pelo padre Balthesar dos Reis, cura em a igreja de Alte. Foram padrinhos Manoel Afonso Barregam e Maria Esteves. Por verdade fiz este termo, que assinei, em 2 [?] de fevereiro de 622. O cura Balthesar dos Reis.",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "O algarismo do dia está manchado. O apelido do pai está abreviado «miz» (Martins).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/de2f920e3cad45f4820c2a93ca0135e5?isRepresentation=false&selectedFile=26386738&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1622,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    62
+   ],
+   "pessoas": [
+    "João",
+    "Antonio Lopes",
+    "Maria Luis",
+    "Gaspar Afonso",
+    "Anna Dias",
+    "Balthesar dos Reis"
+   ],
+   "resumo": "Batismo de João, filho de Antonio Lopes e de Maria Luis, no mesmo dia do assento anterior.",
+   "texto": "João, filho de Antonio Lopes e de Maria Luis, foi baptizado pelo padre Balthesar dos Reis. Foram padrinhos Gaspar Afonso, do Cerro, e Anna Dias. Por verdade fiz este termo, que assinei, dia, mês e era ut supra. O cura Balthesar dos Reis.",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "A data vem por remissão («ut supra») ao assento anterior, onde o algarismo do dia (2) está manchado.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/de2f920e3cad45f4820c2a93ca0135e5?isRepresentation=false&selectedFile=26386738&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1622,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    62
+   ],
+   "pessoas": [
+    "Maria",
+    "Manoel Gonçalves",
+    "Margarida Vaz",
+    "Sylvestre Vaz",
+    "Catherina Vicente",
+    "Balthesar dos Reis"
+   ],
+   "resumo": "Batismo de Maria, filha de Manoel Gonçalves e de Margarida Vaz, no mesmo dia dos dois assentos anteriores. O cura anotou que os três, Antonio, Maria e João, se batizaram numa água.",
+   "texto": "Maria, filha de Manoel Gonçalves e de Margarida Vaz, foi baptizada pelo padre cura. Foram padrinhos Sylvestre Vaz, de Meriquão [?], e Catherina Vicente. Por verdade fiz este termo, que assinei, dia, mês e era ut supra. Os três, Antonio, Maria e João, se baptizaram numa água. O cura Balthesar dos Reis.",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "O nome do lugar do padrinho («Meriquão») não é seguro. A data vem por remissão («ut supra») aos assentos anteriores, onde o algarismo do dia (2) está manchado.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/de2f920e3cad45f4820c2a93ca0135e5?isRepresentation=false&selectedFile=26386738&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1622,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    62
+   ],
+   "pessoas": [
+    "Bras",
+    "Ines Guerreira",
+    "Domingos Dias",
+    "Anna Vaz",
+    "Francisco Dias"
+   ],
+   "resumo": "Batismo de Bras, filho de Br.to Martins e de Ines Guerreira, a 9 de fevereiro de 1622; o padrinho era da freguesia de Paderne.",
+   "texto": "Aos nove dias do mês de fevereiro de 1622, baptizei a Bras, filho de Br.to [?] Martins e de Ines Guerreira [?]. Foram padrinhos Domingos Dias, da freguesia de Paderne, e Anna Vaz, moradora nesta freguesia; e por verdade assinei. Francisco Dias.",
+   "margem": "Bras",
+   "seguro": "média",
+   "aviso": "O nome próprio do pai está abreviado («br.to») e não se desdobra com segurança; o apelido da mãe está abreviado «guerr.a». O nome do batizado está esbatido no texto, mas lê-se na margem.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/de2f920e3cad45f4820c2a93ca0135e5?isRepresentation=false&selectedFile=26386738&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1622,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    62
+   ],
+   "pessoas": [
+    "Maria",
+    "Antonio Fernandes",
+    "Ines Francisca",
+    "Maria Marques",
+    "Balthesar dos Reis"
+   ],
+   "resumo": "Batismo de Maria, filha de Antonio Fernandes e de Ines Francisca, feito em casa por Maria Marques; o cura pôs-lhe os santos óleos a 12 de fevereiro de 1622.",
+   "texto": "Maria, filha de Antonio Fernandes e de Ines Francisca, foi baptizada em casa por Maria Marques; e eu, o padre Balthesar dos Reis, cura em esta igreja de Alte, lhe pus os santos óleos em 12 de fevereiro de 1622. O cura Balthesar dos Reis.",
+   "margem": "Maria",
+   "seguro": "média",
+   "aviso": "A tinta decalcada da página oposta cobre parte de «Marques», de «Alte lhe pus os santos» e do ano. O assento data os santos óleos, não o batismo em casa.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/de2f920e3cad45f4820c2a93ca0135e5?isRepresentation=false&selectedFile=26386738&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1622,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    62
+   ],
+   "pessoas": [
+    "Margarida",
+    "Bartolomeu Luis",
+    "Manoel Gomes",
+    "Briatis Afonso",
+    "Balthesar dos Reis"
+   ],
+   "resumo": "Batismo de Margarida, filha de Bartolomeu Luis e de Margarida M[...]z, a 16 de fevereiro de 1622. O padrinho era do Outeiro.",
+   "texto": "Margarida, filha de Bartolomeu Luis e de Margarida M[...]z, foi baptizada pelo padre Balthesar dos Reis, cura em a igreja de Alte. Foram padrinhos Manoel Gomes, do Outeiro [?], e Briatis Afonso. Por verdade fiz este termo, que assinei, em 16 de fevereiro de 622. O cura Balthesar dos Reis.",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "O apelido da mãe está abreviado («mioz», com sinal de abreviatura) e não se desdobra com segurança. Há tinta decalcada da página oposta sobre as linhas dos padrinhos; o lugar do padrinho parece escrito «cuteiro».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/de2f920e3cad45f4820c2a93ca0135e5?isRepresentation=false&selectedFile=26386738&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1622,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    62
+   ],
+   "pessoas": [
+    "Gaspar",
+    "Alberto Pires",
+    "Catherina Gomes",
+    "Joanna Gomes",
+    "Balthesar dos Reis"
+   ],
+   "resumo": "Batismo de Gaspar, filho de Alberto Pires e de Catherina Gomes, a 17 de fevereiro de 1622; o padrinho era da Peninha.",
+   "texto": "Gaspar, filho de Alberto Pires e de Catherina Gomes, foi baptizado pelo padre Balthesar dos Reis, cura em esta igreja de Alte. Foram padrinhos Pedro [?] Martins [?], da Peninha, e Joanna Gomes. Por verdade fiz este termo, que assinei, em 17 de fevereiro de 622. O cura Balthesar dos Reis.",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "O nome do padrinho está abreviado e emendado: parece «P.o miz» (Pedro Martins), mas o apelido também pode ser «nuz» (Nunes).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/de2f920e3cad45f4820c2a93ca0135e5?isRepresentation=false&selectedFile=26386738&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

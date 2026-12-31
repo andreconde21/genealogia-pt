@@ -1,0 +1,43 @@
+{
+ "livro": {
+  "titulo": "Batismos de Vilares da Vilariça, 1893",
+  "freguesia": "Vilares da Vilariça",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "batismo",
+  "anos": [
+   1893,
+   1893
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE20/001/00033",
+  "docId": "e5b7998d6bf940c9857b762c05ca0960",
+  "url": "https://digitarq.arquivos.pt/fileViewer/e5b7998d6bf940c9857b762c05ca0960?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1893,
+   "tipo": "batismo",
+   "numero": "12",
+   "imagens": [
+    9
+   ],
+   "pessoas": [
+    "Maria das Neves",
+    "João Manoel Terencio",
+    "Antonia Nasaré de Sá",
+    "Maria das Neves Boliano",
+    "João Antonio Fernandes"
+   ],
+   "resumo": "Maria das Neves nasceu em Villares da Villariça a 6 de Abril de 1893, às onze da noite, filha natural de Josofina [?] Barbora Terencio, jornaleira; o pai não é nomeado. Uma nota à margem, datada de Bragança, 28 de Junho de 1947, diz que ficou viúva de Manuel António Pires.",
+   "texto": "Aos seis dias do mês de Maio do ano de mil oitocentos e noventa e três, nesta Igreja paroquial de Santa Catharina dos Villares da Villariça, Concelho de Alfandega da Fé, Diocese de Bragança, batizei solenemente um indivíduo do sexo feminino, a quem dei o nome de Maria das Neves, que nasceu nesta freguesia às onze horas da noite do dia seis de Abril do dito ano, filha natural de Josofina [?] Barbora Terencio, jornaleira, natural, paroquiana e moradora nesta mesma freguesia;\nneta materna de João Manoel Terencio e Antonia Nasaré de Sá.\nForam seus padrinhos Manoel Maria Teras [?] e Maria das Neves Boliano [?], solteiros, jornaleiros, os quais todos sei serem os próprios.\nE para constar lavrei em duplicado este assento, que foi lido e conferido perante os padrinhos, que não assinam por não saberem escrever. Era ut supra.\nO Pároco Encomendado João Antonio Fernandes",
+   "margem": "N.º 12. Maria das Neves. Não leva selo por ser pobre. Fernandes\nFicou viúva de Manuel António Pires. Registo número oitenta e oito de Alfândega. Emolumento um escudo e cinquenta centavos. Bragança, vinte e oito de Junho de mil novecentos e quarenta e sete. [rubrica]",
+   "seguro": "média",
+   "aviso": "O nome da mãe (Josofina ou Josefina) e os apelidos dos padrinhos (Teras, Feras ou Peras; Boliano) são duvidosos. A nota não diz a data da morte do marido.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e5b7998d6bf940c9857b762c05ca0960?isRepresentation=false&selectedFile=37875238&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

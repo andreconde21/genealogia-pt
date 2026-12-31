@@ -1,0 +1,49 @@
+{
+ "livro": {
+  "titulo": "Batismos de Vilarelhos e Santa Justa, 1883",
+  "freguesia": "Vilarelhos e Santa Justa",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "batismo",
+  "anos": [
+   1883,
+   1883
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE19/001/00036",
+  "docId": "64607364c8f04a6f90fe412caa7af37e",
+  "url": "https://digitarq.arquivos.pt/fileViewer/64607364c8f04a6f90fe412caa7af37e?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1883,
+   "tipo": "batismo",
+   "numero": "8",
+   "imagens": [
+    6,
+    7
+   ],
+   "pessoas": [
+    "Diogo Arestides",
+    "Antonio Joaquim Salgueiro",
+    "Ricardina Biatris de Sá",
+    "Francisco Salgueiro",
+    "Joana Rita",
+    "Manoel de Sá",
+    "Maria das Dores",
+    "Joze Antonio O Choa",
+    "Maria O Choa",
+    "Manoel Antonio Romano"
+   ],
+   "resumo": "Diogo Arestides nasceu em Santa Justa a 2 de Setembro de 1883, às quatro da tarde, filho dos jornaleiros Antonio Joaquim Salgueiro e Ricardina Biatris de Sá. O padrinho era um estudante, Joze Antonio O Choa. As notas à margem dizem que casou com Ester da Ressurreição e que morreu em Vilarelhos a 28 de Abril de 1962.",
+   "texto": "Aos vinte dois dias do mês de Setembro do ano de mil e oitocentos e oitenta e três, na Igreja Paroquial de Santa Justa, anexa a esta freguesia de São Thome de Villarelhos, concelho de Alfandega da Fé, Bispado de Bragança, batizei solenemente a um indivíduo do sexo masculino, a quem dei o nome de Diogo Arestides, e que nasceu na freguesia de Santa Justa às quatro horas da tarde do dia dois do supradito mês e ano, filho legítimo de Antonio Joaquim Salgueiro, jornaleiro, e de Ricardina Biatris de Sá, jornaleira, naturais da freguesia de Santa Justa, e na mesma foram recebidos, e nela são paroquianos e moradores;\né neto paterno de Francisco Salgueiro e Joana Rita, e materno de Manoel de Sá e de Maria das Dores.\nForam padrinhos Joze Antonio O Choa, solteiro, estudante, e madrinha Maria O Choa, solteira, os quais todos sei serem os próprios.\nE para constar lavrei em duplicado este assento, que, depois de ser lido e conferido perante os padrinhos, comigo assinaram. Era ut supra.\nOs padrinhos\nJosé Ochôa\nMaria Ochôa\nO Encomendado Manoel Antonio Romano",
+   "margem": "N.º 8. Diogo Arestides.\n[N.º 1] Casou canonicamente com Ester da Ressurreição. Transcrição número [...] [passa à página seguinte, tapada pelo selo] [...]quenta e sete. [assinatura]\nN.º 2. Faleceu em Vilarelhos às vinte e quatro horas do dia vinte e oito de Abril último. Boletim número três mil trezentos e um, maço quatro. Em três de Maio de mil novecentos e sessenta e dois. [rubrica]\n[sobre o selo] Villarelhos 20 [?] de Setembro de 1883 três Romano",
+   "seguro": "alta",
+   "aviso": "O selo tapa quase toda a primeira nota à margem; do fim só se lê «[...]quenta e sete». O dia escrito sobre o selo (20) é provável.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/64607364c8f04a6f90fe412caa7af37e?isRepresentation=false&selectedFile=37872597&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

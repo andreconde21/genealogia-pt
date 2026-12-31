@@ -1,0 +1,63 @@
+{
+ "livro": {
+  "titulo": "Óbitos de Agrobom, 1702–1720",
+  "freguesia": "Agrobom",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "obito",
+  "anos": [
+   1702,
+   1720
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBM/PRQ/AFE01/003/0001M",
+  "docId": "592024cebb074b7e99156236883c6543",
+  "url": "https://digitarq.arquivos.pt/fileViewer/592024cebb074b7e99156236883c6543?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1706,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    14
+   ],
+   "pessoas": [
+    "Miguel Gonçalves",
+    "Pedro Fernandes",
+    "Manoel Gonçalves"
+   ],
+   "resumo": "Miguel Gonçalves, da quinta das Felgueiras, morreu a 30 de janeiro de 1706. Fez testamento, deixou um ofício com nove clérigos e algumas missas, e nomeou testamenteiro Pedro Fernandes (apelido duvidoso), da mesma quinta.",
+   "texto": "Miguel Gonçalves, da quinta das Felgueiras, freguês desta igreja, morreu aos trinta dias do mês de janeiro de mil e setecentos e seis; recebeu todos os sacramentos necessários; fez testamento na nota de Manoel Gonçalves; deixou um ofício de três lições com nove clérigos, e algumas missas; e por testamenteiro a Pedro Fernandes [?], da mesma quinta. E para que conste fiz este termo, que assinei, era ut supra.\nJoão de Almeida [?] Pimentel [?]",
+   "margem": "Janeiro",
+   "seguro": "média",
+   "aviso": "O apelido do testamenteiro está abreviado e borrado: parece «Frz» (Fernandes). O registo não diz a idade nem o nome da mulher. Os apelidos do padre estão abreviados e enlaçados.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/592024cebb074b7e99156236883c6543?isRepresentation=false&selectedFile=38679812&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1706,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    16
+   ],
+   "pessoas": [
+    "Isabel Rodrigues",
+    "Miguel Gonçalves",
+    "Manoel Gonçalves"
+   ],
+   "resumo": "Isabel Rodrigues, viúva de Miguel Gonçalves, da quinta das Felgueiras, morreu a 12 de junho de 1706 e foi sepultada na igreja de Agrobom. Encarregou do testamento o irmão, João Rodrigues.",
+   "texto": "Isabel Rodrigues, viúva de Miguel Gonçalves, da quinta das Felgueiras, freguês desta igreja de São Miguel de Agrobom, morreu aos doze dias do mês de junho de mil e setecentos e seis, com todos os sacramentos. Fez testamento na nota de Manoel Gonçalves; deixou um ofício de três lições com sete padres, deixou as missas das Chagas, e agonia, e outras de tenções, e algumas esmolas; e por testamenteiro a seu irmão João Rodrigues. Está sepultada nesta igreja de São Miguel. E para que conste fiz este termo, que assinei, era ut supra.\nJoão de Almeida Pimentel de Souza",
+   "margem": "Junho",
+   "seguro": "alta",
+   "aviso": "O padre escreveu «freguês», no masculino.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/592024cebb074b7e99156236883c6543?isRepresentation=false&selectedFile=38679810&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

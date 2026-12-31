@@ -1,0 +1,46 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Borbela, 1878–1908",
+  "freguesia": "Borbela",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "casamento",
+  "anos": [
+   1878,
+   1908
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL05/002/020A",
+  "docId": "b9a8b0592ec246ab89a71a139b7ce407",
+  "url": "https://digitarq.arquivos.pt/fileViewer/b9a8b0592ec246ab89a71a139b7ce407?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1889,
+   "tipo": "casamento",
+   "numero": "3",
+   "imagens": [
+    34
+   ],
+   "pessoas": [
+    "Antonio Paulo Ribeiro",
+    "Paulo Pinto",
+    "Joaquina Augusta",
+    "Maria de Jesus Pereira Baptista",
+    "Victorino Pereira Baptista",
+    "Gracinda Roza Rodrigues",
+    "Joaquim Teixeira Novaes",
+    "José Alves Pires"
+   ],
+   "resumo": "Antonio Paulo Ribeiro, de 23 anos, e Maria de Jesus Pereira Baptista, de 22, ambos lavradores de Ferreiros, casaram em Borbela a 17 de Agosto de 1889. Os dois assinaram o nome.",
+   "texto": "Aos dezassete dias do mês de Agosto do ano de mil oitocentos e oitenta e nove, nesta paroquial Igreja de Santa Maria de Borbela, concelho de Vila Real, Arquidiocese de Braga Primaz, perante mim, Joaquim Teixeira Novaes, Abade desta freguesia, compareceram os nubentes Antonio Paulo Ribeiro e Maria de Jesus Pereira Baptista, sem impedimento algum canónico ou civil que obste a esta legítima celebração do matrimónio, com todos os documentos do estilo correntes, isto é, licença das três canónicas admoestações do Excelentíssimo Senhor Dom Antonio José de Freitas Honorato, Arcebispo desta Diocese de Braga, os quais nubentes sei serem os próprios:\nele, solteiro, lavrador, de vinte e três anos de idade, natural e residente no lugar de Ferreiros, desta freguesia, filho legítimo de Paulo Pinto e Joaquina Augusta;\nela, também solteira, lavradora, natural e residente no dito lugar, de vinte e dois anos de idade, filha legítima de Victorino Pereira Baptista e de Gracinda Roza Rodrigues;\naos quais interroguei solenemente e, havido o seu consentimento por palavras de presente, se receberam por marido e mulher e os uni em matrimónio, lançando-lhes as bênçãos nupciais, conformando-me em todo este ato com o rito da Santa Madre Igreja Católica, Apostólica, Romana.\nForam testemunhas presentes, que sei serem os próprios, José Maria Gonçalves e José Alves Pires, ambos casados, lavradores, naturais e residentes no dito lugar de Ferreiros, desta freguesia.\nE para constar lavrei em duplicado este termo, que, depois de lido e conferido perante os nubentes e testemunhas, assinam todos comigo. Era ut supra.\nAntonio Paulo Ribeiro\nMaria de Jezus Pereira Baptista\nJoze Maria Gonçalves\nJoze Alves Pires\nO Abade Joaquim Teixeira Novaes",
+   "margem": "N.º 3. Ferreiros. Antonio Paulo Ribeiro e Maria de Jesus Pereira Baptista. Dia 17 Agosto 1889.",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/b9a8b0592ec246ab89a71a139b7ce407?isRepresentation=false&selectedFile=53558452&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

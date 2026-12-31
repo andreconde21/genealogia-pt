@@ -1,0 +1,103 @@
+{
+ "livro": {
+  "titulo": "Batismos de Adoufe, 1816–1827",
+  "freguesia": "Adoufe",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "batismo",
+  "anos": [
+   1816,
+   1827
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL02/001/005",
+  "docId": "0094a4a2993445dca0d6f66da4b10a78",
+  "url": "https://digitarq.arquivos.pt/fileViewer/0094a4a2993445dca0d6f66da4b10a78?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1817,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    9
+   ],
+   "pessoas": [
+    "Manoel Joaquim",
+    "Anna Gomes",
+    "Francisco da Costa",
+    "Maria de Carvalho",
+    "Luis Fernandes Pimenta",
+    "Maria Gomes",
+    "Bernarda Gomes",
+    "Coroa de São Joze",
+    "Joze de Araujo e Souza"
+   ],
+   "resumo": "Manoel Joaquim nasceu a 9 de Maio de 1817, filho de Francisco da Costa e de Anna Gomes, de Borbelinha, e foi batizado no dia 19. Madrinha: a tia Bernarda Gomes; por padrinho figura a Coroa de São José. O padre escreveu o registo a 18 de Abril de 1818.",
+   "texto": "Manoel Joaquim, filho legítimo de Francisco da Costa, e Anna Gomes, do lugar de Borbelinha, desta freguesia, nasceu aos nove dias do mês de Maio de mil oitocentos e dezassete, e eu, Joze de Araujo e Souza, Abade desta freguesia, o baptizei solenemente, e lhe pus os Santos Óleos na pia baptismal, aos dezanove dias do dito mês e ano.\nAvós paternos, Francisco da Costa, do lugar das Cales, da freguesia de Lordelo, e Maria de Carvalho, da freguesia de Sancta Maria de Borbela; maternos, Luis Fernandes Pimenta, do lugar do Couto, e Maria Gomes, do lugar de Borbelinha.\nForam padrinhos Bernarda Gomes, tia, e a Coroa de São Joze, e aquela do lugar de Borbelinha, todos desta freguesia.\nPara constar fiz este assento aos dezoito dias do mês de Abril de mil oitocentos e dezoito.\nO Abade, Joze de Araujo e Souza",
+   "margem": "Borbelinha.",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/0094a4a2993445dca0d6f66da4b10a78?isRepresentation=false&selectedFile=53547014&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1823,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    56
+   ],
+   "pessoas": [
+    "Joze",
+    "Luis Vieira",
+    "Maria Joze Ribeira",
+    "Antonio Vieira",
+    "Maria Preira",
+    "Joze Ribeiro da Mó",
+    "Roza Morgada",
+    "Joze Vieira",
+    "Luiza Martinha",
+    "Joaquim Joze da Silva Costa"
+   ],
+   "resumo": "José nasceu a 20 de Janeiro de 1823 e foi batizado a 26. Era filho de Luís Vieira e de Maria José Ribeira, de Comhedo. O padrinho foi o tio José Vieira, de Jurjais, em Mouçós.",
+   "texto": "Joze, filho legítimo de Luis Vieira e Maria Joze Ribeira, ambos do lugar de Comhedo, desta freguesia de Adoufe, Comarca de Villa Real, nasceu aos vinte dias do mês de Janeiro de mil oitocentos e vinte e três [emendado], digo, três anos, e eu, Joaquim Joze da Silva Costa, Abade desta freguesia de Adoufe, a [sic] baptizei solenemente e lhe pus os Santos Óleos na pia baptismal aos vinte e seis dias do dito mês e ano.\nAvós paternos, Antonio Vieira e Maria Preira, ambos do lugar Jurjais, freguesia de Sam Salbador de Mouços. Maternos, Joze Ribeiro da Mó, do lugar de Escaris, desta freguesia, e Roza Morgada, do lugar de Comhedo, desta freguesia.\nForam padrinhos Joze Vieira, tio do afilhado, do lugar de Jurjais, freguesia de Sam Salbador de Mouços, e Luiza Martinha, do lugar de Banagouro, freguesia de Sam Martinho de Virarinho da Samadan.\nPara constar fiz este assento, era ut supra.\nO Tercenário e Abade, Joaquim Joze da Silva Costa",
+   "margem": "Comhedo.",
+   "seguro": "alta",
+   "aviso": "A palavra «três», no ano, está emendada, e o padre repetiu-a: «digo, três». O apelido da avó paterna está escrito «Preira».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/0094a4a2993445dca0d6f66da4b10a78?isRepresentation=false&selectedFile=53547047&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1824,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    68
+   ],
+   "pessoas": [
+    "Maria Joze",
+    "Francisco Fernandes",
+    "Maria Bernarda Pereira",
+    "Francisco Fernandes Ermida",
+    "Anna Maria Fernandes Ermida",
+    "Joze Pereira",
+    "Thereza Joaquina Pereira da Cunha",
+    "Pedro Joze Fernandes dos Santos"
+   ],
+   "resumo": "Maria José, filha de Francisco Fernandes e de Maria Bernarda Pereira, do Casal de Gravelos, nasceu a 7 de Junho de 1824 e foi batizada a 14. Avós paternos: Francisco Fernandes Ermida e Anna Maria Fernandes Ermida, viúva; maternos: José Pereira e Thereza Joaquina Pereira da Cunha, de Goivinhas.",
+   "texto": "Maria Joze, filha legítima de Francisco Fernandes e de Maria Bernarda Pereira, do lugar do Cazal de Gravellos, desta freguesia de Sancta Maria de Adoufe, Comarca de Villa Real, nasceu aos sete dias do mês de Junho de mil e oitocentos e vinte e quatro anos, e eu, o Padre Pedro Joze Fernandes dos Santos, Coadjutor da dita freguesia de Adoufe, a baptizei solenemente e lhe pus os Santos Óleos na pia Baptismal aos quatorze dias do dito mês e ano.\nAvós paternos, Francisco Fernandes Ermida e Anna Maria Fernandes Ermida, viúva, do lugar de Gravellos, desta freguesia, e maternos, Joze Pereira, do lugar do Cazal de Gravellos, des[ta] freguesia de Adoufe, e Thereza Joaquina Pereira da Cunha, do lugar e freguesia de Sancta Maria Magdalena de Goivinhas [continua noutra página]",
+   "margem": "Cazal.",
+   "seguro": "alta",
+   "aviso": "Falta a página seguinte, com os padrinhos e a assinatura.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/0094a4a2993445dca0d6f66da4b10a78?isRepresentation=false&selectedFile=53547077&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

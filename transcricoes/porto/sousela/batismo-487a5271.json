@@ -1,0 +1,372 @@
+{
+ "livro": {
+  "titulo": "Batismos de Sousela, 1638–1651",
+  "freguesia": "Sousela",
+  "concelho": "Lousada",
+  "distrito": "Porto",
+  "tipo": "batismo",
+  "anos": [
+   1638,
+   1651
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADPRT/PRQ/PLSD24/001/0001",
+  "docId": "487a527199144423b6653cdb148e1166",
+  "url": "https://digitarq.arquivos.pt/fileViewer/487a527199144423b6653cdb148e1166?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1638,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    3
+   ],
+   "pessoas": [
+    "Domingos",
+    "Fernão António",
+    "Senhorinha Francisca",
+    "António Peres",
+    "Anna",
+    "Antónia Paes",
+    "Padre Gonçalo Pinto",
+    "Matthias de Araújo Teixeira"
+   ],
+   "resumo": "Batismo de Domingos, filho legítimo de Fernão António e Senhorinha Francisca, do lugar do Bairral. Padrinhos: António Peres, sapateiro de Eira Vedra, e Anna, filha de Antónia Paes.",
+   "texto": "Aos dezassete dias do mês de Janeiro do ano de mil e seiscentos e trinta e oito baptizou o Padre Gonçalo Pinto, coadjutor nesta Igreja, a Domingos, filho legítimo de Fernão António e Senhorinha Francisca, do lugar do Bairral. Foram padrinhos António Peres, sapateiro, do lugar de Eira Vedra, e Anna, moça solteira, filha de Antónia Paes, todos desta parroquial de Souzella. Em fé do qual fiz este termo que assinei. Eu o Licenciado Matthias de Araújo Teixeira.",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "O nome do pai está abreviado (Frnaõ) e desdobra-se Fernão; o da mãe da madrinha está abreviado com a final (Ant.ª). O assento vem sob o título Dos Baptizados do Ano de mil e seiscentos e trinta e oito.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/487a527199144423b6653cdb148e1166?isRepresentation=false&selectedFile=62915872&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1638,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    3,
+    4
+   ],
+   "pessoas": [
+    "Francisca",
+    "António Ferreira",
+    "Francisca Carneira",
+    "Bertholameu",
+    "Bertholomeu Gonçalves",
+    "Maria Carneira",
+    "Maria Garcia",
+    "Migel Carneiro",
+    "Matthias de Araújo Teixeira"
+   ],
+   "resumo": "Batismo de Francisca, filha de António Ferreira, de Buyão, e de Francisca Carneira. Padrinhos: Bertholameu, filho de Bertholomeu Gonçalves e Maria Carneira, e Maria Garcia, mulher de Migel Carneiro, sangrador.",
+   "texto": "Aos vinte dias do mês de Fevereiro de mil e seiscentos e trinta e oito baptizei Francisca, filha de António Ferreira, de Buyão, e de Francisca Carneira. Foram padrinhos Bertholameu [...], filho de Bertholomeu Gonçalves e Maria Carneira, de Nanho [?], e Maria Garcia, mulher de Migel Carneiro, sangrador. E assinei. Matthias de Araújo Teixeira.",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "O assento começa no fim da imagem 3 e termina no cimo da imagem 4, que tem o cabeçalho Título dos Baptizados. No fim da imagem 3 há uma palavra gasta a seguir ao nome do padrinho (talvez Carneiro ou solteiro). O topónimo Nanho lê-se com dúvida.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/487a527199144423b6653cdb148e1166?isRepresentation=false&selectedFile=62915872&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1638,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "João",
+    "João Manoel",
+    "Maria António",
+    "Manoel António",
+    "Paula",
+    "Padre Gonçalo Pinto",
+    "Matthias de Araújo Teixeira"
+   ],
+   "resumo": "Batismo de João, filho de João Manoel, do Olival, alfaiate, e de sua mulher Maria António. Padrinhos: Manoel António, de Bergada, e Paula, filha de Manoel António, tia do baptizado.",
+   "texto": "Aos vinte e um dias do mês de Março de mil e seiscentos e trinta e oito baptizou o Padre Gonçalo Pinto, coadjutor nesta parroquial, a João, filho de João Manoel, do Olival, alfaiate, e de Maria António [?], sua mulher. Foram padrinhos Manoel António, de Bergada, e Paula, moça solteira, filha de Manoel António, tia do baptizado, todos meus fregueses. Em fé de verdade fiz este assento e assinei. Matthias de Araújo Teixeira.",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "Há tinta repassada da outra face, mas o assento lê-se por inteiro. O apelido da mãe está abreviado (Ant.ª) e pode ser António ou Antónia.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/487a527199144423b6653cdb148e1166?isRepresentation=false&selectedFile=62915873&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1638,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Maria",
+    "Diogo Santos",
+    "Martha Gonçalves",
+    "Diogo Gonçalves",
+    "Catherina",
+    "Padre Gonçalo Pinto",
+    "Matthias de Araújo Teixeira"
+   ],
+   "resumo": "Batismo de Maria, filha de Diogo Santos [?], do lugar de Soutello, e de sua mulher Martha Gonçalves. Padrinhos: Diogo Gonçalves e Catherina, tia da baptizada.",
+   "texto": "Aos vinte de Novembro de mil e seiscentos e trinta e oito baptizou o Padre Gonçalo Pinto a Maria, filha de Diogo Santos [?], do lugar de Soutello, e de sua mulher Martha Gonçalves. Foram padrinhos Diogo Gonçalves e Catherina, moça solteira, tia da baptizada, todos desta freguesia, de que fiz este assento, dia, mês e ano ut supra. Matthias de Araújo Teixeira.",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "O apelido do pai lê-se Sanctos ou Sanchos. O nome da madrinha está abreviado (Cn.ª). Entre este assento e o anterior o livro tem outro, de 20 de Maio de 1638 (António, filho de Manoel Jorge), que não está nesta amostra.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/487a527199144423b6653cdb148e1166?isRepresentation=false&selectedFile=62915873&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1639,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Domingos",
+    "Marcos Gonçalves",
+    "Martha Nunez",
+    "Francisco",
+    "Maria",
+    "Fructuoso Duarte",
+    "Padre Gonçalo Pinto",
+    "Matthias de Araújo Teixeira"
+   ],
+   "resumo": "Batismo de Domingos, filho de Marcos Gonçalves e de Martha Nunez, do lugar do Bairral. Padrinhos: dois filhos de Fructuoso Duarte, do lugar de Moreira.",
+   "texto": "Aos 27 de Fevereiro de mil e seiscentos e trinta e nove baptizou o Padre Gonçalo Pinto a Domingos, filho de Marcos Gonçalves e de Martha Nunez, moradores no lugar do Bairral. Foram seus padrinhos Francisco, mancebo solteiro, e Maria, sua irmã, ambos filhos de Fructuoso Duarte do lugar de Moreira, todos desta parroquial de Souzella. Em fé do que pus este termo que assinei. Matthias de Araújo Teixeira.",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "O nome da madrinha está abreviado (M.ª).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/487a527199144423b6653cdb148e1166?isRepresentation=false&selectedFile=62915873&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1639,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Anna",
+    "Paula",
+    "Lopo Dias",
+    "Gonçalo",
+    "Catherina Annes",
+    "Maria Nunes",
+    "António Gonçalves, o Novo",
+    "Matthias de Araújo Teixeira"
+   ],
+   "resumo": "Batismo de Anna, filha de Paula, solteira; a mãe deu por pai à baptizada Lopo Dias, rendeiro nesta igreja. Padrinhos: Gonçalo, alfaiate, filho de Catherina Annes, viúva, e Maria Nunes, mulher de António Gonçalves, o Novo.",
+   "texto": "Aos treze do mês de Março de mil e seiscentos e trinta e nove baptizei eu o Licenciado Matthias de Araújo Teixeira, abade nesta Igreja, a Anna, filha de Paula, solteira, moradora em Souraza [?], e deu por pai à baptizada Lopo Dias, rendeiro nesta Igreja. Foram padrinhos Gonçalo, moço solteiro, alfaiate, filho de Catherina Annes, viúva, e Maria Nunes, mulher de António Gonçalves, o Novo, de que fiz este assento. Matthias de Araújo Teixeira.",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "Assento de filha de mãe solteira. O lugar da mãe (Souraza) lê-se com dúvida. O nome da mãe do padrinho está abreviado (Cn.ª).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/487a527199144423b6653cdb148e1166?isRepresentation=false&selectedFile=62915874&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1639,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Maria",
+    "Pedro Gonçalves",
+    "Martha Gonçalves",
+    "João Coelho da Quinta",
+    "Manoel Pires",
+    "Senhorinha Braz",
+    "João Manoel",
+    "Padre Gonçalo Pinto",
+    "Matthias de Araújo Teixeira"
+   ],
+   "resumo": "Batismo de Maria, filha de Pedro Gonçalves, ferreiro do Bairral, e de sua mulher Martha Gonçalves. Padrinhos: João Coelho da Quinta e Senhorinha Braz, mulher de João Manoel, rendeiro.",
+   "texto": "Aos dez dias do mês de Abril de mil e seiscentos e trinta e nove baptizou o Padre Gonçalo Pinto a Maria, filha de Pedro Gonçalves, ferreiro, morador no Bairral, e de sua mulher Martha Gonçalves. Foram padrinhos João Coelho da Quinta, filho de Manoel Pires, e Senhorinha Braz, mulher de João Manoel, rendeiro nesta Igreja, de que fiz este termo. Era ut supra. Matthias de Araújo Teixeira.",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "O apelido Pires está abreviado (piz).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/487a527199144423b6653cdb148e1166?isRepresentation=false&selectedFile=62915874&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1639,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Maria",
+    "António Peres",
+    "Maria Vaz",
+    "Amador",
+    "André Pedro",
+    "Lopo Dias",
+    "Padre Gonçalo Pinto",
+    "Matthias de Araújo Teixeira"
+   ],
+   "resumo": "Batismo de Maria, filha de António Peres, sapateiro, e de sua mulher Maria Vaz, do lugar de Eira Vedra. Padrinhos: Amador, filho de André Pedro [?], pedreiro, e Maria, filha de Lopo Dias, mercador.",
+   "texto": "Aos dezassete dias do mês de Abril mil e seiscentos e trinta e nove baptizou o Padre Gonçalo Pinto a Maria, filha de António Peres, sapateiro, e de sua mulher Maria Vaz, do lugar de Eira Vedra. Foram padrinhos Amador, filho de André Pedro [?], pedreiro, morador em Moreira, e Maria, filha de Lopo Dias, mercador, todos desta parroquial. E assinei. Matthias de Araújo Teixeira.",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "Não há riscados: são manchas de tinta repassada da outra face. O apelido do pai do padrinho está abreviado (P.º) e lê-se Pedro com alguma dúvida.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/487a527199144423b6653cdb148e1166?isRepresentation=false&selectedFile=62915874&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1639,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "João",
+    "Pedro António da Bouça",
+    "Maria da Cunha",
+    "Luzia",
+    "António Ferreira",
+    "Matthias de Araújo Teixeira"
+   ],
+   "resumo": "Batismo de João, filho de Pedro António da Bouça, alfaiate, e de sua mulher Maria da Cunha. Padrinhos: João e Luzia, filhos de António Ferreira, do lugar de Buyão Novo.",
+   "texto": "Aos vinte e seis de Abril mil e seiscentos e trinta e nove baptizei a João, filho de Pedro António da Bouça, alfaiate, e de sua mulher Maria da Cunha. Foram padrinhos João, moço solteiro, e Luzia, ambos filhos de António Ferreira do lugar de Buyão Novo. Em fé de verdade fiz este assento que assinei. Matthias de Araújo Teixeira.",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "Não há riscados: são manchas de tinta repassada da outra face, que caem sobre os apelidos do pai (da Bouça) e da mãe (da Cunha).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/487a527199144423b6653cdb148e1166?isRepresentation=false&selectedFile=62915874&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1639,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5,
+    6
+   ],
+   "pessoas": [
+    "Manoel",
+    "Miguel Carneiro",
+    "Maria Garcia",
+    "Padre Domingos Ribeiro",
+    "Gonçalo Velho Barreto",
+    "Gaspar Velho",
+    "Maria Gonçalves",
+    "André João"
+   ],
+   "resumo": "Batismo de Manoel, filho legítimo de Miguel Carneiro e de Maria Garcia, do lugar do Bairral; baptizou, com licença do abade, o Padre Domingos Ribeiro, cura em Goim. Padrinhos: Gonçalo Velho Barreto, filho do Licenciado Gaspar Velho, já defunto, e Maria Gonçalves, mulher de André João.",
+   "texto": "Aos cinco de Maio de mil e seiscentos e trinta e nove baptizou, de minha licença, o Padre Domingos Ribeiro, cura em Goim, a Manoel, filho legítimo de Miguel Carneiro e de Maria Garcia, moradores no lugar do Bairral desta freguesia. Foram padrinhos Gonçalo Velho Barreto, filho do Licenciado Gaspar Velho, já defunto, de São João das Covas, e Maria Gonçalves, mulher de André João, do lugar de Moreira desta freguesia, do que fiz este assento e assinei. Araújo.",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "O assento começa no fim da imagem 5 e termina no cimo da imagem 6. A passagem do pai do padrinho (já defunto, de São João das Covas) tem tinta repassada por cima.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/487a527199144423b6653cdb148e1166?isRepresentation=false&selectedFile=62915874&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1639,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Damião",
+    "Damião Braz",
+    "Domingas Pedro",
+    "Luzia",
+    "Manoel Amaro",
+    "Domingos Amaro",
+    "Padre Gonçalo Pinto",
+    "Matthias de Araújo Teixeira"
+   ],
+   "resumo": "Batismo de Damião, filho de Damião Braz e de sua mulher Domingas Pedro [?], do lugar de Moreira. Padrinho vindo da freguesia de São Tiago de Lostoza.",
+   "texto": "Aos dez dias do mês de Maio de mil e seiscentos e trinta e nove baptizou o Padre Gonçalo Pinto, coadjutor nesta parroquial, a Damião, filho de Damião Braz e de sua mulher Domingas Pedro [?], moradores no lugar de Moreira. Foram padrinhos Luzia, moça solteira, moradora na Fonte, e Manoel Amaro, filho de Domingos Amaro, morador na freguesia de São Tiago de Lostoza. E assinei. Matthias de Araújo Teixeira.",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "O apelido da mãe está abreviado (P.º) e tem uma mancha de tinta por cima; lê-se Pedro com dúvida.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/487a527199144423b6653cdb148e1166?isRepresentation=false&selectedFile=62915875&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1639,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Manoel",
+    "Anna",
+    "Maria Marques",
+    "Domingos Nunez",
+    "Isabel",
+    "Padre Gonçalo Pinto",
+    "Matthias de Araújo Teixeira"
+   ],
+   "resumo": "Batismo de Manoel, filho de Anna, moça solteira, filha de Maria Marques [?], viúva, de Bergada; deu por pai um homem de apelido Fernandes [?], de Alvarenga. O assento começa com uma emenda do próprio escrivão: aos trinta, digo aos cinco.",
+   "texto": "Aos trinta, digo aos cinco dias do mês de Julho de mil e seiscentos e trinta e nove baptizou o Padre Gonçalo Pinto, coadjutor nesta Igreja, a Manoel, filho de Anna, moça solteira, filha de Maria Marques [?], viúva, de Bergada; deu por pai à baptizada [...] Fernandes [?] de Alvarenga [...]. Foram padrinhos Domingos Nunez do Bairral e Isabel, moça solteira, moradora na Quinta. E para constar desta verdade pus este assento. Era ut supra. Matthias de Araújo Teixeira.",
+   "margem": "",
+   "seguro": "baixa",
+   "aviso": "Assento de filho de mãe solteira. O nome próprio do pai declarado e uma palavra a seguir a Alvarenga estão tapados por manchas de tinta repassada (não são riscados). O escrivão escreveu baptizada onde se esperaria baptizado; transcreve-se como está. O apelido da avó (Marques) lê-se com dúvida.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/487a527199144423b6653cdb148e1166?isRepresentation=false&selectedFile=62915875&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1639,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    6,
+    7
+   ],
+   "pessoas": [
+    "António",
+    "António Alvres",
+    "Paula de Souza",
+    "Gonçalo",
+    "Thomé Gonçalves",
+    "Catherina Annes",
+    "Maria",
+    "André Pedro",
+    "Padre Gonçalo Pinto",
+    "Matthias de Araújo Teixeira"
+   ],
+   "resumo": "Batismo de António, filho legítimo de António Alvres, carniceiro, morador no Bairral, e de sua mulher Paula de Souza. Padrinhos: Gonçalo, filho de Thomé Gonçalves e Catherina Annes, do Olival, e Maria, filha de André Pedro [?], de Moreira.",
+   "texto": "Aos trinta e um dias do mês de Julho de mil e seiscentos e trinta e nove baptizou o Padre Gonçalo Pinto, coadjutor nesta Igreja, a António, filho legítimo de António Alvres, carniceiro, morador no Bairral, e de sua mulher Paula de Souza. Foram padrinhos Gonçalo, filho de Thomé Gonçalves e Catherina Annes do Olival, e Maria, solteira, filha de André Pedro [?], morador em o lugar de Moreira, todos desta parroquial de Souzella. Em fé do que pus esta neste assento. Era ut supra. Matthias de Araújo Teixeira.",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "O assento começa no fim da imagem 6 e termina no cimo da imagem 7. O apelido do pai da madrinha está abreviado (P.º) e lê-se Pedro com alguma dúvida. O escrivão escreveu «pus esta neste assento»; transcreve-se como está.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/487a527199144423b6653cdb148e1166?isRepresentation=false&selectedFile=62915875&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

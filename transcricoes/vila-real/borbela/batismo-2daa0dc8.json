@@ -1,0 +1,47 @@
+{
+ "livro": {
+  "titulo": "Batismos de Borbela, 1860–1861",
+  "freguesia": "Borbela",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "batismo",
+  "anos": [
+   1860,
+   1861
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL05/001/009",
+  "docId": "2daa0dc8a18a4e3fbbb4758ccdab1db6",
+  "url": "https://digitarq.arquivos.pt/fileViewer/2daa0dc8a18a4e3fbbb4758ccdab1db6?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1860,
+   "tipo": "batismo",
+   "numero": "19",
+   "imagens": [
+    8
+   ],
+   "pessoas": [
+    "Maria Rachel",
+    "José Alves Ferreira",
+    "Perfetua Dias Xavier",
+    "Andre Alves",
+    "Manoel Xavier",
+    "Anna das Dores",
+    "Antonio Alves Ferreira",
+    "Rachel Ribeiro",
+    "Bento de Santa Maria Ferreira"
+   ],
+   "resumo": "Maria Rachel nasceu em Borbella a 21 de Novembro de 1860, às três da tarde, filha do lavrador José Alves Ferreira e de Perfetua Dias Xavier. O padrinho foi um padre, Antonio Alves Ferreira; a madrinha, Rachel Ribeiro.",
+   "texto": "Aos vinte e cinco dias do mês de Novembro do ano de mil e oitocentos e sessenta, pelas seis horas da tarde, na Igreja Paroquial de Borbella, concelho e Distrito de Villa Real, Arquidiocese de Braga, eu, Presbítero Frei Bento de Santa Maria Ferreira, Cura desta Igreja, batizei solenemente e pus os santos óleos a uma criança do sexo feminino, a que dei o nome de Maria Rachel, que nasceu às três horas da tarde do dia vinte um do dito mês e ano, filha legítima, primeira de nome, de José Alves Ferreira, lavrador, e de Perfetua Dias Xavier, recebidos nesta Igreja, paroquianos da mesma e moradores no bairro da Barzia [?], deste mesmo lugar e freguesia de Borbella;\nneta paterna de Andre Alves e Maria José Mourão, e materna de Manoel Xavier e Anna das Dores.\nPadrinho, o Presbítero Antonio Alves Ferreira, e madrinha, Rachel Ribeiro, solteira, ambos moradores em Borbella, aos quais todos conheço serem os próprios.\nE para constar fiz este assento de batismo em duplicado, que, depois de ser lido e conferido perante os padrinhos, comigo o assinaram. Era ut supra.\nO Presbítero Frei Bento de Santa Maria Ferreira\nRaquel\nO Padrinho Padre Antonio Alves Ferreira",
+   "margem": "19.º. Novembro, 25 de 1860. Varge. Maria.",
+   "seguro": "alta",
+   "aviso": "No texto o bairro parece «Barzia», com uma letra emendada; à margem está «Varge». O nome da mãe está escrito «Perfetua», com f.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/2daa0dc8a18a4e3fbbb4758ccdab1db6?isRepresentation=false&selectedFile=53556232&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

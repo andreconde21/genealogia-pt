@@ -1,0 +1,46 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Vilarelhos, 1891–1911",
+  "freguesia": "Vilarelhos",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "casamento",
+  "anos": [
+   1891,
+   1911
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE19/002/00020",
+  "docId": "7cd610b7d2724ed9ae344ecb4815e43b",
+  "url": "https://digitarq.arquivos.pt/fileViewer/7cd610b7d2724ed9ae344ecb4815e43b?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1905,
+   "tipo": "casamento",
+   "numero": "3",
+   "imagens": [
+    137
+   ],
+   "pessoas": [
+    "Antonio Manuel Vaz",
+    "Flora dos Anjos Amaral",
+    "José Manuel de Moraes Vaz",
+    "Maria do Carmo",
+    "Jeronymo José de Amaral",
+    "Antonia Bernardina Castello Branco",
+    "José Marcellino Machado",
+    "Elisa Machado"
+   ],
+   "resumo": "Antonio Manuel Vaz, jornaleiro de 25 anos, de Santa Comba da Vilariça, casou em Vilarelhos a 26 de Outubro de 1905 com Flora dos Anjos Amaral, jornaleira de 20 anos. O pai dela esteve presente e deu o consentimento. Não pagaram selo por serem pobres.",
+   "texto": "Aos vinte e seis dias do mês de Outubro do ano de mil novecentos e cinco, nesta Igreja paroquial de São Tomé de Vilarelhos, concelho de Alfândega da Fé, Diocese de Bragança, na minha presença compareceram os nubentes Antonio Manuel Vaz e Flora dos Anjos Amaral, os quais sei serem os próprios, munidos dum alvará de licença passado em Bragança aos dezassete dias do mês e ano supra, e sem impedimento algum canónico ou civil para o casamento;\nele de idade de vinte e cinco anos, solteiro, jornaleiro, batizado e morador em Santa Comba da Vilariça, Concelho de Vila Flor, desta Diocese, filho legítimo de José Manuel de Moraes Vaz e de Maria do Carmo, naturais e paroquianos de Santa Comba;\ne ela de vinte anos de idade, solteira, jornaleira, natural, batizada e moradora nesta freguesia, filha legítima de Jeronymo José de Amaral e de Antonia Bernardina Castello Branco [?], naturais e moradores desta freguesia;\nos quais nubentes se receberam por marido e mulher e, depois de prestado o consentimento do pai da nubente, o qual se achava presente ao ato, os uni em matrimónio, procedendo em todo este ato conforme o rito da Santa Madre Igreja Católica, Apostólica e Romana.\nForam testemunhas presentes, que sei serem os próprios, José Marcellino Machado e Elisa Machado, solteiros, proprietários e moradores em Santa Comba.\nE para constar lavrei em duplicado este assento, que, depois de ser lido e conferido perante os cônjuges, pai da nubente e testemunhas, comigo não assinaram por não saberem escrever, assinando a rogo do pai da nubente, por lhe dar licença, João [continua noutra página, que não está nas imagens]",
+   "margem": "N.º 3. [A]ntonio [Ma]nuel Vaz e [F]lora dos [An]jos Amaral.\n[Se]m selo por [ser]em pobres. Gomes\n[P]ertence-lhe [o] documento n.º 2 [?]. Gomes",
+   "seguro": "média",
+   "aviso": "O fim do assento está noutra página, que não faz parte das imagens. Os apelidos da mãe da noiva (Castello Branco) estão atravessados pelas pernas das letras da linha de cima.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/7cd610b7d2724ed9ae344ecb4815e43b?isRepresentation=false&selectedFile=37872762&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

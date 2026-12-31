@@ -1,0 +1,70 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Soeima, 1807–1911",
+  "freguesia": "Soeima",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "casamento",
+  "anos": [
+   1807,
+   1911
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE14/002/00038",
+  "docId": "3f0245094994450baa1278136376b5e9",
+  "url": "https://digitarq.arquivos.pt/fileViewer/3f0245094994450baa1278136376b5e9?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1814,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    207
+   ],
+   "pessoas": [
+    "Manoel Dias",
+    "Maria de Cepeda",
+    "Antonio Ignacio Luis Moreira",
+    "João Martins",
+    "José Manoel"
+   ],
+   "resumo": "Manuel Dias e Maria de Cepeda, ambos solteiros, casaram na igreja de Soeima a 10 de fevereiro de 1814, com licença do vigário geral.",
+   "texto": "Manoel Dias, solteiro, e sua esposa Maria de Cepeda, solteira, depois de corridos os banhos em três dias festivos contínuos, e com licença que alcançaram do muito reverendo senhor desembargador vigário geral desta comarca, dentro da igreja matriz desta freguesia, em presença de mim, o Padre Antonio Ignacio Luis Moreira, vigário desta freguesia, celebraram o sacramento do matrimónio por palavras de presente, e das testemunhas abaixo assinadas, em o dia dez do mês de fevereiro da era de mil e oitocentos e quatorze.\nNão me resultou impedimento algum, nem eu da minha parte o sei. Foram testemunhas João Antonio, João Martins e José Manoel. E para constar fiz este termo, dia, mês, era ut supra. Receberam as bênçãos nupciais.\nDe João + Martins\nDe José Manoel +\nJoão Antonio de Almendra\nO vigário Antonio Ignacio Luis Moreira",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "O assento não diz os pais nem a terra de nenhum dos noivos.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/3f0245094994450baa1278136376b5e9?isRepresentation=false&selectedFile=37864306&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1854,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    292
+   ],
+   "pessoas": [
+    "João Manoel Cepeda",
+    "Anna Joaquina",
+    "Manoel Dias",
+    "Maria Cepeda",
+    "Maria",
+    "João Manoel da Silva",
+    "Antonio Manoel da Silva",
+    "Francisco do Bom Jesus Rodrigues"
+   ],
+   "resumo": "João Manuel Cepeda e Ana Joaquina casaram em Soeima a 16 de novembro de 1854. Ela era filha natural, sem pai indicado.",
+   "texto": "João Manoel Cepeda, filho legítimo de Manoel Dias e de sua mulher Maria Cepeda, e Anna Joaquina, filha natural de Maria [...]ina [?];\ndepois de lidos os banhos em três dias festivos à estação da missa conventual, e não tendo resultado impedimento algum canónico ou civil, no dia dezasseis do mês de novembro da era de mil oitocentos e cinquenta e quatro se receberam por marido e mulher em face da igreja, na minha presença e das testemunhas João Manoel da Silva e Antonio Manoel da Silva e mais povo que presente estava.\nE para constar fiz este termo, que assinei, dia, mês e era supra.\nO pároco Francisco do Bom Jesus Rodrigues",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "A mãe da noiva chama-se Maria, com um segundo nome que não se lê; parece acabar em «-ina». A tinta do verso atravessa o papel.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/3f0245094994450baa1278136376b5e9?isRepresentation=false&selectedFile=37864401&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

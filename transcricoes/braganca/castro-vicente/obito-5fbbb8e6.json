@@ -1,0 +1,61 @@
+{
+ "livro": {
+  "titulo": "Óbitos de Castro Vicente, 1691–1718",
+  "freguesia": "Castro Vicente",
+  "concelho": "Mogadouro",
+  "distrito": "Bragança",
+  "tipo": "obito",
+  "anos": [
+   1691,
+   1718
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/MGD08/003/0004M",
+  "docId": "5fbbb8e6de6445b39c3614575be27ee7",
+  "url": "https://digitarq.arquivos.pt/fileViewer/5fbbb8e6de6445b39c3614575be27ee7?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1691,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Maria Fernandes",
+    "Joseph Pires"
+   ],
+   "resumo": "Maria Fernandes, mulher de José Pires, de Castro Vicente, morreu a 4 de julho (mês duvidoso) de 1691 e foi sepultada na igreja matriz. No testamento, de que foi testamenteiro o marido, deixou ofícios e muitas missas, trigo à Misericórdia e às confrarias, e metade de uns bens, ao que parece oliveiras, ao marido para sua vida e, por morte dele, «a seus herdeiros».",
+   "texto": "Maria Fernandes, mulher de Joseph Pires, desta vila de Castro Vicente, faleceu aos quatro dias do mês de julho [?] deste ano de mil e seiscentos e noventa e um anos. Levou todos os sacramentos e fez seu testamento, deixando por testamenteiro a seu marido Joseph Pires; [...] seu corpo fosse enterrado nesta igreja matriz de São Vicente [?], aonde está sepultado;\ndeixou as missas das Chagas com a de ressurreição e três da agonia, como é costume nesta igreja; e três ofícios, um de nove lições dentro de seis meses, e dois de três lições com cinco sacerdotes, um logo, outro no cabo do ano, e o de nove lições com dez padres; deixou oferenda de ano, como é costume nesta igreja;\n[...] missas pelas penitências mal confessadas, duas pelas almas de seus pais, uma ao Anjo da Guarda, uma no altar privilegiado do Mogadouro, uma a São Bartolomeu, uma a Senhora do Rosário, outra pelas almas do Purgatório, outra ao Santo Cristo da Fonga [?], outra ao Santíssimo Sacramento;\ne deixou à Santa Misericórdia três alqueires de trigo, e à confraria do Senhor outro alqueire de trigo [?], outro à da Senhora, outro à das Almas, e às mais confrarias a meio alqueire de [...];\ne deixou pelo amor de Deus a metade das suas oliveiras [?] [...] seu marido para sua vida, e por morte dele tornasse a seus herdeiros, e deixou o mais que constará do dito testamento. E por verdade fiz este assento, dia, mês e ano ut supra.\nO abade Alvaro de Sá",
+   "margem": "Vigário [?]\nTestamenteiro Joseph Pires\n[Es]tá satisfeito um ofício de [...] lições, e as missas das Chagas, e agonia, e de vagados [?], e [...] privilegiado de Mogadouro.\n[noutra letra] Acabou [?] de satisfazer o conteúdo no testamento.",
+   "seguro": "média",
+   "aviso": "O mês está borrado: parece «julho», mas junho não se exclui; o assento seguinte é de agosto de 1691. Ficaram por ler a ligação antes de «seu corpo», debaixo de um borrão, o número das missas pelas penitências, o cereal dado às mais confrarias (parece começar por s e acabar em «-eio») e a palavra antes de «seu marido». São duvidosos «São Vicente», «Fonga», «oliveiras» e parte da margem. «Seus herdeiros» não diz de quem.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/5fbbb8e6de6445b39c3614575be27ee7?isRepresentation=false&selectedFile=38236213&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1696,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    12
+   ],
+   "pessoas": [
+    "Joseph Pires",
+    "Thome Francisco"
+   ],
+   "resumo": "José Pires, morador em Castro Vicente, morreu a 7 de junho de 1696 e foi sepultado na igreja. No testamento pediu dois ofícios e muitas missas, pela sua alma e pela dos pais, e encarregou Thome Francisco de os cumprir.",
+   "texto": "Joseph Pires, morador nesta vila de Crasto Vicente, se faleceu aos sete dias de junho de mil seiscentos e noventa e seis anos. Está sepultada [assim] na igreja desta vila. Levou todos os sacramentos. Fez testamento, deixou por testamenteiro a Thome Francisco e disse lhe fizessem dois ofícios logo, e lhe dissessem as missas das Chagas e agonia, e lhe oferendassem os domingos de um ano;\ne disse lhe digam uma missa no altar privilegiado do Mogadouro e quatro pelas penitências mal cumpridas, e duas pelas almas de seus pais e uma ao santo do seu nome, uma ao anjo da sua guarda e uma a São Bartolomeu, e mais setenta [?] por sua alma;\ne disse lhe cumprissem tudo o mais conteúdo em seu testamento. E por verdade fiz este assento hoje, dia, mês, era ut supra.\nO Padre Cura Domingos de Chaves [?]",
+   "margem": "Vila\nProvedor\nTestamenteiro Thome Francisco\nSatisfez ofícios.\nSatisfez tudo o conteúdo no testamento.",
+   "seguro": "alta",
+   "aviso": "O número de missas pela alma está borrado: parece setenta, mas pode ser sessenta. O padre escreveu «sepultada», no feminino. O apelido do cura não é seguro. O texto não diz o estado civil nem a idade. A declaração e o visto escritos por baixo são de todos os testamentos do livro até ali, e não deste assento.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/5fbbb8e6de6445b39c3614575be27ee7?isRepresentation=false&selectedFile=38236221&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

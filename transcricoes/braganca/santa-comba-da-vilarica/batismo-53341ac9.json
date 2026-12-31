@@ -1,0 +1,47 @@
+{
+ "livro": {
+  "titulo": "Batismos de Santa Comba da Vilariça, 1880",
+  "freguesia": "Santa Comba da Vilariça",
+  "concelho": "Vila Flor",
+  "distrito": "Bragança",
+  "tipo": "batismo",
+  "anos": [
+   1880,
+   1880
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/VFL12/001/00019",
+  "docId": "53341ac9521242fd861ce6e44505ffa8",
+  "url": "https://digitarq.arquivos.pt/fileViewer/53341ac9521242fd861ce6e44505ffa8?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1880,
+   "tipo": "batismo",
+   "numero": "5",
+   "imagens": [
+    3,
+    4
+   ],
+   "pessoas": [
+    "Antonio Manoel",
+    "José Manoel de Moraes Vaz",
+    "Maria do Carmo",
+    "Caetana Antonia",
+    "Antonio Christovão",
+    "Clementina d'Assumpção",
+    "Maria Sofia",
+    "Antonio Manoel de Seixas"
+   ],
+   "resumo": "Antonio Manoel nasceu a 27 de março de 1880, às onze da manhã, e foi batizado a 5 de abril em Santa Comba da Villariça. Os pais, José Manoel de Moraes Vaz e Maria do Carmo, eram jornaleiros.",
+   "texto": "Aos cinco dias do mês de abril do ano de mil oitocentos e oitenta, nesta igreja paroquial de São Pedro de Santa Comba da Villariça, concelho de Villa Flor, diocese Braga, batizei solenemente um indivíduo do sexo masculino, a quem dei o nome de Antonio Henriques, digo, de Antonio Manoel, que nasceu nesta freguesia por onze horas da manhã do dia vinte e sete de março do supradito ano;\nfilho legítimo de José Manoel de Moraes Vaz, jornaleiro, e de Maria do Carmo, jornaleira, ambos naturais, residentes e paroquianos nesta freguesia;\nneto paterno de Manoel José de Moraes Vaz e Caetana Antonia, e materno de Antonio Christovão e Clementina d'Assumpção.\nFoi padrinho José Francisco Vaz, solteiro, filho-família, e foi madrinha Maria Sofia, solteira, filha-família, os quais sei serem os próprios.\nE para constar mandar lavrar em duplicado este assento, que, depois de ser lido e conferido perante os padrinhos, comigo assina o padrinho e não a madrinha, por não saber escrever. Era ut supra.\nO padrinho: José Francisco Vaz\nO encomendado: Antonio Manoel de Seixas",
+   "margem": "N.º 5\nAntonio Manoel",
+   "seguro": "alta",
+   "aviso": "O padre começou por escrever «Antonio Henriques» e emendou logo para «Antonio Manoel».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/53341ac9521242fd861ce6e44505ffa8?isRepresentation=false&selectedFile=38327481&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

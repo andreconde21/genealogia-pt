@@ -1,0 +1,46 @@
+{
+ "livro": {
+  "titulo": "Batismos de Agrobom, 1809–1825",
+  "freguesia": "Agrobom",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "batismo",
+  "anos": [
+   1809,
+   1825
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBM/PRQ/AFE01/001/00005",
+  "docId": "3891b641d9f44b77a76e7f014edba733",
+  "url": "https://digitarq.arquivos.pt/fileViewer/3891b641d9f44b77a76e7f014edba733?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1822,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    81
+   ],
+   "pessoas": [
+    "Diogo Fellis",
+    "Manoel Meirelles",
+    "Maria Joaquina",
+    "Leonor Maria",
+    "Eufemia de Sá",
+    "Umbelina Joaquina",
+    "Manoel Antonio da Rocha",
+    "Antonio Joaquim do Soutto Monteiro"
+   ],
+   "resumo": "Diogo Fellis, filho de Manoel Meirelles, de Vilarelhos, e de Maria Joaquina, nasceu a 2 de Novembro de 1822 e foi batizado no dia 6, em Agrobom. Era neto paterno de João Manoel de Meirelles e de Leonor Maria, e materno de João Martins Pinheiro e de Eufemia de Sá. O padrinho chamava-se também Diogo Fellis, de Vilarelhos.",
+   "texto": "Em dia seis de novembro de mil oitocentos vinte e dois, nesta paroquial igreja de São Miguel de Agrobom, o Reverendo Manoel Antonio da Rocha, coadjutor da mesma, batizou a Diogo Fellis, que nasceu em dia dois do mesmo;\nfilho legítimo de Manoel Meirelles, da freguesia de Villarelhos, e Maria Joaquina, desta freguesia;\nneto pela parte paterna de João Manoel de Meirelles e Leonor Maria, da freguesia do Mogo, e pela materna de João Martins Pinheiro e Eufemia de Sá, ambos desta freguesia.\nForam seus padrinhos Diogo Fellis, da freguesia de Villarelhos, e Umbelina Joaquina, desta freguesia. De que fiz este termo. Agrobom.\nO abade Antonio Joaquim do Soutto Monteiro",
+   "margem": "Diogo",
+   "seguro": "alta",
+   "aviso": "Não é claro se «da freguesia do Mogo» vale para os dois avós paternos ou só para Leonor Maria.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/3891b641d9f44b77a76e7f014edba733?isRepresentation=false&selectedFile=38679946&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

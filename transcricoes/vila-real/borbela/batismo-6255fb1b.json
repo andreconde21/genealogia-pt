@@ -1,0 +1,72 @@
+{
+ "livro": {
+  "titulo": "Batismos de Borbela, 1862–1869",
+  "freguesia": "Borbela",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "batismo",
+  "anos": [
+   1862,
+   1869
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL05/001/010",
+  "docId": "6255fb1bde05488d917fdc0a256839f8",
+  "url": "https://digitarq.arquivos.pt/fileViewer/6255fb1bde05488d917fdc0a256839f8?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1866,
+   "tipo": "batismo",
+   "numero": "16",
+   "imagens": [
+    62
+   ],
+   "pessoas": [
+    "Antonio",
+    "Paulo Pinto",
+    "Joaquina Augusta",
+    "Antonio Carvalho",
+    "Joanna Ribeiro",
+    "Antonio Vieira da Mó",
+    "Thereza de Jesus",
+    "Antonio Alves Monteiro Novaes"
+   ],
+   "resumo": "Antonio nasceu em Ferreiros a 16 de Maio de 1866, às quatro da manhã, filho de Paulo Pinto, carpinteiro, e de Joaquina Augusta. Os avós paternos eram desconhecidos.",
+   "texto": "Aos vinte e nove dias do mês de Maio do ano de mil oitocentos e sessenta e seis, nesta Igreja Paroquial de Santa Maria de Borbella, concelho de Villa Real, Arcebispado de Braga, eu, o Presbítero Antonio Alves Monteiro Novaes, Abade da mesma freguesia, batizei solenemente uma criança do sexo masculino, a quem dei o nome de Antonio, primeiro deste nome, que nasceu pelas quatro horas da manhã do dia dezasseis do mês de Maio do ano de mil oitocentos e sessenta e seis, filho legítimo de Paulo Pinto e Joaquina Augusta, carpinteiro, moradores no lugar de Ferreiros e recebidos nesta freguesia.\nAvós paternos incógnitos, e maternos de Antonio Carvalho e Joanna Ribeiro do Corgo.\nForam padrinhos Antonio Vieira da Mó, casado, proprietário e morador em Villa Real, e Joanna, digo, e Thereza de Jesus, solteira, moradora no lugar de Borbellinha, freguesia de Adoufe, aos quais sei serem os próprios.\nE para constar lavrei em duplicado este assento, que, depois de lido e conferido perante os padrinhos, com todos assinei. Era ut supra.\nO Padrinho Antonio Vieira da Mó\nA madrinha não assinou por não saber escrever.\nO Abade Antonio Alves Monteiro Novaes",
+   "margem": "N.º 16. Dia 29 de Maio de 1866. Antonio. Ferreiros.",
+   "seguro": "alta",
+   "aviso": "«Do Corgo» tanto pode ser apelido de Joanna Ribeiro como o lugar dos avós maternos.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/6255fb1bde05488d917fdc0a256839f8?isRepresentation=false&selectedFile=53556703&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1867,
+   "tipo": "batismo",
+   "numero": "10",
+   "imagens": [
+    75
+   ],
+   "pessoas": [
+    "Maria",
+    "Victorino Pereira Baptista",
+    "Gracinda Roza Rodrigues",
+    "Manoel Baptista",
+    "Maria Thereza",
+    "Luiza Rodrigues",
+    "Antonio Alves Monteiro Novaes"
+   ],
+   "resumo": "Maria nasceu em Ferreiros a 7 de Maio de 1867, às três da manhã, filha de Victorino Pereira Baptista, carpinteiro, e de Gracinda Roza Rodrigues. A madrinha foi a avó materna, Luiza Rodrigues. Uma nota à margem, de 30 de Janeiro de 1941, diz que tinha morrido na véspera.",
+   "texto": "Aos dezanove dias do mês de Maio do ano de mil oitocentos sessenta e sete, nesta Paroquial Igreja de Santa Maria de Borbella, concelho de Villa Real, Arcebispado de Braga, eu, o Presbítero Antonio Alves Monteiro Novaes, Abade da mesma freguesia, batizei solenemente uma criança do sexo feminino, a quem dei o nome de Maria, primeira deste nome, que nasceu pelas três horas da manhã do dia sete do mês de Maio do ano de mil oitocentos sessenta e sete, filha legítima de Victorino Pereira Baptista e Gracinda Roza Rodrigues, carpinteiro, moradores no lugar de Ferreiros e recebidos nesta freguesia;\nneto paterno de Manoel Baptista e Maria Thereza, e materno de Luiza Rodrigues, todos do lugar de Ferreiros.\nForam padrinhos José Cardozo da Silva e Luiza Rodrigues, avó paterna, digo, materna, lavradores e moradores na freguesia de São Pedro de Villa Real, casados, aos quais sei serem os próprios.\nE para constar lavrei em duplicado este assento, que, depois de lido e conferido perante os padrinhos, com todos assinei. Era ut supra.\nO Padrinho Joze Cardoze da Silva\nA madrinha não assinou por não saber escrever.\nO Abade Antonio Alves Monteiro Novaes",
+   "margem": "N.º 10. Dia 19 de Maio de 1867. Maria. Ferreiros.\n1.º — Faleceu ontem. Registo de óbito n.º 73, desta. Emolumento 1$50. Vila Real, 30 de Janeiro de 1941. [assinatura]",
+   "seguro": "alta",
+   "aviso": "O padre escreveu «neto paterno» e «materno», embora seja uma menina. Chama «casados» aos dois padrinhos, moradores em São Pedro de Villa Real, sem dizer se o eram um com o outro. A assinatura da nota à margem não se lê.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/6255fb1bde05488d917fdc0a256839f8?isRepresentation=false&selectedFile=53556720&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

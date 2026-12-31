@@ -1,0 +1,47 @@
+{
+ "livro": {
+  "titulo": "Batismos de Adoufe, 1904–1909",
+  "freguesia": "Adoufe",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "batismo",
+  "anos": [
+   1904,
+   1909
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL02/001/015A",
+  "docId": "f89b5e971510440881dd43b96bb49c8b",
+  "url": "https://digitarq.arquivos.pt/fileViewer/f89b5e971510440881dd43b96bb49c8b?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1906,
+   "tipo": "batismo",
+   "numero": "25",
+   "imagens": [
+    43
+   ],
+   "pessoas": [
+    "Maria da Gloria",
+    "José Joaquim Conde",
+    "Maria Emilia Pimenta",
+    "Antonio Gonçalves Conde",
+    "Maria Alves Novaes",
+    "Manuel Pimenta",
+    "Maria da Fonte",
+    "Laurinda Gonçalves Conde",
+    "Manuel Joaquim Ribeiro da Costa"
+   ],
+   "resumo": "Maria da Glória, filha dos jornaleiros José Joaquim Conde e Maria Emília Pimenta, foi batizada a 20 de Junho de 1906. O assento indica o lugar do Couto e o dia 10 de Junho, às oito da tarde. A nota à margem, de 24 de Dezembro de 1927, diz que casou com António Maria Fernandes, jornaleiro.",
+   "texto": "Aos vinte dias do mês de Junho do ano de mil novecentos e seis, nesta paroquial Igreja de Santa Maria de Adoufe, concelho de Villa Real, Arquidiocese de Braga, batizei solenemente um indivíduo do sexo feminino, a quem dei o nome de Maria da Gloria, que [falta «nasceu»] no lugar do Couto, desta freguesia, aos dez dias do mês de Junho, dito ano, pelas oito horas da tarde, filha legítima, primeira deste nome, de José Joaquim Conde e de Maria Emilia Pimenta, jornaleiros, aqui recebidos, paroquianos e moradores nesta freguesia;\nneta paterna de Antonio Gonçalves Conde e de Maria Alves Novaes, e materna de Manuel Pimenta e de Maria da Fonte, todos desta freguesia.\nFoi padrinho Manuel Pimenta, menor, lavrador, do Couto, desta freguesia, e madrinha Laurinda Gonçalves Conde, casada, da freguesia de Villarinho da Samardã, doméstica, os quais todos sei serem os próprios.\nPara constar lavrei em duplicado este assento, que, depois de lido e conferido perante os padrinhos, o assino. Eles não assinam por não saberem. Era ut supra.\nO Pároco Manuel Joaquim Ribeiro da Costa",
+   "margem": "N.º 25. Couto. Maria da Gloria.\n1.º Contraiu casamento com Antonio Maria Fernandes, jornaleiro, natural de Adoufe [?]. Livro de casamentos desta Conservatória, registo 185 [?], ano corrente. Emolumentos 1$25. Vila Real, 24 de Dezembro de 1927. [assinatura ilegível]",
+   "seguro": "média",
+   "aviso": "O padre esqueceu-se de escrever «nasceu». Na nota à margem, a terra do marido (Adoufe é o mais provável) e o número do registo (185 ou 125) são duvidosos. A nota não diz o dia do casamento.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f89b5e971510440881dd43b96bb49c8b?isRepresentation=false&selectedFile=53546664&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

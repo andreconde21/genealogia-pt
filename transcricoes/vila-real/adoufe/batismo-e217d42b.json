@@ -1,0 +1,42 @@
+{
+ "livro": {
+  "titulo": "Batismos de Adoufe, 1602–1663",
+  "freguesia": "Adoufe",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "batismo",
+  "anos": [
+   1602,
+   1663
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL02/001/039",
+  "docId": "e217d42b96ce4ff8a58d718369d37dae",
+  "url": "https://digitarq.arquivos.pt/fileViewer/e217d42b96ce4ff8a58d718369d37dae?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1639,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    63
+   ],
+   "pessoas": [
+    "Francisca",
+    "Domingos Bareiro",
+    "Antonio Coutinho",
+    "Domingas Fernandes"
+   ],
+   "resumo": "Batismo de Francisca, filha de Domingos Barreiro, do Couto, a 2 de outubro de 1639.",
+   "texto": "Aos dous dias do mês de outubro de mil e seiscentos e trinta e nove anos batizei a Francisca, filha de Domingos Bareiro, do Couto, e de sua mulher.\nForam padrinhos Antonio Coutinho e Domingas Fernandes. Tem os santos óleos.\nO Padre João Lourenço",
+   "margem": "Francisca do Coutto",
+   "seguro": "alta",
+   "aviso": "O registo não diz o nome da mãe. O apelido da madrinha está abreviado («fz»), desdobrado em Fernandes. O nome da criança está também abreviado, no texto e na margem.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e217d42b96ce4ff8a58d718369d37dae?isRepresentation=false&selectedFile=53548184&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

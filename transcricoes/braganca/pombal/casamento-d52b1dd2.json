@@ -1,0 +1,73 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Pombal, 1720–1871",
+  "freguesia": "Pombal",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "casamento",
+  "anos": [
+   1720,
+   1871
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE09/002/00001",
+  "docId": "d52b1dd29ed544c58aa2153994d1297b",
+  "url": "https://digitarq.arquivos.pt/fileViewer/d52b1dd29ed544c58aa2153994d1297b?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1814,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    54,
+    55
+   ],
+   "pessoas": [
+    "João Baptista",
+    "Carlota",
+    "José dos Santos",
+    "Luzia de Souza",
+    "Francisco Martins",
+    "Monica da Roza",
+    "Estevão da Costa Correia",
+    "Caetano da Costa",
+    "Antonio Joaquim"
+   ],
+   "resumo": "João Baptista, de Val de Lobo (Mirandela), casou em junho de 1814 com Carlota Maria, filha de Francisco Martins, do Pombal, e de Monica da Roza, do Lombo.",
+   "texto": "Aos nove [?] dias do mês de junho da mesma era de mil oitocentos e quatorze celebraram o santo sacramento do matrimónio, depois de feitas as canónicas denunciações que manda o Tridentino, João Baptista, filho legítimo de José dos Santos e de Luzia de Souza, do lugar de Val de Lobo, concelho de Mirandela, com Carlota [?] Maria, filha legítima de Francisco Martins e sua mulher Monica da Roza, aquele do lugar do Pombal e esta do lugar do Lombo, freguesia do Espírito Santo, Val de Lobo, e bispado de Bragança;\ne não lhe tendo resultado impedimento algum, a saber, a celebraram na minha presença, Estevão da Costa Correia, vigário desta mesma freguesia de Santa Marinha. Dei-lhe as bênçãos nupciais. E foram testemunhas Caetano da Costa e Antonio Joaquim e José Joaquim, todos desta freguesia e comarca. E para constar fiz este termo, que assino, dia, mês, era ut supra.\nO vigário Estevão da Costa Correia\nCaetano da Costa\nAntonio Joaquim Martins\nJosé Joaquim de Azevedo [?]",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "A tinta está muito apagada: o dia (nove) não é seguro. O nome da noiva tem um risco a meio e lê-se Carlota com alguma dúvida. O último apelido da testemunha José Joaquim é provável.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/d52b1dd29ed544c58aa2153994d1297b?isRepresentation=false&selectedFile=37854209&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1844,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    63
+   ],
+   "pessoas": [
+    "José Manoel de Almeida Leitão",
+    "Bernardo Leitão",
+    "Maria do Carmo",
+    "Barbara Maria",
+    "Francisco de Moraes",
+    "Maria José de"
+   ],
+   "resumo": "José Manoel de Almeida Leitão, do bispado de Lamego, já sem pai nem mãe, casou em 1844 com Barbara Maria, de Sambade.",
+   "texto": "Aos vinte e um dias do mês de setembro [?] da era de [?] mil oitocentos quarenta e quatro anos, depois de corridos os banhos, e obtida a licença do arcipreste deste julgado, celebraram in facie ecclesiae o sacramento do matrimónio José Manoel de Almeida Leitão, filho legítimo de Bernardo Leitão e de Maria do Carmo, já defuntos, do lugar de Sarzeda [?], bispado de Lamego, com Barbara Maria, filha legítima de Francisco de Moraes e de Maria José de Gouvea [?], do lugar de Sambade, arcebispado de Braga Primaz.\nReceberam as bênçãos nupciais; [continua noutra página]",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "Página muito apagada: o mês (setembro), a terra do noivo (Sarzeda) e o apelido da mãe da noiva (Gouvea) são leituras prováveis. O fim do registo está na página seguinte, que não faz parte destas imagens.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/d52b1dd29ed544c58aa2153994d1297b?isRepresentation=false&selectedFile=37854218&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

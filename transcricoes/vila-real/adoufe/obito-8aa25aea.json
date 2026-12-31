@@ -1,0 +1,132 @@
+{
+ "livro": {
+  "titulo": "Óbitos de Adoufe, 1749–1796",
+  "freguesia": "Adoufe",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "obito",
+  "anos": [
+   1749,
+   1796
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL02/003/026",
+  "docId": "8aa25aea90414a3f8101152108317200",
+  "url": "https://digitarq.arquivos.pt/fileViewer/8aa25aea90414a3f8101152108317200?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1765,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    51
+   ],
+   "pessoas": [
+    "Dona Brites",
+    "Melchior de Macedo",
+    "Dona Arcângela",
+    "Duarte Teixeira de Macedo"
+   ],
+   "resumo": "Dona Brites, solteira, filha de Melchior de Macedo e de D. Arcângela, do Assento de Adoufe, morreu a 5 de Dezembro de 1765 com os sacramentos, sem testamento, e foi sepultada dentro da igreja; o seu herdeiro é o irmão Duarte Teixeira de Macedo.",
+   "texto": "Em os cinco dias do mês de Dezembro de mil e setecentos sessenta e cinco anos faleceu, com os sacramentos necessários, Dona Brites, solteira, maior de vinte e cinco anos, filha que ficou de Melchior de Macedo e de sua mulher Dona Arcângela, do Assento de Adoufe desta freguesia.\nNão fez testamento. Está sepultada dentro da igreja, e para constar fiz este termo. Seu herdeiro é seu irmão Duarte Teixeira de Macedo.\nEu, o Padre António Alves de Meireles, cura desta freguesia. Era ut supra. O Padre António Alves de Meireles",
+   "margem": "Adoufe\nMissas do uso [três riscos]\nUm ofício feito de 20 padres",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8aa25aea90414a3f8101152108317200?isRepresentation=false&selectedFile=53545512&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1775,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    66
+   ],
+   "pessoas": [
+    "Belchior de Macedo",
+    "Duarte Teyxeyra de Macedo e Fontoura",
+    "Dona Arcangella",
+    "Padre Antonio Alves de Meyrelles"
+   ],
+   "resumo": "Duarte Teixeira de Macedo e Fontoura, solteiro, filho de Belchior de Macedo e de D. Arcângela, do Assento da quinta de Adoufe, morreu a 13 de Outubro de 1775 com os sacramentos; tinha feito testamento cerrado, trasladado a folhas 22 do livro dos testamentos.",
+   "texto": "Duarte Teyxeyra de Macedo e Fontoura, solteiro, de maior idade, filho que ficou de Belchior de Macedo e de sua mulher Dona Arcangella, moradores que foram no Assento da quinta de Adoufe desta freguesia, faleceu com os sacramentos necessários em os treze dias do mês de Outubro de mil setecentos setenta e cinco anos.\nFez testamento cerrado, que se acha trasladado no livro deles a folhas 22; e para constar fiz este termo, que assinei, era ut supra.\nO cura desta igreja, o Padre Antonio Alves de Meyrelles",
+   "margem": "Adoufe\nMissas do uso\nditas\npg [três círculos riscados]\nReza pg\n+",
+   "seguro": "alta",
+   "aviso": "Na margem, «pg» deve ser «pago» ou «pagou», mas só está a abreviatura.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8aa25aea90414a3f8101152108317200?isRepresentation=false&selectedFile=53545492&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1789,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    88
+   ],
+   "pessoas": [
+    "Anna Barreira",
+    "Domingos Jorge",
+    "Luiza Alves"
+   ],
+   "resumo": "Anna Barreira, de maior idade, filha de Domingos Jorge e Luiza Alves, do Couto, morreu a 23 de Dezembro de 1789 sem testamento, com todos os sacramentos, e foi sepultada no dia seguinte.",
+   "texto": "Anna Barreira, de maior idade, e filha que ficou de Domingos Jorge e de sua mulher Luiza Alves, do lugar do Couto desta freguesia de Santa Maria de Adoufe, faleceu abintestada e com todos os sacramentos, em os vinte e três dias do mês de Dezembro de mil e setecentos e oitenta e nove, e foi sepultada no dia seguinte; e para constar fiz este termo, que assino, era ut supra.\nO Abade Constantino Pereira da Costa Monteiro",
+   "margem": "Couto",
+   "seguro": "alta",
+   "aviso": "O apelido do abade está abreviado («Montr.º»).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8aa25aea90414a3f8101152108317200?isRepresentation=false&selectedFile=53545542&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1790,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    89
+   ],
+   "pessoas": [
+    "Luiza Barreira",
+    "Domingos Jorge",
+    "Luiza Alves",
+    "Constantino Pereira da Costa Monteiro"
+   ],
+   "resumo": "Luiza Barreira, solteira, filha de Domingos Jorge e Luiza Alves, do lugar do Couto, morreu a 27 de Abril de 1790 com todos os sacramentos e foi sepultada no dia seguinte. Deixou testamento fechado, trasladado a folhas 72 do livro dos testamentos.",
+   "texto": "Luiza Barreira, solteira, de maior idade, e filha que ficou de Domingos Jorge e de sua mulher Luiza Alves, do lugar do Couto desta freguesia de Santa Maria de Adoufe, faleceu com todos os sacramentos em os vinte e sete de Abril de mil e setecentos e noventa, e no dia seguinte foi sepultada.\nTem testamento fechado, que se acha trasladado no livro deles a folhas setenta e duas, e, para constar, fiz este termo, que assino, era ut supra.\nO Abade Constantino Pereira da Costa Monteiro",
+   "margem": "Couto\n[Por baixo do assento:] até aqui visitado [?]",
+   "seguro": "alta",
+   "aviso": "A última palavra da nota por baixo do assento é duvidosa.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8aa25aea90414a3f8101152108317200?isRepresentation=false&selectedFile=53545543&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1795,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    95
+   ],
+   "pessoas": [
+    "Rosa Alves Coutinha",
+    "Domingos Fernandes Jorge",
+    "Constantino Pereira da Costa Monteiro"
+   ],
+   "resumo": "Rosa Alves Coutinha, viúva de Domingos Fernandes Jorge, do lugar do Couto, morreu a 10 de Janeiro de 1795 com todos os sacramentos. O assento diz que morreu sem testamento, mas a nota à margem remete para a sua disposição, a folhas 103 do livro dos testamentos.",
+   "texto": "Rosa Alves Coutinha, viúva que foi de Domingos Fernandes Jorge, do lugar do Couto desta freguesia de Santa Maria de Adoufe, faleceu ab intestata e com todos os sacramentos em os dez de Janeiro de mil e setecentos e noventa e cinco; e para constar fiz este termo, que assinei, era ut supra.\nO Abade Constantino Pereira da Costa Monteiro",
+   "margem": "Couto\nNo livro dos testamentos a folhas 103 a f. [?] se acha a sua disposição",
+   "seguro": "alta",
+   "aviso": "Na margem, o sinal depois de «103» não se percebe.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/8aa25aea90414a3f8101152108317200?isRepresentation=false&selectedFile=53545536&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

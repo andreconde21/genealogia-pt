@@ -1,0 +1,48 @@
+{
+ "livro": {
+  "titulo": "Batismos de Borbela, 1884–1893",
+  "freguesia": "Borbela",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "batismo",
+  "anos": [
+   1884,
+   1893
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL05/001/012",
+  "docId": "c3a64af0274c4f90a674ec5081663977",
+  "url": "https://digitarq.arquivos.pt/fileViewer/c3a64af0274c4f90a674ec5081663977?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1890,
+   "tipo": "batismo",
+   "numero": "25",
+   "imagens": [
+    99
+   ],
+   "pessoas": [
+    "Cypriano dos Santos",
+    "Antonio Paulo Ribeiro",
+    "Maria de Jesus Pereira Baptista",
+    "Paulo Pinto",
+    "Joaquina Augusta",
+    "Victorino Pereira Baptista",
+    "Gracinda Rodrigues Mourão",
+    "Cypriano dos Santos Pereira Baptista",
+    "Preciosa de Jesus",
+    "Joaquim Teixeira Novaes"
+   ],
+   "resumo": "Cypriano dos Santos nasceu em Ferreiros a 7 de Outubro de 1890, às dez da noite, e foi batizado cinco dias depois; os padrinhos foram dois tios maternos. As notas à margem dizem que casou com Maria da Natividade Mourão e que morreu em Borbela a 14 de Julho de 1959.",
+   "texto": "Aos doze dias do mês de Outubro do ano de mil oitocentos e noventa, nesta paroquial Igreja de Santa Maria de Borbella, concelho de Villa Real, Arquidiocese de Braga Primaz, eu, Joaquim Teixeira Novaes, Abade desta freguesia, batizei solenemente e pus os santos óleos a um indivíduo do sexo masculino, a quem dei o nome de Cypriano dos Santos, nascido pelas dez horas da noite do dia sete do supradito mês e ano, filho legítimo, digo, do dito mês e ano, no lugar de Ferreiros, desta freguesia, filho legítimo de Antonio Paulo Ribeiro e de Maria de Jesus Pereira Baptista, lavradores, naturais, recebidos e paroquianos de Borbella;\nneto paterno de Paulo Pinto e de Joaquina Augusta, materno de Victorino Pereira Baptista e Gracinda Rodrigues Mourão.\nForam padrinhos Cypriano dos Santos Pereira Baptista, solteiro, de profissão vivendo com seus pais, tio materno do recém-nascido, e Preciosa de Jesus, também solteira, da mesma profissão, tia materna, ambos naturais e residentes no dito lugar de Ferreiros.\nDo que para constar lavrei em duplicado este termo, que, depois de lido e conferido perante os padrinhos, assinam comigo. Era ut supra.\nCypriano dos Santos Pereira Baptista\nPersioza Jezus\nO Abade Joaquim Teixeira Novaes",
+   "margem": "N.º 25. Ferreiros. Cypriano dos Santos. Dia 12 Outubro 1890.\n1.º — Casou com Maria da Natividade Mourão, a 16 [?] de Junho de 1915 [?], como consta do registo n.º 83, desta. Vila Real, 11 de Outubro de 1956. [assinatura]\nN.º 2 — Faleceu na freguesia de Borbela, deste concelho, às 8 horas do dia 14. Assento n.º 289, desta. Vila Real, em 14 de Julho de 1959. [assinatura]",
+   "seguro": "média",
+   "aviso": "Na nota do casamento, em letra muito miúda, o dia 16 e o último algarismo de 1915 são leituras prováveis.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c3a64af0274c4f90a674ec5081663977?isRepresentation=false&selectedFile=53558681&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

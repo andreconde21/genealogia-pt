@@ -1,0 +1,49 @@
+{
+ "livro": {
+  "titulo": "Batismos de Borbela, 1893–1903",
+  "freguesia": "Borbela",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "batismo",
+  "anos": [
+   1893,
+   1903
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL05/001/013",
+  "docId": "de827a0a86bf483da47881f1c5fd7ac5",
+  "url": "https://digitarq.arquivos.pt/fileViewer/de827a0a86bf483da47881f1c5fd7ac5?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1897,
+   "tipo": "batismo",
+   "numero": "19",
+   "imagens": [
+    70,
+    71
+   ],
+   "pessoas": [
+    "Maria da Natividade",
+    "José Joaquim Mourão",
+    "Maria Raquel",
+    "Antonio Mourão",
+    "Maria Engracia Fernandes",
+    "José Alves Ferreira",
+    "Perpetua Maria",
+    "Bernardino Ferreira",
+    "Maria Christina Ferreira",
+    "Joaquim Teixeira Novaes"
+   ],
+   "resumo": "Maria da Natividade nasceu no bairro da Varge, em Borbela, a 23 de Abril de 1897, às sete da tarde, e foi batizada uma semana depois. As notas à margem dizem que casou com Cipriano dos Santos Ribeiro, que enviuvou em 1959 e que morreu na Timpeira a 3 de Novembro de 1964.",
+   "texto": "Aos trinta dias do mês de Abril do ano de mil oitocentos noventa e sete, nesta paroquial Igreja de Santa Maria de Borbella, concelho de Villa Real, Arquidiocese de Braga Primaz, eu, Joaquim Teixeira Novaes, Abade desta freguesia, batizei solenemente e pus os santos óleos a um indivíduo do sexo feminino, a quem dei o nome de Maria da Natividade, nascida no bairro da Varge, deste lugar e freguesia, pelas sete horas da tarde do dia vinte e três do supradito mês e ano, filha legítima de José Joaquim Mourão e de Maria Raquel, lavradores, naturais, recebidos e paroquianos de Borbella;\nneta paterna de Antonio Mourão e de Maria Engracia Fernandes, materna de José Alves Ferreira e de Perpetua Maria, já defuntos.\nForam padrinhos Bernardino Ferreira, casado, lavrador, natural e residente neste lugar e freguesia, e Maria Christina Ferreira, solteira, de profissão vivendo em companhia de seus pais, natural da freguesia de Andrães, concelho de Villa Real, e residente na de São Pedro da mesma villa.\nDo que para constar lavrei em duplicado este termo, que, depois de lido e conferido perante os padrinhos, assinam comigo. Era ut supra.\nBernardino Ferreira\nMaria Christina Ferreira\nAbade Joaquim Teixeira Novaes",
+   "margem": "N.º 19. Varge. Maria da Natividade. Dia 30 Abril 1897.\n1.º — Casou com Cipriano dos Santos Ribeiro, a 16 de Junho de 1915 [?], como consta do registo n.º 83, desta. Vila Real, 11 de Outubro de 1956. [assinatura]\nN.º 2 — O casamento referido no averbamento n.º 1 foi dissolvido por óbito do cônjuge marido, falecido na freguesia de Borbela, deste concelho, [palavra riscada] dia 14. Assento n.º 289, desta. Vila Real, em 14 de Julho de 1959. [assinatura]\nNúmero três: Faleceu na Timpeira, freguesia de Nossa Senhora da Conceição, desta cidade, às catorze horas do dia três. Assento número quinhentos e sete, de hoje. Em quatro de Novembro de mil novecentos sessenta e quatro. [assinatura]",
+   "seguro": "média",
+   "aviso": "Na nota do casamento o último algarismo de 1915 é leitura provável. «Já defuntos» vem depois dos avós maternos; não é claro se inclui os paternos.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/de827a0a86bf483da47881f1c5fd7ac5?isRepresentation=false&selectedFile=53559018&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

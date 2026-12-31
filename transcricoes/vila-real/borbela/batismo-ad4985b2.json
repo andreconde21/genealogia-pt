@@ -1,0 +1,115 @@
+{
+ "livro": {
+  "titulo": "Batismos de Borbela, 1606–1632",
+  "freguesia": "Borbela",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "batismo",
+  "anos": [
+   1606,
+   1632
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL05/001/030",
+  "docId": "ad4985b2b1cf490bb2dc33677608ad52",
+  "url": "https://digitarq.arquivos.pt/fileViewer/ad4985b2b1cf490bb2dc33677608ad52?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1609,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    9
+   ],
+   "pessoas": [
+    "Dioguo",
+    "Diogo Gaspar",
+    "Maria Gonçalves",
+    "Caterina Gonçalves",
+    "Augustinho Coelho"
+   ],
+   "resumo": "Batismo de Diogo, filho de Diogo Gaspar e de Maria Gonçalves, de Borbela, a 1 de Novembro de 1609.",
+   "texto": "Ao primeiro dia de novembro da sobredita era batizei a Dioguo, filho de Diogo Gaspar e de sua mulher Maria Gonçalves, de Borbella.\nForam padrinhos Domingos Fernandes, da Portella, e Caterina Gonçalves, mulher de Diogo Joam, todos de Borbella. Tem os santos óleos.\nAugustinho Coelho",
+   "margem": "Dioguo",
+   "seguro": "alta",
+   "aviso": "O assento diz «da sobredita era», sem ano; na mesma imagem, os assentos de Dezembro que se seguem dizem seiscentos e nove. Os nomes estão em abreviatura. «Da Portella» pode ser lugar ou apelido.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ad4985b2b1cf490bb2dc33677608ad52?isRepresentation=false&selectedFile=53557545&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1613,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    16
+   ],
+   "pessoas": [
+    "Anna",
+    "Pedro Annes",
+    "Isabel Francisca",
+    "Luis Fernandes",
+    "Augustinho Coelho"
+   ],
+   "resumo": "Batismo de Anna, filha de Pedro Annes e de Isabel Francisca, de Borbela, a 13 de Janeiro de 1613. Padrinhos: Luís Fernandes, sombreireiro, morador em Vila Real, e Anna, mulher de Martinho Gonçalves, do Ribeiro.",
+   "texto": "Aos treze dias do mês de janeiro de seiscentos [e] treze anos batizei a Anna, filha de Pedro Annes, dos Quartos [?], e de sua mulher Isabel Francisca, de Borbella.\nForam padrinhos Luis Fernandes, sombreireiro, morador em Villa Real, e Anna [espaço em branco], mulher de Martinho Gonçalves, do Ribeiro, do dito lugar de Borbella.\nTem os santos óleos.\nAugustinho Coelho",
+   "margem": "Era de 1613.\nAnna",
+   "seguro": "média",
+   "aviso": "O lugar do pai tem um borrão: lê-se «Quartos» ou «quaitos». O padre deixou em branco o apelido da madrinha. O registo só chama à criança «Anna»; Francisca é o apelido da mãe. Há na mesma imagem mais duas Annas, batizadas em Fevereiro de 1613, com outros pais.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ad4985b2b1cf490bb2dc33677608ad52?isRepresentation=false&selectedFile=53557538&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1630,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    61
+   ],
+   "pessoas": [
+    "Antonio",
+    "Antonio Fernandes",
+    "Francisco",
+    "Domingas Martins",
+    "Francisco Pires",
+    "Manoel da Costa"
+   ],
+   "resumo": "Batismo de António, filho de António Fernandes (apelido abreviado) e de sua mulher, moradores no Souto, a 3 de Fevereiro de 1630. Padrinhos: Francisco, solteiro, filho de Francisco Dias, e Domingas Martins, mulher de Diogo Francisco, da Barroca.",
+   "texto": "Aos três dias do mês de fevereiro e ano de mil e seiscentos e trinta anos, e aos oito dias deste batizado exclusive, batizou o Padre Francisco Pires [?] a Antonio, filho de Antonio Fernandes [?] e de sua mulher, moradores no Souto.\nE foram padrinhos Francisco, solteiro, filho de Francisco Dias, morador na Barroca, e madrinha Domingas Martins, mulher de Diogo Francisco, morador na Barroca. E tem os santos óleos.\nEm testemunho do qual fiz este termo que assinei. Hoje [?] ut supra.\nManoel da Costa",
+   "margem": "Antonio",
+   "seguro": "média",
+   "aviso": "O registo não diz o nome da mãe. O apelido do pai está abreviado e lê-se como Fernandes, mas pode ser Frois. O apelido do padre que batizou, também abreviado, parece Pires. O padre indica a idade da criança: «aos oito dias deste batizado exclusive».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ad4985b2b1cf490bb2dc33677608ad52?isRepresentation=false&selectedFile=53557588&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1630,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    62
+   ],
+   "pessoas": [
+    "Anna",
+    "Sebastião Vaz",
+    "Anna da Costa",
+    "Manoel da Costa"
+   ],
+   "resumo": "Batismo de Anna, filha de Sebastião Vaz, da Lagea (Laja), em Borbela, a 24 de março de 1630. A madrinha, Anna da Costa, era irmã do padre.",
+   "texto": "Aos vinte e quatro dias do mês de março e ano de mil e seiscentos e trinta anos, aos oito dias do dia desta batizada inclusive, batizei a (Anna), filha de Sebastião Vaz, da Lagea.\nE foram padrinhos Gonçallo Fernandes, solteiro, de Outeiro, e madrinha Anna da Costa, minha irmã. E tem os santos óleos.\nEm testemunho do qual fiz e assinei. Hoje ut supra.\nManoel da Costa",
+   "margem": "Anna",
+   "seguro": "alta",
+   "aviso": "O registo não diz o nome da mãe.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ad4985b2b1cf490bb2dc33677608ad52?isRepresentation=false&selectedFile=53557592&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

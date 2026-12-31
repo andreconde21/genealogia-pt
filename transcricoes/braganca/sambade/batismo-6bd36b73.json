@@ -1,0 +1,46 @@
+{
+ "livro": {
+  "titulo": "Batismos de Sambade, 1875–1896",
+  "freguesia": "Sambade",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "batismo",
+  "anos": [
+   1875,
+   1896
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE11/001/00018",
+  "docId": "6bd36b73bb2d4859836da99a9cf2ad15",
+  "url": "https://digitarq.arquivos.pt/fileViewer/6bd36b73bb2d4859836da99a9cf2ad15?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1886,
+   "tipo": "batismo",
+   "numero": "31",
+   "imagens": [
+    136
+   ],
+   "pessoas": [
+    "João de Morais",
+    "Maria do Patrocínio",
+    "José Felis",
+    "Maria dos Anjos",
+    "João Bento",
+    "Maria das Neves",
+    "José Felis da Silva",
+    "José Manuel Cordeiro"
+   ],
+   "resumo": "José Felis nasceu na Quinta de Covellas a 11 de novembro de 1886, filho do jornaleiro João de Morais e de Maria do Patrocínio. As notas à margem dizem que casou com Verginia Rosa, que ela morreu em Vilarelhos em Maio de 1956 e que ele morreu em Vilarelhos em Setembro de 1965.",
+   "texto": "Aos vinte dias do mês de novembro do ano de mil oitocentos oitenta e seis, nesta paroquial igreja de Santa Maria de Sambade, concelho de Alfândega da Fé, diocese de Bragança, batizei solenemente um indivíduo do sexo masculino, a quem dei o nome de José Felis, e que nasceu na Quinta de Covellas, anexa desta freguesia, às seis horas da manhã do dia onze do dito mês e ano,\nfilho legítimo de João de Morais, jornaleiro, e Maria do Patrocínio, naturais e moradores na dita Quinta, paroquianos e recebidos nesta freguesia;\nneto paterno de Louis de Morais e Maria dos Anjos, e materno de João Bento e Maria das Neves.\nFoi padrinho José Felis da Silva, pastor, e madrinha Libânia de Jesus, esta casada e aquele solteiro, os quais sei serem os próprios.\nE por verdade lavrei este assento em duplicado que, depois de ser lido e conferido perante os padrinhos, não assinaram por não saberem escrever. Era ut supra.\nO abade José Manuel Cordeiro.",
+   "margem": "N.º 31. José Felis.\nCasou com Verginia Rosa, então de dezoito [?] anos, natural de Vilarelhos, filha de Benjamim Augusto e de Olimpia [?] dos Santos, na Conservatória de Alfândega da Fé, no dia vinte [?] de Março [?] de mil novecentos e catorze [?]. Assento [...] de mil novecentos [...]. [assinatura]\nSua mulher Verginia Rosa faleceu hoje na freguesia de Vilarelhos. Registo de óbito n.º 62 do ano corrente. Alfândega da Fé, [...]6/5/1956. O Conservador [assinatura]\nN.º 3. Faleceu na freguesia de Vilarelhos, concelho de Alfândega da Fé, pelas vinte horas do dia quinze [?] de Setembro de mil novecentos e sessenta e cinco. Assento de óbito setenta e quatro do ano corrente. Em dezasseis [?] de Setembro de mil novecentos sessenta e cinco. O Conservador [assinatura]",
+   "seguro": "média",
+   "aviso": "A nota do casamento está escrita por cima do número e do nome, em letra quase ilegível: o dia, o mês, o ano e a idade da noiva são duvidosos, e o número e a data do assento não se leem. O dia da morte da mulher tem o princípio preso na lombada (6, 16 ou 26). O dia da morte dele, «quinze», está emendado.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/6bd36b73bb2d4859836da99a9cf2ad15?isRepresentation=false&selectedFile=37858444&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

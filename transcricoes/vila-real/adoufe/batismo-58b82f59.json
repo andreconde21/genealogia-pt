@@ -1,0 +1,72 @@
+{
+ "livro": {
+  "titulo": "Batismos de Adoufe, 1774–1808",
+  "freguesia": "Adoufe",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "batismo",
+  "anos": [
+   1774,
+   1808
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL02/001/004",
+  "docId": "58b82f594b884e34b87cf3a9bb05d2f5",
+  "url": "https://digitarq.arquivos.pt/fileViewer/58b82f594b884e34b87cf3a9bb05d2f5?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1776,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    16
+   ],
+   "pessoas": [
+    "Anna",
+    "Luis Fernandes Alves",
+    "Maria Gomes",
+    "Anna Luiza",
+    "Antonio Alves de Meyrelles"
+   ],
+   "resumo": "Anna nasceu a 7 de Maio de 1776 e foi batizada a 12. Era filha de Luís Fernandes Alves e de Maria Gomes, de Borbelinha; neta paterna de Domingos Alves Pimenta e de Domingas Fernandes, do Couto, e materna de Domingos Gonçalves, de Borbelinha, e de Maria Gomes, de Borbela.",
+   "texto": "Anna, filha legítima de Luis Fernandes Alves e de Maria Gomes, do lugar de Borbelinha, desta freguesia de Santa Maria de Adoufe,\nneta pela parte paterna de Domingos Alves Pimenta e de sua mulher Domingas Fernandes, do lugar do Couto, desta freguesia, e pela materna de Domingos Gonçalves, de Borbelinha, desta freguesia, e de sua mulher também Maria Gomes, do lugar e freguesia de Santa Maria de Borbella,\nnasceu em os sete dias do mês de Maio de mil setecentos setenta e seis anos, e eu, o Padre Antonio Alves de Meyrelles, Cura desta Igreja, a baptizei solenemente e pus os santos óleos em os doze dias do dito mês.\nForam padrinhos Joze, solteiro, filho de Domingos Alves Pimenta, do Couto, e Anna Luiza, solteira, filha de Domingos Fernandes Relvas, de Borbelinha, todos desta freguesia. Testemunhas, Andre Ferreira e Manoel Relvas, de Borbelinha, desta freguesia. Fiz e assinei, era ut supra.\nDe Joze [sinal: cruz] solteiro\nO Padre Antonio Alves de Meyrelles\nAnder [sic] Ferreira de Carros [?]\nManoel Joze Alves",
+   "margem": "Borbelinha.",
+   "seguro": "alta",
+   "aviso": "O registo só chama à criança «Anna»; «Anna Luiza» é o nome da madrinha. O último apelido da assinatura de Andre Ferreira é duvidoso. A testemunha chama-se no texto Manoel Relvas e a última assinatura diz Manoel Joze Alves.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58b82f594b884e34b87cf3a9bb05d2f5?isRepresentation=false&selectedFile=53547887&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1803,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    211
+   ],
+   "pessoas": [
+    "Antonio",
+    "Antonio Fernandes Pimenta",
+    "Anna Luiza Fernandes",
+    "Antonio Fernandes Jorge Pimenta",
+    "Maria Joze Alves",
+    "Domingos Fernandes",
+    "Roza Fernandes Alves",
+    "Antonio Teixeira",
+    "Maria",
+    "Constantino Pereira da Costa Monteiro"
+   ],
+   "resumo": "António nasceu a 15 de Junho de 1803 e foi batizado a 22. Era filho de António Fernandes Pimenta e de Anna Luiza Fernandes, do Couto; neto paterno de António Fernandes Jorge Pimenta e de Maria José Alves, e materno de Domingos Fernandes e de Rosa Fernandes Alves.",
+   "texto": "Antonio, filho legítimo de Antonio Fernandes Pimenta e de Anna Luiza Fernandes, do lugar do Couto, desta freguesia de Sancta Maria de Adoufe,\nneto pela parte Paterna de Antonio Fernandes Jorge Pimenta e de sua mulher Maria Joze Alves, todos do lugar do Couto, e pela materna de Domingos Fernandes e de sua mulher Roza Fernandes Alves, ambos do Couto,\nnasceu em os quinze dias do mês de Junho de mil e oitocentos e três, e eu, Constantino Pereira da Costa Monteiro, Abade desta Igreja, o baptizei solenemente e pus os Santos óleos em os vinte e dois dias do dito mês e ano supra.\nForam Padrinhos Antonio Teixeira, da quinta de Adoufe, e Maria, filha de Bernarda, solteira, do lugar do Couto. Fiz e assinei, era ut supra.\nO Abade Constantino Pereira da Costa Monteiro",
+   "margem": "Rebordinho.",
+   "seguro": "alta",
+   "aviso": "A margem diz «Rebordinho», mas o texto diz que os pais são do lugar do Couto; essa palavra está em tinta mais clara e cortada por uma rubrica do livro. «Solteira» tanto pode referir-se à madrinha Maria como à mãe dela, Bernarda.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58b82f594b884e34b87cf3a9bb05d2f5?isRepresentation=false&selectedFile=53548074&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Adoufe, 1724–1745",
+  "freguesia": "Adoufe",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "casamento",
+  "anos": [
+   1724,
+   1745
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL02/002/017",
+  "docId": "b45bf3e10d5f47f3b43d858704a00496",
+  "url": "https://digitarq.arquivos.pt/fileViewer/b45bf3e10d5f47f3b43d858704a00496?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1703,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    16
+   ],
+   "pessoas": [
+    "Francisco Pimenta",
+    "Maria Lourença",
+    "Antonio Pimenta",
+    "Catarina Gonçalves",
+    "Francisca Lourença",
+    "Domingos Barreyro",
+    "Sebastião Gonçalves, o velho",
+    "Domingos Fernandes",
+    "Domingos Fernandes Ferreyra",
+    "Domingos de Azevedo",
+    "Manoel de Azevedo Dias"
+   ],
+   "resumo": "Francisco Pimenta, de Borbelinha, casou com Maria Lourença, do Couto, a 9 de Fevereiro, ao que parece de 1703. O registo só foi escrito a 27 de Fevereiro de 1729, porque o abade de então estava doente e se esqueceu de o fazer.",
+   "texto": "Em os nove dias do mês de Fevereiro de mil e setecentos e três [?] anos, dadas as três canónicas admoestações na forma do Sagrado Concílio Tridentino e Constituições deste Arcebispado, por não haver impedimento algum impediente nem dirimente, na presença de Domingos Fernandes Ferreyra, Vigário de Santa Maria de Borbella, de licença do Reverendo Domingos de Azevedo, Abade desta Paroquial Igreja de Santa Maria de Adoufe, por estar doente e de cama, se receberam\nFrancisco Pimenta, filho de Antonio Pimenta e de sua mulher Catarina Gonçalves, do lugar de Borbelinha,\ncom Maria Lourença, filha de Francisco Aleves e de sua mulher Francisca Lourença, do lugar do Couto, todos desta freguesia de Santa Maria de Adoufe. Têm as bênçãos.\nForam testemunhas Domingos Barreyro, do Couto, e Sebastião Gonçalves, o velho, de Borbelinha, e Domingos Fernandes, filho de Manoel Rodrigues, de Borbelinha, que aqui assinaram comigo, Manoel de Azevedo Dias, Abade, que este termo fiz com ordem do Reverendo Vigário Geral, por virtude de uma petição por ele despachada, por esquecer de fazer o termo o Reverendo Abade que então era, por estar doente a maior parte do ano, e ao depois lhe puseram encomendado.\nFiz e assinei dia, mês e di[...], digo, hoje, em os vinte e sete dias do mês de Fevereiro de 1729 anos.\nO Abade Manoel de Azevedo Dias\nSebastião + Gonçalves\nDomingos + Bareyro\nDomingos Fernandes",
+   "margem": "Francisco Pimenta.",
+   "seguro": "média",
+   "aviso": "No ano do casamento a última palavra está borrada: começa por «tr» e lê-se «três» com dúvida. O apelido do pai da noiva está escrito «Aleves».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/b45bf3e10d5f47f3b43d858704a00496?isRepresentation=false&selectedFile=53546337&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1726,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "Domingos Alves",
+    "Francisco Pimenta",
+    "Maria Lourença",
+    "Domingas Fernandes",
+    "Antonio Jorge",
+    "Maria Jorge",
+    "Domingos Fernandes",
+    "Manoel Alves",
+    "Domingos Pimenta",
+    "André Jorge",
+    "Domingos Barreyro",
+    "Leandro Teyxeyra"
+   ],
+   "resumo": "Domingos Alves, do Couto, casou com Domingas Fernandes, de Rebordinho de Baixo, a 6 de Fevereiro de 1726. O registo dá os nomes dos pais de ambos.",
+   "texto": "Em os seis dias do mês de Fevereiro do ano de mil e setecentos e vinte e seis anos, dadas primeiro as três canónicas admoestações na forma do Sagrado Concílio Tridentino e Constituição deste Arcebispado Primaz, em minha presença e da maior parte dos fregueses e testemunhas abaixo nomeadas e assinadas, por não haver impedimento impediente ou dirimente, em presença de mim, o padre Leandro Teyxeyra, Cura Coadjutor em esta Igreja de Sancta Maria de Adoufe, em face dela e cruzeiro, se receberam um a outro\nDomingos Alves, filho legítimo de Francisco Pimenta e de sua legítima mulher Maria Lourença, do lugar do Couto,\ncom Domingas Fernandes, filha legítima de Antonio Jorge e de Maria Jorge, do casal de Rebordinho de Baixo, todos desta freguesia, e lhe dei as bênçãos na forma do Ritual Romano.\nAo que tudo foram testemunhas presentes Domingos Fernandes e Manoel Alves, Antonio Pimenta, Domingos Pimenta, do lugar de Borbelinha, e André Jorge e Domingos Barreyro, do lugar do Couto, desta freguesia. Em firmeza de que fiz este termo que assinei, dia, mês, era ut supra.\nO Padre Leandro Teixeira\nAndré + Jorge\nDomingos + Barreiro, testemunha\nDomingos + Pimenta, testemunha\nAntonio + Pimenta\nManoel Alves\nDomingos Fernandes",
+   "margem": "Domingos Alvres.",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/b45bf3e10d5f47f3b43d858704a00496?isRepresentation=false&selectedFile=53546346&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1739,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    37
+   ],
+   "pessoas": [
+    "Manoel Coutinho",
+    "Luiza Fernandes",
+    "André Coutinho",
+    "Catharina Fernandes",
+    "Domingos Coutinho",
+    "Domingas Fernandes",
+    "Pedro Lourenço",
+    "Leanor Gomes",
+    "Domingos Alves",
+    "Manoel",
+    "Domingos Fernandes da Fonte"
+   ],
+   "resumo": "Casamento de Manoel Coutinho com Luiza Fernandes, a 28 de setembro de 1739, com dispensa por serem parentes em quarto grau. O noivo era filho natural de André Coutinho, que era casado, e de Catharina Fernandes, solteira, de Gravellos.",
+   "texto": "Aos vinte e oito dias do mês de setembro de mil e setecentos e trinta e nove anos, nesta igreja de Santa Maria de Adoufe, comarca de Villa Real, Arcebispado Primaz, dadas as três canónicas admoestações na forma do sagrado Concílio Tridentino e Constituições Bracarenses, alcançada sentença de dispensação Apostólica de quarto grau de consanguinidade, resultando nenhum impedimento canónico, eu, o Padre Antonio Alves de Meyrelles, Cura da dita igreja, assisti ao matrimónio que contraíram:\nManoel Coutinho, filho natural de André Coutinho, do lugar do Couto, homem casado, e de Catharina Fernandes, solteira, filha de Pedro Lourenço e de sua mulher Leanor Gomes, já defuntos, do lugar de Gravellos,\ncom Luiza Fernandes, filha legítima de Domingos Coutinho e de Domingas Fernandes, do lugar do Couto, todos da dita freguesia. Têm as bênçãos nupciais.\nForam testemunhas Joam Alves Rabello, e Domingos Alves e seu filho Manoel, solteiro, e Antonio Alves, viúvo, Antonio Pires, Domingos Fernandes da Fonte, Joze Francisco, viúvo, todos do lugar do Couto da dita freguesia.\nFiz e assinei, dia, mês, era ut supra.\nO Padre Antonio Alves de Meyrelles\nJoão + Alves Rabello, testemunha. Joze + Francisco, testemunha. Domingos Fernandes. Manoel, solteiro. Antonio Alves. Antonio Pires.",
+   "margem": "Manoel [...]to. Luiza Fernandes.",
+   "seguro": "alta",
+   "aviso": "Na margem, o apelido do noivo está abreviado e cortado pela dobra.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/b45bf3e10d5f47f3b43d858704a00496?isRepresentation=false&selectedFile=53546365&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1741,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    41
+   ],
+   "pessoas": [
+    "Manoel Dias",
+    "Francisco Gomes de Barros",
+    "Manoel Alves",
+    "Izabel Fernandes",
+    "Bartholameu Alves",
+    "Zecilia Alves",
+    "João Fernandes",
+    "Anna Alves",
+    "Duarte Teyxeyra",
+    "Domingos Fernandes Vaz",
+    "Andre Fernandes",
+    "Manoel Ayres de Azevedo",
+    "Antonio Alves de Meyrelles"
+   ],
+   "resumo": "Casamento em Santa Maria de Adoufe de Manoel Alves, filho de Bartholameu Alves e Zecilia Alves, de Escariz, com Izabel Fernandes, filha de João Fernandes, já defunto, e de Anna Alves, de Borbelinha. Uma das testemunhas é nomeada no texto como Duarte Teyxeyra da Fonteyra [?], de Villa Real; entre as assinaturas está «Duarte Teixeira de Macedo».",
+   "texto": "[começa na página anterior] Na forma do Sagrado Concílio Tridentino e Constituições Bracarenses, resultando nenhum impedimento impediente nem dirimente, na presença do Reverendo Abade desta dita igreja, Manoel Ayres de Azevedo, se receberam Manoel Alves, filho legítimo de Bartholameu Alves e de Zecilia Alves, do lugar de Escariz, com Izabel Fernandes, filha legítima de João Fernandes, já defunto, e de sua mulher Anna Alves, do lugar de Borbelinha, todos desta freguesia de Santa Maria de Adoufe. Têm as bênçãos nupciais.\nForam testemunhas Manoel Alves, de Comhedo, e Domingos Fernandes Vaz [?], e Manoel Alves e o Padre Andre Fernandes, do lugar de Borbelinha, e Manoel Dias, do lugar de Caravellas [?], e Francisco Gomes de Barros, do lugar de Escariz, e Duarte Teyxeyra da Fonteyra [?], de Villa Real, que todos aqui assinaram.\nE eu, o Padre Antonio Alves de Meyrelles, cura desta dita igreja, que este fiz e assinei com o Reverendo Pároco e testemunhas acima declaradas, hoje dia, mês e era ut supra.\nManoel Alves\nO Abade Manoel Ayres de Azevedo\nDomingos Fernandes Vaz [?]\nDuarte Teixeira de Macedo\nO Padre Andre Fernandes\nManoel Alves\nManoel Dias\nFrancisco Gomes de Barros\nO Padre Antonio Alves de Meyrelles",
+   "margem": "Manoel Alves",
+   "seguro": "média",
+   "aviso": "O princípio do assento, com a data, está na página anterior, que não está nas imagens. São duvidosos o apelido Vaz, o lugar de Caravellas e o apelido «da Fonteyra» (ou Fontoyra) dado no texto a Duarte Teyxeyra.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/b45bf3e10d5f47f3b43d858704a00496?isRepresentation=false&selectedFile=53546369&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

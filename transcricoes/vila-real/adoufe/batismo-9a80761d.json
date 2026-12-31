@@ -1,0 +1,48 @@
+{
+ "livro": {
+  "titulo": "Batismos de Adoufe, 1859–1863",
+  "freguesia": "Adoufe",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "batismo",
+  "anos": [
+   1859,
+   1863
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL02/001/009",
+  "docId": "9a80761d186f4c1eaf25aa0087a17182",
+  "url": "https://digitarq.arquivos.pt/fileViewer/9a80761d186f4c1eaf25aa0087a17182?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1861,
+   "tipo": "batismo",
+   "numero": "18",
+   "imagens": [
+    37
+   ],
+   "pessoas": [
+    "Domingos",
+    "Manoel da Costa Gomes",
+    "Anna Alves Teixeira",
+    "Francisco da Costa",
+    "Anna Gomes",
+    "Joze Alves",
+    "Joaquina Dias Teixeira",
+    "Joaquim Joze da Costa",
+    "Maria Alves",
+    "Manoel Gonçalves Jacintho"
+   ],
+   "resumo": "Domingos nasceu a 13 de Julho de 1861, às cinco da manhã, e foi batizado a 21. Era filho de Manoel da Costa Gomes, lavrador, de Borbelinha, e de Anna Alves Teixeira, natural de Dornelas, em Lamas de Olo. A nota à margem diz que morreu a 4 de Junho de 1937.",
+   "texto": "Aos vinte e um dias do mês de Julho do ano de mil oitocentos e sessenta e um, pelas dez horas da manhã, nesta freguesia de Adoufe, Concelho de Villa Real, Comarca Eclesiástica de [em branco], Diocese, Arcebispado de Braga, eu, o Presbítero Manoel Gonçal[ves] Jacintho, Coadjutor da mesma freguesia de Santa Maria de Adoufe, baptizei solenemente e pus os Santos Óleos a uma criança do sexo masculino, a que dei o nome de Domingos, que nasceu às cinco horas da manhã do dia treze do mês de Julho do ano de mil oitocentos e sessenta e um,\nfilho legítimo, primeiro deste nome, de Manoel da Costa Gomes, natural do lugar de Borbellinha, freguesia de Santa Maria de Adoufe, de profissão Lavrador, e de Anna Alves Teixeira, do lugar de Borbellinha, de Adoufe, natural do lugar de Dornellas, freguesia de Lamas de Ollo, recebidos na freguesia de São Tiago de Lamas de Ollo, meus e paroquianos desta freguesia de Adoufe, moradores no lugar de Borbellinha,\nneto paterno de Francisco da Costa, natural do lugar das Calles, freguesia de Santa Maria Magdalemna de Lordello, e de Anna Gomes, natural do lugar de Borbellinha, desta freguesia de Adoufe,\ne materno de Joze Alves, natural do lugar de Dornellas, freguesia de São Tiago de Lamas de Ollo, e de Joaquina Dias Teixeira, natural do lugar e freguesia de São Tiago de Lamas de Ollo.\nPadrinho, Joaquim Joze da Costa, tio do baptizado, do lugar de Borbellinha, desta freguesia de Adoufe, Lavrador, e Madrinha, Maria Alves, tia do baptizado, do lugar de Dorn[...], freguesia de Lamas de Ollo. E por ela não saber escrever me pediu [?] assinar.\nE para constar lavrei em duplicado este assento, que, depois de lido e conferido perante os padrinhos, comigo o assinaram. Era ut supra.\nJoaquim Joze da Costa\nA rogo da madrinha, por ela não saber escrever, o Coadjutor, Manoel Gonçalves Jacintho",
+   "margem": "N.º 18. Dia 21. Mês Julho. Ano 1861. Borbellinha. Domingos.\n1.º Faleceu hoje, como consta do óbito n.º 381, desta Conservatória. Emolumentos 1$50 [?]. Vila Real, 4 de Junho de 1937. Isildo Garcez [?]",
+   "seguro": "alta",
+   "aviso": "O lugar da madrinha está cortado na dobra («Dorn...»). O fim da frase em que ela pede ao padre que assine está apertado na entrelinha e é duvidoso. Na nota do óbito, a quantia e a assinatura são duvidosas.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9a80761d186f4c1eaf25aa0087a17182?isRepresentation=false&selectedFile=53548249&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

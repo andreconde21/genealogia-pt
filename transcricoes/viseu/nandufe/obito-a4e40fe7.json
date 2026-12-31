@@ -1,0 +1,313 @@
+{
+ "livro": {
+  "titulo": "Óbitos de Nandufe, 1710–1766",
+  "freguesia": "Nandufe",
+  "concelho": "Tondela",
+  "distrito": "Viseu",
+  "tipo": "obito",
+  "anos": [
+   1710,
+   1766
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVIS/PRQ/PTND15/004/0002",
+  "docId": "a4e40fe717e945ef96edcc5f7e991c59",
+  "url": "https://digitarq.arquivos.pt/fileViewer/a4e40fe717e945ef96edcc5f7e991c59?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1716,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Luiza",
+    "Maria de Liam"
+   ],
+   "resumo": "Óbito de Luiza, órfã maior de catorze anos, que estava com sua tia Maria de Liam; sepultada na igreja de São João.",
+   "texto": "Em os dez dias do mês de Janeiro de mil setecentos e dezasseis annos faleceo da vida presente Luiza, orfã maior de catorze annos, que estava com sua tia Maria de Liam, e naõ fez testamento; está sepultada dentro desta Igreja de S. Joaõ, e por verdade fiz este termo que asinei dia mês Era ut supra. O Padre Joaõ Rodriguez.",
+   "margem": "Disse-lhe missa de presente. Disse mais cinco missas e não mais, por ser pobre.",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a4e40fe717e945ef96edcc5f7e991c59?isRepresentation=false&selectedFile=55075383&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1716,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Maria Ferreira",
+    "Marcos Rodrigues"
+   ],
+   "resumo": "Óbito de Maria Ferreira, mulher de Marcos Rodrigues.",
+   "texto": "Em os dezoito dias do mês de Fevereiro de mil setecentos e dezasseis annos faleceo da vida presente Maria Ferreira, molher de Marcos Rodrigues deste luguar, e naõ fez testamento; está sepultada dentro desta Igreja de S. Joaõ donde hera freguesa, e por verdade fiz este termo que asinei dia mês Era ut supra. O Padre Joaõ Rodriguez.",
+   "margem": "Disse-lhe missa de presente. Fiz 2 officios de 4 padres. Fiz mais o 3.º officio.",
+   "seguro": "alta",
+   "aviso": "O apelido do marido está abreviado, «Roz».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a4e40fe717e945ef96edcc5f7e991c59?isRepresentation=false&selectedFile=55075383&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1716,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Estefana",
+    "Francisco Jozeph de Mattos"
+   ],
+   "resumo": "Ofícios feitos pela alma de Estefana, filha de Francisco Jozeph de Mattos, falecida em Março de 1716 e sepultada na igreja de Tondela.",
+   "texto": "Nesta Igreja fiz dous officios de nove liçois pela alma de Estefana [?], filha de Francisco Jozeph de Mattos deste luguar, a qual faleceo em dezassete de Março de 1716 e está sepultada na Igreja de Tondella, e lá se lhe fez hum officio, e se lhe disse Missa de presente, e por verdade fiz este termo que asinei hoje 24 [?] de Março de 1716, e declaro que faleceo em 10 [?] do dito mês. O Padre Joaõ Rodriguez.",
+   "margem": "Naõ fez testamento. Tem satisfeito.",
+   "seguro": "média",
+   "aviso": "O assento dá duas datas de morte: dezassete de Março no corpo, e outra, que parece 10, na declaração final. O dia em que foi lançado parece 24. A primeira letra do nome próprio é floreada: «Estefana» é a leitura provável.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a4e40fe717e945ef96edcc5f7e991c59?isRepresentation=false&selectedFile=55075383&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1716,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Manoel",
+    "Luiza de Figueiredo"
+   ],
+   "resumo": "Ofício pela alma de Manoel, solteiro, filho de Luiza de Figueiredo, de Nandufe, falecido em Lisboa em Dezembro de 1715.",
+   "texto": "Em os dous dias do mês de Septembro de mil e setecentos e dezaseis annos fiz nesta Igreja meio bem de alma de 6 padres pela alma de Manoel, solteiro, filho de Luiza de Figueiredo deste luguar de Nandufe, o qual faleceo em Lisboa em Dezembro de 1715, e naõ me consta fizesse testamento, e por verdade fiz este termo que asinei dia mês Era ut supra. O Padre Joaõ Rodriguez.",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a4e40fe717e945ef96edcc5f7e991c59?isRepresentation=false&selectedFile=55075383&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1717,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Mariana",
+    "Joaõ de Figueiredo",
+    "Maria Joaõ"
+   ],
+   "resumo": "Óbito de Mariana, de onze anos, filha de João de Figueiredo e de Maria João, a 21 de Fevereiro de 1717.",
+   "texto": "Mariana, filha que ficou de Joaõ de Figueiredo e de Maria Joaõ deste luguar, faleceo da vida presente em os vinte e hum dias do mês de Fevereiro de mil e setecentos e dezasete annos, sendo de idade de onze annos; está sepultada dentro desta Igreja de S. Joaõ donde hera freguesa, e por verdade fiz este termo que asinei dia mês Era ut supra. O Padre Joaõ Rodriguez.",
+   "margem": "Disse-lhe missa de presente. Fiz hum ofício de 6 padres. Tem satisfeito.",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a4e40fe717e945ef96edcc5f7e991c59?isRepresentation=false&selectedFile=55075383&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1717,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Anna de Figueiredo",
+    "Antonio Gomes"
+   ],
+   "resumo": "Óbito de Ana de Figueiredo, mulher de António Gomes, do lugar de Nandufe, com todos os sacramentos.",
+   "texto": "Em os quatro dias do mês de Septembro de mil e setecentos e dezasete annos faleceo da vida presente Anna de Figueiredo, molher de Antonio Gomes deste luguar de Nandufe, com todos os Sacramentos, e naõ fez testamento; está sepultada dentro desta Igreja de S. Joaõ donde hera freguesa, e por verdade fiz este termo que asignei dia mês Era ut supra. O Padre Joaõ Rodriguez.",
+   "margem": "Disse missa de presente. Fiz tres officios de 9 liçois. Satisfez tudo.",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a4e40fe717e945ef96edcc5f7e991c59?isRepresentation=false&selectedFile=55075383&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1717,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "Mariana"
+   ],
+   "resumo": "Óbito de Mariana, solteira, falecida abintestada a 21 de Novembro de 1717.",
+   "texto": "Em os vinte e hum dias do mês de Novembro de mil e setecentos e dezasete annos faleceo da vida presente abintestada Mariana, solteira, deste luguar; está sepultada dentro desta Igreja de S. Joaõ Baptista de Nandufe donde hera freguesa, e por verdade fiz este termo que asinei dia mês Era ut supra. O Padre Joaõ Rodriguez.",
+   "margem": "Disse-lhe missa de presente. Deve [...]. Fiz hum officio de 4 padres. Tem satisfeito.",
+   "seguro": "alta",
+   "aviso": "Na margem, depois de «deve», há um sinal ou valor que não se lê.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a4e40fe717e945ef96edcc5f7e991c59?isRepresentation=false&selectedFile=55075382&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1717,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "Joanna Rodrigues",
+    "Antonio Gomes"
+   ],
+   "resumo": "Óbito de Joanna Rodrigues, mulher de Antonio Gomes, quaixeiro, falecida abintestada a 27 de Novembro de 1717.",
+   "texto": "Em os vinte e sete dias do mês de Novembro de mil e setecentos e dezasete annos faleceo da vida presente abintestada Joanna Rodrigues, molher de Antonio Gomes, quaixeiro deste luguar; está sepultada dentro deste luguar — digo dentro da Igreja de S. Joaõ Baptista de Nandufe donde hera freguesa, e por verdade fiz este termo que asinei dia mês Era ut supra. O Padre Joaõ Rodriguez.",
+   "margem": "Disse-lhe missa de presente. [...] Fiz hum officio de 4 padres. Tem satisfeito.",
+   "seguro": "alta",
+   "aviso": "O apelido da defunta está abreviado, «Roz». O ofício do marido lê-se «quaixeiro». O «digo» é a emenda do próprio escrivão. Na margem, depois de «presente», há um sinal ou valor que não se lê.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a4e40fe717e945ef96edcc5f7e991c59?isRepresentation=false&selectedFile=55075382&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1718,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "Joam Gonçalves",
+    "Maria Francisca"
+   ],
+   "resumo": "Óbito de Joam Gonçalves, marido de Maria Francisca, a 11 de Janeiro de 1718, com todos os sacramentos.",
+   "texto": "Em os onze dias do mês de Janeiro de mil e setecentos e dezoito annos faleceo da vida presente Joam Gonçalves, marido de Maria Francisca deste luguar, e levou todos os Sacramentos, e naõ fez testamento; está sepultado dentro desta Igreja de S. Joaõ Baptista de Nandufe donde hera freguês, e por verdade fiz este termo que asignei dia mês Era ut supra. O Padre Joaõ Rodriguez.",
+   "margem": "Disse-lhe missa de presente. Fiz tres officios de 9 liçois. Tem satisfeito.",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a4e40fe717e945ef96edcc5f7e991c59?isRepresentation=false&selectedFile=55075382&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1718,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "Luiza",
+    "Domingos Fernandes de Cimo"
+   ],
+   "resumo": "Óbito de Luiza, solteira, filha de Domingos Fernandes de Cimo, a 21 de Janeiro de 1718, com todos os sacramentos.",
+   "texto": "Em os vinte e hum dias do mês de Janeiro de mil e setecentos e dezoito annos faleceo da vida presente com todos os Sacramentos Luiza, solteira, filha de Domingos Fernandes de Cimo, e naõ fez testamento; está sepultada dentro desta Igreja de S. Joaõ Baptista de Nandufe donde hera freguesa, e por verdade fiz este termo que asignei dia mês Era ut supra. O Padre Joaõ Rodriguez.",
+   "margem": "Disse-lhe missa de presente. Deve [...]. Fiz hum officio de 4 padres. Fiz mais dous officios de 4 padres. Tem satisfeito.",
+   "seguro": "alta",
+   "aviso": "O nome do pai está abreviado, «Dos Frz». Na margem, depois de «deve», há um sinal ou valor que não se lê.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a4e40fe717e945ef96edcc5f7e991c59?isRepresentation=false&selectedFile=55075382&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1718,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "Francisca Joaõ",
+    "Domingos Fernandes"
+   ],
+   "resumo": "Óbito de Francisca João, mulher de Domingos Fernandes, a 26 de Janeiro de 1718.",
+   "texto": "Em os vinte e seis dias do mês de Janeiro de mil e setecentos e dezoito annos faleceo da vida presente Francisca Joaõ, molher de Domingos Fernandes deste luguar, e naõ fez testamento; está sepultada dentro desta Igreja de S. Joaõ Baptista donde hera freguesa, e por verdade fiz este termo que asignei dia mês Era ut supra. O Padre Joaõ Rodriguez.",
+   "margem": "Disse-lhe missa de presente. Deve [...]. Fiz hum officio de 4 padres. Fiz mais 2 de 4 padres. Tem satisfeito.",
+   "seguro": "alta",
+   "aviso": "O nome do marido está abreviado, «Dos Frz». Na margem, depois de «deve», há um sinal ou valor que não se lê.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a4e40fe717e945ef96edcc5f7e991c59?isRepresentation=false&selectedFile=55075382&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1718,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "Luiza",
+    "Manoel Ferreira",
+    "Marianna Marques"
+   ],
+   "resumo": "Óbito de Luiza, solteira, filha de Manuel Ferreira e de Mariana Marques, do lugar de Nandufe.",
+   "texto": "Em os vinte e seis dias do mês de Janeiro de mil e setecentos e dezoito annos faleceo da vida presente Luiza, solteira, filha de Manoel Ferreira e de Marianna Marques deste luguar, e naõ fez testamento; está sepultada dentro desta Igreja de S. Joaõ Baptista donde hera freguesa, e por verdade fiz este termo que asignei dia mês Era ut supra. O Padre Joaõ Rodriguez.",
+   "margem": "Disse-lhe missa de presente. Fiz tres officios de 5 padres. Tem satisfeito.",
+   "seguro": "alta",
+   "aviso": "O apelido do pai está abreviado, «Fra».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a4e40fe717e945ef96edcc5f7e991c59?isRepresentation=false&selectedFile=55075382&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1718,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "Mariana Marques",
+    "Manoel Ferreira"
+   ],
+   "resumo": "Óbito de Mariana Marques, viúva de Manoel Ferreira, a 4 de Fevereiro de 1718.",
+   "texto": "Em os quatro dias do mês de Fevereiro de mil e setecentos e dezoito annos faleceo da vida presente Mariana Marques, viúva que ficou de Manoel Ferreira, e naõ fez testamento; está sepultada dentro desta Igreja de S. Joam Baptista de Nandufe donde hera freguesa, e por verdade fiz este termo que asignei dia mês Era ut supra. O Padre Joaõ Rodriguez.",
+   "margem": "Disse-lhe Missa de presente. Fiz tres officios de 9 liçois. Tem satisfeito.",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a4e40fe717e945ef96edcc5f7e991c59?isRepresentation=false&selectedFile=55075382&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1718,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "Domingos Fernandes"
+   ],
+   "resumo": "Óbito de Domingos Fernandes, viúvo, a 16 de Fevereiro de 1718.",
+   "texto": "Em os dezasseis dias do mês de Fevereiro de mil e setecentos e dezoito annos faleceo da vida presente Domingos Fernandes, viúvo, e naõ fez testamento; está sepultado dentro desta Igreja de S. Joaõ Baptista de Nandufe donde hera freguês, e por verdade fiz este termo que asignei dia mês Era ut supra. O Padre Joaõ Rodriguez.",
+   "margem": "Disse-lhe missa de presente. Deve [...]. Fiz tres officios de 4 padres. Tem satisfeito.",
+   "seguro": "alta",
+   "aviso": "O nome do defunto está abreviado, «Dos Frz». Na margem, depois de «deve», há um sinal ou valor que não se lê.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a4e40fe717e945ef96edcc5f7e991c59?isRepresentation=false&selectedFile=55075382&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

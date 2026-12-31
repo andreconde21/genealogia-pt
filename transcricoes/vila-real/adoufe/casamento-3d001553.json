@@ -1,0 +1,92 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Adoufe, 1819–1846",
+  "freguesia": "Adoufe",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "casamento",
+  "anos": [
+   1819,
+   1846
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL02/002/042",
+  "docId": "3d001553fea94873be038af561e5d7cc",
+  "url": "https://digitarq.arquivos.pt/fileViewer/3d001553fea94873be038af561e5d7cc?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1818,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    2
+   ],
+   "pessoas": [
+    "Manoel Alves Pimenta",
+    "Constantino"
+   ],
+   "resumo": "Fim do testamento conjunto de Manoel Alves Pimenta e da mulher. Deixam dois terços ao filho Constantino, que vivia com eles e os tratava na doença e na velhice: as casas onde moravam e a Fontela do Lameiro da porta. O pároco copiou-o a 3 de maio de 1818.",
+   "texto": "[começa noutra página] dos mesmos bens, que a Lei lhe permite, em seu filho Constantino, que está em sua companhia, e de quem recebem benefícios, e os atura com zelo e vontade em suas enfermidades e velhice, com a obrigação porém de pagar ele somente à sua parte os seus bens de alma neste testamento determinado, sem que os outros seus irmãos concorram com despesa alguma, por ficar mais beneficiado com os ditos dois terços, cujos terços lhe deixavam nas casas em que vivem eles testadores, e na Fontela do Lameiro da porta, que confronta com o caminho da Igreja;\ncom mais declaração que o último que sobreviver ficará sempre sendo usufrutuário do terço do primeiro falecido, sem que nenhum de seus herdeiros possa contradizer coisa alguma, nem o mesmo sobredito a quem eles testadores nomeiam os ditos terços;\ne que nomeavam o dito seu filho Constantino por testamenteiro, para lhe dar cumprimento a este seu testamento, que querem que em todo o seu conteúdo se cumprisse como declaravam; e por este revogavam outro, manda ou codicilo que anterior a este aparecesse feito, porque só queriam que este valesse em Juízo e fora dele.\nE nesta forma disseram haviam seu testamento por bem feito e acabado, e pediam a todas as Justiças, tanto Seculares como Eclesiásticas, lhe dessem todo o seu inteiro valimento, digo cumprimento, como nele se contém e declara.\nCujo testamento de mão comum, depois de feito na forma que eles ambos testadores o ditaram, lho li, e por estar em tudo conforme o assinou o testador marido, marido, e pela testadora não escrever me pediu assinasse por ela, o que eu sobredito manuense fiz de rogo dos mesmos testadores, nesta Villa Real, era ut retro.\nDo testador Manoel Alves Pimenta, cruz. Eu que este fiz [?], escrevi, e de rogo da testadora e seu marido assinei, por eles assim mo pedirem e rogarem fizesse. Antonio Joze da Lapa.\nNão se continha mais no dito testamento, que aqui copiei fielmente. Santa Maria de Adoufe, três de maio de mil oitocentos e dezoito.\nO Abade Joze de Araujo e Souza",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "Só está aqui o fim do testamento: falta o princípio, com a data em que foi feito. Nesta página a testadora nunca é nomeada, só o marido. 3 de maio de 1818 é a data da cópia. A palavra a seguir a «Eu que este» está debaixo de um borrão. «Marido» está repetido na passagem de página.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/3d001553fea94873be038af561e5d7cc?isRepresentation=false&selectedFile=53546965&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1834,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    24,
+    25
+   ],
+   "pessoas": [
+    "Antonio Alves Pimenta",
+    "Maria Thereza",
+    "Anna Luiza Barreira",
+    "Domingos Gonçalves",
+    "Joanna Soutelinha",
+    "Manoel Alves do Cabo",
+    "João Dias"
+   ],
+   "resumo": "Antonio Alves Pimenta, do Couto, casou com Maria Thereza, do lugar do Cobelo (leitura duvidosa), freguesia de São Martinho de Villarinho da Samardã, a 23 de Janeiro de 1834. O registo dá os nomes dos pais de ambos.",
+   "texto": "Aos vinte e três dias do mês de Janeiro de mil oitocentos e trinta e quatro anos, nesta Igreja de Sancta Maria de Adoufe, Comarca de Villa Real, e eu, Joaquim Jozé da Silva e Costa, Abade desta freguesia, assisti ao Santo Sacramento do Matrimónio, que com todas as formas do Sagrado Concílio Tridentino e constituição deste nosso Arcebispado, e palavras do presente, e tiveram Bênçãos segundo o Ritual Romano, e ajuntaram Certidões do Estilo, e aí celebrou\nAntonio Alves Pimenta, filho legítimo de Antonio Alves Pimenta e Anna Luiza Barreira, do lugar do Couto, desta freguesia de Adoufe,\ncom Maria Thereza, filha legítima de Domingos Gonçalves e Joanna Soutelinha, do lugar do Cobelo [?], da freguesia de São Villarinho, digo, de São Martinho de Villarinho da Samardã.\nForam testemunhas Manoel Alves do Cabo, do lugar do Couto, desta freguesia, e João Dias, do lugar do Couto, desta freguesia de Adoufe. Para constar fiz este assento, era ut supra.\nO Tercenário e Abade, Joaquim Jozé da Silva e Costa\nManoel Alves do Cabo\nJoão + Dias",
+   "margem": "Couto. Antonio Alves Pimenta e Maria Thereza.",
+   "seguro": "alta",
+   "aviso": "O lugar da noiva lê-se «Cobelo», mas a primeira vogal é duvidosa.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/3d001553fea94873be038af561e5d7cc?isRepresentation=false&selectedFile=53546943&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1845,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    54
+   ],
+   "pessoas": [
+    "Joaquim Alves Pimenta da Fonte",
+    "Manoel da Fonte",
+    "Joanna Alves Pimenta",
+    "Maria dos Reis",
+    "Thereza dos Reis",
+    "Joaquim Fernandes"
+   ],
+   "resumo": "Joaquim Alves Pimenta da Fonte, do Couto, casou com Maria dos Reis a 3 de Dezembro de 1845. Ela era filha natural de Thereza dos Reis, solteira, de Campos, freguesia de São Pedro de Villar de Ferreiros. O registo diz ainda «actual residente no lugar do Couto».",
+   "texto": "Aos três dias do mês de Dezembro de mil e oitocentos e quarenta cinco anos, nesta Matriz Igreja de Sancta Maria de Adoufe, Comarca de Villa Real, e eu, Joaquim Joze da Silva e Costa, Abade desta freguesia, assisti ao Sacramento do Matrimónio, procedendo as três canónicas admoestações e certidões do Estilo, e feito tudo que determina o Sagrado Concílio Tridentino e constituições deste Arcebispado, e de livre vontade, mútuo e recíproco e consentimento, e proferindo as palavras de presente, sem contradição de pessoa alguma, aí celebrou\nJoaquim Alves Pimenta da Fonte, filho legítimo de Manoel da Fonte e de Joanna Alves Pimenta, do lugar do Couto, desta freguesia de Adoufe,\ncom Maria dos Reis, filha natural de Thereza dos Reis, solteira, do lugar de Campos, da freguesia de São Pedro de Villar de Ferreiros, e actual residente no lugar do Couto, desta freguesia.\nForam testemunhas Joze Dias, do lugar do Couto, e Joaquim Fernandes, da Quinta de Adoufe.\nPara constar fiz este assento, era ut supra.\nO Abade Joaquim Jozé da Silva e Costa\nDe Joze + Dias\nDe Joaquim + Fernandes",
+   "margem": "Couto. Joaquim Alves Pimenta, Maria dos Rei[...]",
+   "seguro": "alta",
+   "aviso": "Pela frase, não é certo se «solteira» e «actual residente no lugar do Couto» se dizem da mãe ou da noiva.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/3d001553fea94873be038af561e5d7cc?isRepresentation=false&selectedFile=53546996&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Borbela, 1625–1643",
+  "freguesia": "Borbela",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "casamento",
+  "anos": [
+   1625,
+   1643
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL05/002/031",
+  "docId": "4923b815b7f648c1a735730ff5a9ddde",
+  "url": "https://digitarq.arquivos.pt/fileViewer/4923b815b7f648c1a735730ff5a9ddde?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1627,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Antonio Fernandez",
+    "Maria Gaspar",
+    "Sebastião Gonçalves",
+    "Marinha Fernandez",
+    "João Gonçalves",
+    "Senhorinha Gaspar",
+    "Diogo Francisco",
+    "Francisco Martins",
+    "Manoel da Costa"
+   ],
+   "resumo": "Antonio Fernandez, do Souto, casou com Maria Gaspar, do Eido, em Borbela, a 27 de janeiro de 1627.",
+   "texto": "Aos vinte e sete de janeiro e ano de mil e seiscentos e vinte e sete:\nAntonio Fernandez, filho de Sebastião Gonçalves e de sua mulher Marinha Fernandez, moradores no Souto, recebeu\na Maria Gaspar (e ela a ele), filha de João Gonçalves e de sua mulher Senhorinha Gaspar, e moradores no Eido;\nestando eu presente, e testemunhas Diogo Francisco, e Belchior Antonio, e Francisco Martins, todos deste lugar de Borbella. E tomaram as bênçãos, e foram denunciados na forma do sagrado Concílio Tridentino, sessão 24, cap. 1.º de reformatione, e não houve impedimento.\nEm testemunho do qual eu, Manoel da Costa, Reitor desta igreja de Borbella, fiz este termo e assinei conforme ao mesmo Concílio Tridentino. Hoje, vinte e sete de janeiro, ano do nascimento de nosso Senhor Jesus Cristo de mil e seiscentos e vinte e sete anos.\nManoel da Costa",
+   "margem": "Antonio Fernandes",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/4923b815b7f648c1a735730ff5a9ddde?isRepresentation=false&selectedFile=53556745&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1630,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    8
+   ],
+   "pessoas": [
+    "Diogo Gaspar",
+    "Domingos Dias",
+    "Catharina Joam",
+    "Maria Guonçalves"
+   ],
+   "resumo": "Casamento de Diogo Gaspar, da Cruz, com Dominguas Dias, da Timpeira, em Borbela, a 20 de outubro de 1630. O pai do noivo já tinha morrido.",
+   "texto": "Aos vinte dias do mês de outubro e ano de mil e seiscentos e trinta anos:\nDiogo Gaspar, filho de Diogo Gaspar, já defunto, e de sua mulher Maria Guonçalves, moradores na Crus, deste lugar de Borbella,\ne Dominguas Dias, filha de Domingos Dias e de sua mulher Catharina Joam, moradores no lugar da Timpeira [continua noutra página]",
+   "margem": "Diogo Gaspar",
+   "seguro": "alta",
+   "aviso": "Falta o fim do assento (testemunhas, fórmula e assinatura), que está na página seguinte e não vem na imagem. O nome do lugar da noiva está abreviado («Timp.ra»).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/4923b815b7f648c1a735730ff5a9ddde?isRepresentation=false&selectedFile=53556741&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1635,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    20
+   ],
+   "pessoas": [
+    "Symão Pimenta",
+    "Domingos Fernandes",
+    "Britis Pimenta",
+    "Anna Francisca",
+    "Pedro Annes",
+    "Isabel Francisca",
+    "Diogo João",
+    "Francisco Alvarez",
+    "Francisco Fernandes",
+    "Manoel da Costa Aranha"
+   ],
+   "resumo": "Symão Pimenta, do Paço, casou com Anna Francisca, dos Quartos, em Borbela, a 14 de outubro de 1635. A mãe do noivo e o pai da noiva já tinham morrido. A noiva não sabia assinar e uma testemunha assinou por ela.",
+   "texto": "Aos quatorze dias do mês de outubro e ano de mil e seiscentos e trinta e cinco anos:\nSymão Pimenta, filho de Domingos Fernandes e de sua mulher Britis Pimenta, já defunta, e moradores no Paço,\ne Anna Francisca, filha de Pedro Annes, já defunto, e de sua mulher Isabel Francisca, moradores nos Quartos, desta freguesia de Santa Maria de Borbella, comarca de Villa Real e Arcebispado de Braga,\ncontrataram e celebraram o divino sacramento do Matrimónio por palavras de presente, estando eu, Manoel da Costa Aranha, Abade desta dita freguesia, presente, e testemunhas Diogo João, e Francisco Alvarez, e Francisco Fernandes, todos deste lugar e freguesia de Borbella.\nE foram denunciados na forma do sagrado Concílio Tridentino, sessão 24, cap. 1.º de reformatione Matrimonii, e não houve impedimento, e têm as bênçãos nupciais.\nEm testemunho do qual fiz este termo, que o contraente, testemunhas, eu assinámos; e pela contraente ser mulher e não saber assinar, rogou a Diogo João, uma das testemunhas, que por ela assinasse. Fiz e assinei. Hoje ut supra.\nManoel da Costa Aranha. Francisco Fernandes. Francisco Alvarez [?]. De Sim[...] [...]menta, contra[...]. Diogus [...]",
+   "margem": "Simão Pimenta",
+   "seguro": "média",
+   "aviso": "O fundo da folha está rasgado: a assinatura do noivo só se lê em parte, a de Francisco Alvarez é duvidosa e o apelido da última assinatura fica cortado na dobra.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/4923b815b7f648c1a735730ff5a9ddde?isRepresentation=false&selectedFile=53556753&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

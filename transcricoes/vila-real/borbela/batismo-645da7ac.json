@@ -1,0 +1,104 @@
+{
+ "livro": {
+  "titulo": "Batismos de Borbela, 1834–1853",
+  "freguesia": "Borbela",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "batismo",
+  "anos": [
+   1834,
+   1853
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL05/001/007",
+  "docId": "645da7ac65694521ae833ee40a532a9d",
+  "url": "https://digitarq.arquivos.pt/fileViewer/645da7ac65694521ae833ee40a532a9d?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1843,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    48
+   ],
+   "pessoas": [
+    "Victorino",
+    "Manoel Baptista",
+    "Maria Thereza Pereira",
+    "Anna Gomes",
+    "Francisco Joze de Azevedo",
+    "Anna Pereira",
+    "Maria Gomes",
+    "Joze Manoel Lopes Pinto"
+   ],
+   "resumo": "Victorino, filho de Manoel Baptista e de Maria Thereza Pereira, de Ferreiros, foi batizado a 6 de Novembro de 1843. A avó paterna, Anna Gomes, era de Vilarinho da Samardaam.",
+   "texto": "Victorino, filho legítimo de Manoel Baptista e de Maria Thereza Pereira, do lugar de Ferreiros, desta freguesia de Borbella;\nneto paterno de Anna Gomes, do lugar de Vilarinho da Samardaam, e materno de Francisco Joze de Azevedo e Anna Pereira;\naos vinte e quatro de Outubro de mil oitocentos e quarenta e três; e eu, Joze Manoel Lopes Pinto, Abade desta Igreja, nela o batizei solenemente e pus os santos óleos aos seis de Novembro do dito ano.\nForam padrinhos Victorino [?] Gomes Machado e a mãe deste, Maria Gomes, do dito Vilarinho.\nE para constar fiz este termo, que assinei. Borbella, era ut supra.\nO Abade Joze Manoel Lopes Pinto",
+   "margem": "Ferreiros.",
+   "seguro": "média",
+   "aviso": "O texto não escreve «nasceu»: a data de 24 de Outubro aparece solta, antes da do batismo. O nome próprio do padrinho está emendado e é duvidoso.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/645da7ac65694521ae833ee40a532a9d?isRepresentation=false&selectedFile=53557127&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1847,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    63,
+    64
+   ],
+   "pessoas": [
+    "Joze Joaquim",
+    "Antonio Mourão",
+    "Maria Engracia",
+    "Antonio Joze Mourão",
+    "Luiz Fernandes do Cabo",
+    "Maria Thereza",
+    "Joze",
+    "Antonio Fernandes Salgueiro",
+    "Joze Manoel Lopes Pinto"
+   ],
+   "resumo": "Joze Joaquim nasceu na Relva a 19 de Maio de 1847 e foi batizado cinco dias depois. O padrinho foi o tio paterno Joze.",
+   "texto": "Joze Joaquim, filho legítimo de Antonio Mourão e de Maria Engracia, do lugar da Relva, desta freguesia de Borbella;\nneto paterno de Antonio Joze Mourão e Luiza Gonçalves, do dito lugar da Relva, e materno de Luiz Fernandes do Cabo e de Maria Thereza, do lugar de Paredes, freguesia de Adoufe.\nNasceu aos dezanove de Maio de mil oitocentos quarenta e sete, e eu, Joze Manoel Lopes Pinto, Abade desta Igreja, o batizei solenemente, com imposição dos santos óleos, aos vinte e quatro do dito mês e ano.\nForam padrinhos Joze, tio paterno, e Maria Engracia, filha de Antonio Fernandes Salgueiro, do dito lugar da Relva.\nE para constar fiz este termo, que assinei. Borbella, era ut supra.\nO Abade Joze Manoel Lopes Pinto",
+   "margem": "Relva.",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/645da7ac65694521ae833ee40a532a9d?isRepresentation=false&selectedFile=53557135&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1848,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    70
+   ],
+   "pessoas": [
+    "Manoel Baptista",
+    "Maria Pereira",
+    "Anna Precina",
+    "João de Carvalho",
+    "Francisco Joze de Azevedo",
+    "Anna Pereira",
+    "João",
+    "Emilia",
+    "Francisco Joze Moreira",
+    "Joze Manoel Lopes Pinto"
+   ],
+   "resumo": "Anna Precina [?] nasceu em Ferreiros a 12 de Julho de 1848, filha de Manoel Baptista e de Maria Pereira, e foi batizada a 17. Os padrinhos foram dois irmãos, João e Emilia.",
+   "texto": "Anna Precina [?], filha legítima de Manoel Baptista e de Maria Pereira, do lugar de Ferreiros, desta freguesia de Borbella;\nneta paterna de João Gonçalves, digo, de João de Carvalho, e Anna Gonçalves, da Samardaam, freguesia de Villarinho, e materna de Francisco Joze de Azevedo e Anna Pereira, do dito lugar de Ferreiros.\nNasceu aos doze de Julho de mil oitocentos quarenta e oito, e o Reverendo Francisco Joze Moreira, Coadjutor desta Igreja, a batizou solenemente na pia da mesma, com imposição dos santos óleos, aos dezassete do dito mês e ano.\nForam seus padrinhos João e Emilia, irmãos do batizado.\nE para constar fiz este termo, que com o dito ministro assinei. Borbella, era ut supra.\nO Abade Joze Manoel Lopes Pinto",
+   "margem": "Ferreiros.",
+   "seguro": "média",
+   "aviso": "O segundo nome da criança é duvidoso: parece «Precina», talvez «Pereira» mal escrito. O padre escreveu primeiro «João Gonçalves» para o avô paterno e corrigiu para João de Carvalho. Escreveu também «do batizado», embora seja menina.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/645da7ac65694521ae833ee40a532a9d?isRepresentation=false&selectedFile=53557140&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "livro": {
+  "titulo": "Batismos de Santa Comba da Vilariça, 1872",
+  "freguesia": "Santa Comba da Vilariça",
+  "concelho": "Vila Flor",
+  "distrito": "Bragança",
+  "tipo": "batismo",
+  "anos": [
+   1872,
+   1872
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/VFL12/001/00013",
+  "docId": "6c673e25e27842d381cb9d6a4fa96c2b",
+  "url": "https://digitarq.arquivos.pt/fileViewer/6c673e25e27842d381cb9d6a4fa96c2b?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1872,
+   "tipo": "batismo",
+   "numero": "19",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "Antonio Augusto",
+    "Caetana Antonia de Almendra",
+    "Maria da Conceição",
+    "Manoel Almendra",
+    "Maria Joze",
+    "Antonio Joaquim de Almendra",
+    "Maria das Dores",
+    "Bartolomeu da Costa",
+    "Aniceto Joze Alves de Carvalho",
+    "Manoel Maria Teixeira"
+   ],
+   "resumo": "Antonio Augusto nasceu a 3 de setembro de 1851 e foi batizado no dia 11, mas o registo só foi escrito em 1872, por ordem do vigário geral, dada em Moncorvo a 13 de julho desse ano.",
+   "texto": "Em virtude da ordem do muito reverendo vigário geral da comarca, que é a seguinte:\nO reverendo Thomaz Ignacio de Meirelles Guerra, vigário geral desta comarca, etc. Por esta por mim assinada, e por estar provado o batismo de Antonio Augusto, filho legítimo de Manoel de Morais Vaz e Caetana Antonia de Almendra, neto paterno de Joze Vicente e Maria da Conceição, e materno de Manoel Almendra e Maria Joze, da dita freguesia; nasceu dia três de setembro de mil oitocentos cinquenta e um, e foi solenemente batizado na igreja matriz dia onze do dito mês e ano, pelo reverendo Padre Bartolomeu da Costa, com licença do reverendo pároco, e foram seus padrinhos Antonio Joaquim de Almendra e Maria das Dores.\nPelo que ordeno ao reverendo pároco no livro competente da igreja, e faça o dito termo. Moncorvo, treze de julho de mil oitocentos setenta e dois. Eu, Aniceto Joze Alves de Carvalho, o fiz. Meirelles Guerra. Valha sem selo ex causa. Carvalho.\nE para constar lavrei em duplicado este presente termo, que assino. Era ut supra.\nO vigário Manoel Maria Teixeira",
+   "margem": "N.º 19\nAntonio Augusto\nnascido em 1851",
+   "seguro": "alta",
+   "aviso": "O registo não diz o dia em que o vigário o escreveu, só o da ordem. «Da dita freguesia» aparece sem que a freguesia seja nomeada.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/6c673e25e27842d381cb9d6a4fa96c2b?isRepresentation=false&selectedFile=38326915&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

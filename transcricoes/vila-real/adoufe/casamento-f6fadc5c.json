@@ -1,0 +1,47 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Adoufe, 1896–1907",
+  "freguesia": "Adoufe",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "casamento",
+  "anos": [
+   1896,
+   1907
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL02/002/023A",
+  "docId": "f6fadc5cbee14519a428045cd52675f3",
+  "url": "https://digitarq.arquivos.pt/fileViewer/f6fadc5cbee14519a428045cd52675f3?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1905,
+   "tipo": "casamento",
+   "numero": "4",
+   "imagens": [
+    59,
+    60
+   ],
+   "pessoas": [
+    "José Joaquim Conde",
+    "Antonio Gonçalves Conde",
+    "Maria Alves Novaes",
+    "Maria Emilia Pimenta",
+    "Manoel Pimenta",
+    "Maria da Fonte",
+    "David da Costa",
+    "Manoel Joaquim Ribeiro da Costa"
+   ],
+   "resumo": "José Joaquim Conde, de 20 anos, de Minhava, casou com Maria Emilia Pimenta, de 22 anos, do Couto, a 13 de Maio de 1905. Eram ambos jornaleiros. A margem diz que Maria Emília morreu em Borbelinha a 26 de Junho de 1965.",
+   "texto": "Aos treze dias do mês de Maio do ano de mil novecentos e cinco, nesta paroquial igreja de Santa Maria de Adoufe, concelho de Villa Real, Arquidiocese de Braga, perante mim, Manoel Joaquim Ribeiro da Costa, pároco desta freguesia, e das testemunhas abaixo nomeadas, compareceram os nubentes\nJosé Joaquim Conde e Maria Emilia Pimenta, solteiros, jornaleiros, ele filho legítimo de Antonio Gonçalves Conde e de Maria Alves Novaes, de vinte anos de idade, do lugar de Minhava, desta freguesia,\nela filha legítima de Manoel Pimenta e de Maria da Fonte, de vinte e dois anos de idade, do lugar do Couto, desta freguesia,\ncom os papéis do estilo correntes, sem impedimento algum canónico ou civil para o casamento, pois ao acto compareceu o pai do nubente e prestou o devido consentimento verbal para este casamento, os quais nubentes se receberam por marido e mulher por palavras de presente e os uni em matrimónio, procedendo em todo este acto conforme o rito da Santa Igreja Católica Apostólica Romana.\nSendo testemunhas presentes Antonio da Costa, casado, e David da Costa, solteiro, da quinta de Adoufe, os quais todos sei serem os próprios.\nPara constar mandei lavrar em duplicado este assento, que, depois de lido e conferido perante os cônjuges e testemunhas, o assino só com as testemunhas, por os outros não saberem. Era ut supra.\nAntonio da Costa\nDavid da Costa\nO Pároco, Manuel Joaquim Ribeiro da Costa",
+   "margem": "N.º 4. Minhava e Couto. José Joaquim Conde e Maria Emilia Pimenta.\n[Averbamento:] 1. Dissolvido por óbito do cônjuge Maria Emília Pimenta, ocorrido em Borbelinha, freguesia de Adoufe, deste concelho, no dia 26. Assento n.º 1324 [?], de hoje. Em vinte e seis de Junho de mil novecentos sessenta e cinco. [assinatura ilegível]\nAverbado sob o n.º 2 ao nascimento 27 de 1885.",
+   "seguro": "alta",
+   "aviso": "No averbamento da margem, o primeiro algarismo do número do assento de óbito está encostado à borda e é duvidoso; a assinatura do funcionário não se lê.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f6fadc5cbee14519a428045cd52675f3?isRepresentation=false&selectedFile=53547676&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Sambade, 1838–1861",
+  "freguesia": "Sambade",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "casamento",
+  "anos": [
+   1838,
+   1861
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE11/002/00001",
+  "docId": "c0003ca2c49c4aecaef5706a2c11b6ea",
+  "url": "https://digitarq.arquivos.pt/fileViewer/c0003ca2c49c4aecaef5706a2c11b6ea?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1838,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    3
+   ],
+   "pessoas": [
+    "Gabriel José",
+    "Antonia Maria",
+    "Engracia Maria",
+    "Joaquim Gonçalves",
+    "Angelina da Conceição",
+    "Francisco Dinis Lamas",
+    "Antonio José"
+   ],
+   "resumo": "Gabriel José e Antonia Maria, ambos da Quinta de Vila Nova, casaram em Sambade a 22 de setembro de 1838. Ele era filho natural de Engracia Maria, solteira.",
+   "texto": "Em dia vinte dois de setembro de mil oitocentos e trinta e oito, nesta paroquial igreja de Santa Maria de Sambade, depois de corridos os banhos em três dias festivos e sucessivos à missa conventual que disse a meus fregueses, na forma que ordena o Sagrado Concílio de Trento e Constituições deste arcebispado, se receberam por marido e mulher com palavras de presente\nGabriel José e Antonia Maria, ambos da Quinta de Vila Nova, anexa desta freguesia; esta filha legítima de Joaquim Gonçalves e Angelina da Conceição, e aquele filho natural de Engracia Maria, solteira;\nassistindo eu, o reitor abaixo assinado, ao sobredito sacramento do matrimónio, por não haver impedimento algum canónico que o impedisse, e receberam as bênçãos nupciais.\nE foram testemunhas deste sacramento Francisco Dinis Lamas e Francisco José dos Santos, ambos desta freguesia de Sambade. E para que conste fiz este termo no mesmo dia e era.\nO reitor Antonio José [...]",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "Os dois últimos apelidos da assinatura do reitor estão abreviados e não se leem. O fundo da folha está rasgado e apanhou letras de «canónico que».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c0003ca2c49c4aecaef5706a2c11b6ea?isRepresentation=false&selectedFile=37857020&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Borbela, 1606–1625",
+  "freguesia": "Borbela",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "casamento",
+  "anos": [
+   1606,
+   1625
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL05/002/030",
+  "docId": "c1d37cedf92541c79b08ef3a7b9181e4",
+  "url": "https://digitarq.arquivos.pt/fileViewer/c1d37cedf92541c79b08ef3a7b9181e4?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1607,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    2
+   ],
+   "pessoas": [
+    "Joam Gonçalves",
+    "Senhorinha Gaspar",
+    "Pedro Gaspar",
+    "Ines Martins",
+    "Pedro Martins"
+   ],
+   "resumo": "Joam Gonçalves, do Eido, casou com Senhorinha Gaspar a 5 de junho de 1607. Os pais da noiva, Pedro Gaspar e Ines Martins, já tinham morrido.",
+   "texto": "Aos cinco dias de junho de 607 anos recebi:\na Joam Gonçalves, do Eido,\ncom Senhorinha Gaspar, filha de Pedro Gaspar e de sua mulher Ines Martins, já defuntos, todos de Borbella.\nTestemunhas Pedro Martins e Diogo [?] Dias, do dito lugar.\nCoelho",
+   "margem": "João Gonçalves [muito apagado, por cima da primeira linha]",
+   "seguro": "média",
+   "aviso": "O registo não diz quem eram os pais do noivo. O nome próprio da segunda testemunha é a abreviatura «d.º», que pode ser Diogo ou Domingos. O apelido Gaspar está abreviado «gar».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c1d37cedf92541c79b08ef3a7b9181e4?isRepresentation=false&selectedFile=53556067&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1623,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    10
+   ],
+   "pessoas": [
+    "Sebastião Vaz",
+    "Maria Lourença",
+    "Diogo Vaz",
+    "Joanna Fernandes",
+    "Antonio Lourenço",
+    "Catharina Pires",
+    "Francisco Ferreira",
+    "Manoel da Costa"
+   ],
+   "resumo": "Sebastião Vaz, de Borbelinha, filho de Diogo Vaz e de Joanna Fernandes, casou em Borbela com Maria Lourença, da Lagea, no mesmo dia do assento anterior: 17 de setembro de 1623. Os pais da noiva já tinham morrido.",
+   "texto": "E no mesmo dia, mês e ano recebeu Sebastião Vaz a Maria Lourença, digo, filho do dito Diogo Vaz e de sua mulher Joanna Fernandes, já defunta [?], moradores no lugar de Borbelinha, freguesia de Adoufe,\na Maria Lourença, filha de Antonio Lourenço e de sua mulher Catharina Pires, já defuntos, e moradores no lugar da Lagea, desta freguesia;\nestando eu presente, e testemunhas Belchior Antonio, e Francisco Ferreira, e Diogo [?] Gaspar, todos deste lugar e freguesia de Santa Maria de Borbella.\nE foram denunciados na forma sobredita, e por verdade fiz e assinei. Hoje ut supra.\nManoel da Costa",
+   "margem": "[Sebas]tião [?] Vaz [muito apagado]",
+   "seguro": "média",
+   "aviso": "A data vem do assento anterior, na mesma imagem («dezasete dias do mês de Setembro e ano de mil e seiscentos e vinte e três»), a que este se refere com «no mesmo dia, mês e ano». O fim da palavra «defunta», sobre a mãe do noivo, está borrado. O nome próprio da terceira testemunha está emendado.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c1d37cedf92541c79b08ef3a7b9181e4?isRepresentation=false&selectedFile=53556059&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

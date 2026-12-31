@@ -1,0 +1,67 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Castro Vicente, 1662–1692",
+  "freguesia": "Castro Vicente",
+  "concelho": "Mogadouro",
+  "distrito": "Bragança",
+  "tipo": "casamento",
+  "anos": [
+   1662,
+   1692
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/MGD08/002/0003M",
+  "docId": "73349ee36ef343058818350277c4c5f6",
+  "url": "https://digitarq.arquivos.pt/fileViewer/73349ee36ef343058818350277c4c5f6?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1662,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    3
+   ],
+   "pessoas": [
+    "Jose Pires",
+    "Maria Fernandes",
+    "Balthesar Fernandes",
+    "Antonio Alveres"
+   ],
+   "resumo": "José Pires casou em junho, talvez a 14, em Castro Vicente com Maria Fernandes, filha de Balthesar Fernandes. Receberam também as bênçãos.",
+   "texto": "Aos catorze [?] dias do mês de junho da era acima recebeu em face de igreja, o reverendo Padre Antonio Alveres, cura desta vila, a Jose Pires e Maria Fernandes, filha de Balthesar Fernandes, com todas as solenidades em face de igreja para o tal sacramento. Foram testemunhas Enasio Pinto e André da Costa, todos desta vila de Crasto Vicente; levaram as bênçãos. E por verdade assinei, hoje, mês, era ut supra.\nAntonio Alveres",
+   "margem": "Vila\nJosé Pires",
+   "seguro": "média",
+   "aviso": "O dia foi emendado: catorze é a leitura provável. O ano não está escrito neste registo, que diz só «era acima»; o registo seguinte, na mesma página, é de 4 de junho de 1662. Não são ditos os pais do noivo nem a mãe da noiva.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/73349ee36ef343058818350277c4c5f6?isRepresentation=false&selectedFile=38235550&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1681,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    20
+   ],
+   "pessoas": [
+    "João Pires",
+    "Maria Martins",
+    "Maria Fernandes",
+    "Francisco Pinto",
+    "Josephe Pires",
+    "Alixandre de Aragão"
+   ],
+   "resumo": "João Pires, de Castro Vicente, casou a 26 de dezembro de 1681 com Maria Martins, da Parada, diante de grande parte do povo.",
+   "texto": "Aos vinte seis dias do mês de dezembro da era de mil e seiscentos e oitenta e um anos, em minha presença, à estação da missa, se receberam por marido e mulher João Pires, solteiro, filho de Josephe Pires e de sua mulher Maria Fernandes, moradores nesta vila de Crasto Vicente, e Maria Martins, moça solteira, filha de Francisco Pinto e de sua mulher Maria Martins, moradores no lugar da Parada;\nfeitas as denunciações na forma do Sagrado Concílio Tridentino e Constituições deste arcebispado, legitimamente, sem impedimento algum; de que foram testemunhas, que presentes estavam, Jacinto [?] de Meirelles e Alixandre de Aragão e André da Costa de Lobão, e a maior parte do povo, e eu, o Padre Manoel Pinto de Moraes, que lhe assisti como pároco, e por ser na verdade fiz este termo, que assinei, em Crasto Vicente, era, mês ut supra.\nO Padre Manoel Pinto de Moraes",
+   "margem": "Vila\nJoão Pires e Maria Martins",
+   "seguro": "alta",
+   "aviso": "O primeiro nome da testemunha de Meirelles (Jacinto) é de leitura provável.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/73349ee36ef343058818350277c4c5f6?isRepresentation=false&selectedFile=38235567&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "livro": {
+  "titulo": "Batismos de Adoufe, 1753–1774",
+  "freguesia": "Adoufe",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "batismo",
+  "anos": [
+   1753,
+   1774
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL02/001/003",
+  "docId": "ccdf889fe4834a8e9e074adb8c8d89b9",
+  "url": "https://digitarq.arquivos.pt/fileViewer/ccdf889fe4834a8e9e074adb8c8d89b9?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1766,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    94
+   ],
+   "pessoas": [
+    "Jozefa",
+    "Domingos Fernandes",
+    "Roza Alves",
+    "Domingos Francisco",
+    "Domingas Fernandes",
+    "Duarte Teyxeyra de Macedo",
+    "Anna",
+    "Luiza Barreyra",
+    "Joam Fernandes do Santo",
+    "Anna Barreyra",
+    "Antonio Alves de Meyrelles"
+   ],
+   "resumo": "Josefa, filha de Domingos Fernandes e de Rosa Alves, do Couto, nasceu a 29 de Junho de 1766 e foi batizada a 3 de Julho. Era neta paterna de Domingos Francisco e de Domingas Fernandes, e materna de Duarte Teixeira de Macedo, solteiro, do Assento de Adoufe, e de Anna, solteira, filha de Luiza Barreira. Padrinhos: João Fernandes do Santo, de Escariz, e Anna Barreira, solteira, filha de Domingos Jorge, do Couto.",
+   "texto": "Jozefa, filha legítima de Joseph, digo, de Domingos Fernandes e de Roza Alves, do lugar do Couto, desta freguesia de Santa Maria de Adoufe,\nNeta pela parte paterna de Domingos, do lugar de Comhedo, e de sua mulher Domingas Fernandes, do lugar de Escaris, digo, neta pela parte paterna de Domingos Francisco, do lugar do Couto, e de sua mulher Domingas Fernandes, do lugar de Escaris,\ne pela materna neta de Duarte Teyxeyra de Macedo, solteiro, deste Assento de Adoufe, e de Anna, solteira, filha de Luiza Barreyra, do lugar do Couto, todos desta freguesia,\nnasceu em os vinte e nove dias do mês de Junho de mil setecentos sessenta e seis anos, e eu, o padre Antonio Alves de Meyrelles, cura desta Igreja, a baptizei solenemente e pus os santos óleos em três dias do mês de Julho do dito ano.\nForam padrinhos Joam Fernandes do Santo, de Escaris, e Anna Barreyra, solteira, filha de Domingos Jorge, do lugar do Couto, todos desta freguesia. Fiz e assinei, era ut supra.\nDe Joam Fernandes [sinal: cruz] do Santo\nO Padre Antonio Alves de Meyrelles",
+   "margem": "Couto.",
+   "seguro": "alta",
+   "aviso": "O padre enganou-se e emendou, com «digo», o nome do pai e a indicação do avô paterno. O fim do assento está no alto da página direita, onde o apelido «Barreyra» vem repetido.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ccdf889fe4834a8e9e074adb8c8d89b9?isRepresentation=false&selectedFile=53548639&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1770,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    115
+   ],
+   "pessoas": [
+    "Anna Luiza",
+    "Domingos Fernandes",
+    "Roza Alves",
+    "Domingos Francisco",
+    "Domingas Fernandes",
+    "Duarte Teyxeyra de Macedo",
+    "Anna",
+    "Domingos Jorge",
+    "Antonio Teyxeyra de Macedo",
+    "Antonio Alves de Meyrelles"
+   ],
+   "resumo": "Anna Luiza, filha de Domingos Fernandes e de Rosa Alves, nasceu a 3 de Julho de 1770 e foi batizada a 8. Era neta, por via natural, de Duarte Teixeira de Macedo e de Anna, solteira, filha de Domingos Jorge. Padrinhos: António Teixeira de Macedo e Anna Luiza, solteira, filha de João Alves Rabello.",
+   "texto": "Anna Luiza, filha Legítima de Domingos Fernandes e de Roza Alves, do Lugar do Couto, desta freguesia de Santa Maria de Adoufe,\nNeta pela parte paterna de Domingos Francisco e de sua mulher Domingas Fernandes, e pela materna, naturalmente, de Duarte Teyxeyra de Macedo e de Anna, solteira, filha de Domingos Jorge, todos desta freguesia,\nNasceu em os três dias do mês de Julho de mil e setecentos e setenta anos, e eu, o padre Antonio Alves de Meyrelles, digo, de Meyrelles, cura desta Igreja, a baptizei solenemente e pus os santos óleos em os oito dias do dito mês.\nForam padrinhos Antonio Teyxeyra de Macedo e Anna Luiza, solteira, filha de Joam Alves Rabello, todos desta freguesia. Fiz e assinei, era ut supra.\nO Padre Antonio Alves de Meyrelles\nAntonio Teixeira",
+   "margem": "Couto.",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ccdf889fe4834a8e9e074adb8c8d89b9?isRepresentation=false&selectedFile=53548666&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

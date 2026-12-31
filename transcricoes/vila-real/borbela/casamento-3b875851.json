@@ -1,0 +1,75 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Borbela, 1774–1807",
+  "freguesia": "Borbela",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "casamento",
+  "anos": [
+   1774,
+   1807
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL05/002/016",
+  "docId": "3b8758515d454fb8b35702fe5b60c625",
+  "url": "https://digitarq.arquivos.pt/fileViewer/3b8758515d454fb8b35702fe5b60c625?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1778,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    8
+   ],
+   "pessoas": [
+    "Gonçallo Gonçalves",
+    "Maria Joze",
+    "João Gonçalves",
+    "Luiza Fernandes",
+    "Salvador Fernandes",
+    "Anna Alves",
+    "Joze Bernardino de Souza",
+    "Vicente Joze Ribeiro"
+   ],
+   "resumo": "Gonçallo Gonçalves, do Ribeiro, casou com Maria Joze, da Fonte, em Borbela, a 21 de Junho de 1778. O registo dá os nomes dos pais de ambos.",
+   "texto": "Aos vinte e um dias do mês de Junho de mil setecentos setenta e oito anos, nesta Igreja de Borbela, dadas as três canónicas admoestações na forma do Sagrado Concílio Tridentino, Constituições deste Arcebispado, e não resultar impedimento algum, assisti ao Sacramento do Matrimónio que entre si solenemente celebraram\nGonçallo Gonçalves, do Ribeiro, filho legítimo de João Gonçalves e sua mulher Luiza Fernandes, do Ribeiro,\ncom Maria Joze, filha de Salvador Fernandes e sua mulher Anna Alves, da Fonte, todos deste lugar e freguesia de Borbela,\nao que foram testemunhas presentes Vicente Joze Ribeiro, do Ribeiro, Francisco Gonçalves, da Cruz, e Antonio Gonçalves, do Outeiro, todos desta freguesia, que comigo assinaram. Borbela, era ut supra.\nJoze Bernardino de Souza\nVicente Joze Ribeiro\nAntonio Alves Fernandes\nDe Francisco + Gonçalves",
+   "margem": "Ribeiro e Fonte. Gonçalo Gonçalves e Maria Joze.",
+   "seguro": "alta",
+   "aviso": "O texto chama à terceira testemunha Antonio Gonçalves, do Outeiro, mas a assinatura que lá está diz «Antonio Alves Fernandes».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/3b8758515d454fb8b35702fe5b60c625?isRepresentation=false&selectedFile=53555964&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1801,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    55
+   ],
+   "pessoas": [
+    "Joze Gonçalves",
+    "Mariana Ferreira",
+    "Gonçallo Gonçalves",
+    "Maria Joze",
+    "Joze Ferreira",
+    "Anna Maria",
+    "Bernardo Antonio Teixeira Alves de Macedo",
+    "Padre Alixandre Manoel de Carvalho",
+    "Padre Agostinho Joze Fernandes",
+    "Joze Carvalho Campos"
+   ],
+   "resumo": "Joze Gonçalves, do Ribeiro, em Borbela, casou com Mariana Ferreira, da Cruz das Almas, em Vila Real, a 31 de Maio de 1801. A mãe do noivo e o pai da noiva já tinham morrido.",
+   "texto": "Aos trinta e um dia do mês de Maio de mil oitocentos e um anos, nesta Igreja de Santa Maria de Borbela, dadas as três canónicas admoestações na forma do Sagrado Concílio Tridentino e Constituição deste Arcebispado, e não haver resultado impedimento algum, e preceder licença do Muito Reverendo Senhor Doutor Desembargador Vigário Geral desta Comarca, eu, Bernardo Antonio Teixeira Alves de Macedo, Abade desta Igreja, assisti ao Sacramento do Matrimónio que entre si solenemente celebraram, com bênçãos, nesta minha Igreja,\nJoze Gonçalves, filho legítimo de Gonçallo Gonçalves e Maria Joze, já defunta, do Ribeiro, deste lugar e freguesia de Borbela,\ncom Mariana Ferreira, filha legítima de Joze Ferreira, já defunto, e de Anna Maria, da Cruz das Almas, freguesia de São Pedro de Vila Real,\nao que foram testemunhas presentes o Padre Alixandre Manoel de Carvalho, e o Padre Agostinho Joze Fernandes, e Joze Carvalho Campos, todos deste lugar e freguesia, que comigo assinaram. Borbela, era ut supra.\nBernardo Antonio Teixeira Alves de Macedo, Abade\nO Padre Alexandre Manoel de Carvalho\nO Padre Agostinho Joze Fernandes\nJozé de Carvalho Campos",
+   "margem": "Ribeiro e Cruz das Almas.",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/3b8758515d454fb8b35702fe5b60c625?isRepresentation=false&selectedFile=53555989&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

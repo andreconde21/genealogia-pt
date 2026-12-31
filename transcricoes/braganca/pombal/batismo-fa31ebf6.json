@@ -1,0 +1,103 @@
+{
+ "livro": {
+  "titulo": "Batismos de Pombal, 1830–1911",
+  "freguesia": "Pombal",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "batismo",
+  "anos": [
+   1830,
+   1911
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE09/001/00031",
+  "docId": "fa31ebf6153e49399879cbf70fe7202c",
+  "url": "https://digitarq.arquivos.pt/fileViewer/fa31ebf6153e49399879cbf70fe7202c?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1896,
+   "tipo": "batismo",
+   "numero": "13",
+   "imagens": [
+    344
+   ],
+   "pessoas": [
+    "Manuel Antonio",
+    "Leia d'Assumpção Pires",
+    "Antonio Pires",
+    "Maria Rachel",
+    "Manuel Narciso",
+    "Francisca Benedicta"
+   ],
+   "resumo": "Manuel Antonio nasceu no Pombal a 14 de Abril de 1896, filho de Leia d'Assumpção Pires, jornaleira; o pai não é nomeado. Foi batizado a 27 de Dezembro, com licença do arcipreste. A nota à margem diz que morreu no Pombal em Junho de 1947.",
+   "texto": "Aos vinte e sete dias do mês de Dezembro de mil oitocentos noventa e seis, nesta igreja paroquial de Santa Marinha do Pombal, concelho de Villa Flor, diocese de Bragança, batizei solenemente, com licença do Reverendo Arcipreste, um indivíduo do sexo masculino, a quem dei o nome de Manuel Antonio, que nasceu nesta freguesia às dez horas da manhã do dia quatorze de Abril do dito ano, filho natural de Leia d'Assumpção Pires, jornaleira, natural e moradora nesta freguesia;\nneto materno de Antonio Pires e Maria Rachel, jornaleiros, do Pombal.\nForam seus padrinhos Manuel Narciso e sua mulher Francisca Benedicta, proprietários, de Villarelhos, os quais sei serem os próprios.\nE para constar mandei lavrar em duplicado este assento, que, depois de lido e conferido perante os padrinhos, o não as[...] [continua noutra página]",
+   "margem": "N.º 13. Manuel Antonio.\nFaleceu hoje na freguesia de Pombal, deste concelho. Registo de óbito n.º 88 do ano corrente. Emolumentos 1$50. Alfândega da Fé, 2[?] de Junho de 1947. O Conservador [assinatura]",
+   "seguro": "média",
+   "aviso": "O dia da morte está emendado e não se lê com segurança (vinte e tal de Junho de 1947). O fim do assento, com a assinatura do pároco, está noutra página, que não faz parte das imagens.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/fa31ebf6153e49399879cbf70fe7202c?isRepresentation=false&selectedFile=37853517&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1903,
+   "tipo": "batismo",
+   "numero": "9",
+   "imagens": [
+    431,
+    432
+   ],
+   "pessoas": [
+    "Leopoldina da Conceição",
+    "Antonio José Leitão",
+    "Candida d'Assumpção",
+    "José Leitão d'Almeida",
+    "Francisca d'Assumpção",
+    "Maria Izabel",
+    "Francisco Antonio Lopes",
+    "Elisa dos Santos",
+    "Adriano Augusto de Moraes Sortes"
+   ],
+   "resumo": "Leopoldina da Conceição nasceu no Pombal a 7 de Dezembro de 1903, às três da manhã, filha dos jornaleiros Antonio José Leitão e Candida d'Assumpção. As notas à margem dizem que casou em Alfândega da Fé a 15 de Março de 1924 e que morreu no Pombal no dia 1, em nota de 2 de Janeiro de 1974.",
+   "texto": "Aos treze dias do mês de Dezembro do ano de mil novecentos e três, nesta igreja paroquial de Santa Marinha da freguesia do Pombal, concelho de Alfândega da Fé, diocese de Bragança, batizei solenemente um indivíduo do sexo feminino, a quem dei o nome de Leopoldina da Conceição, e que nasceu nesta freguesia às três horas da manhã do dia sete do supradito mês e ano; filha legítima de Antonio José Leitão, natural desta freguesia, e de Candida d'Assumpção, natural da Quinta da Cabreira, anexa da Gouveia, jornaleiros, paroquianos, moradores no Pombal e recebidos na freguesia da Gouveia;\nneta paterna de José Leitão d'Almeida e de Francisca d'Assumpção, e materna de José Luiz Penas-Roias e de Maria Izabel.\nFoi seu padrinho Francisco Antonio Lopes, casado, lavrador, e madrinha Elisa dos Santos, solteira, jornaleira, os quais todos sei serem os próprios.\nE para constar lavrei em duplicado este assento, que, depois de ser lido e conferido perante os padrinhos, comigo não assinaram por não saberem escrever. Era ut supra.\nO pároco Adriano Augusto de Moraes Sortes [?]",
+   "margem": "N.º 9. Leopoldina da Conceição.\nN.º 1. Casou com Leopoldina da Conceição no Registo Civil de Alfândega da Fé em 15 de Março de 1924. Assento n.º 12 de casamento. Em 2 de Janeiro de 1974. Em 2 de Janeiro de 1974. O Ajudante Maria Isabel Baptista Trigo\nN.º 2. Faleceu na freguesia de Pombal, concelho de Alfândega da Fé, em 1. Assento n.º 2 de óbito. Em 2 de Janeiro de 1974. O Ajudante Maria Isabel Baptista Trigo",
+   "seguro": "alta",
+   "aviso": "A nota do casamento dá como cônjuge «Leopoldina da Conceição», o próprio nome da batizada; o nome do marido não está na página. A nota da morte diz só «em 1», sem mês nem ano. O último apelido do pároco é duvidoso («Sortes» ou «Fortes»).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/fa31ebf6153e49399879cbf70fe7202c?isRepresentation=false&selectedFile=37853584&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1905,
+   "tipo": "batismo",
+   "numero": "5",
+   "imagens": [
+    457,
+    458
+   ],
+   "pessoas": [
+    "Maria d'Assumpção",
+    "Antonio José Leitão",
+    "Candida d'Assumpção",
+    "José Leitão d'Almeida",
+    "Francisca d'Assumpção",
+    "José Luiz",
+    "Maria Izabel",
+    "José Joaquim de Moraes",
+    "Candida Joaquina d'Escovar",
+    "Adriano Augusto de Moraes Sortes"
+   ],
+   "resumo": "Maria d'Assumpção nasceu no Pombal a 9 de Outubro de 1905, às quatro da tarde, filha dos proprietários Antonio José Leitão e Candida d'Assumpção. As notas à margem dizem que casou com João Carlos Dias [?] em 1924, que ele morreu em Agosto de 1965 e que ela morreu em Alfândega da Fé a 18 de Março de 1992.",
+   "texto": "Aos vinte e três dias do mês de Outubro do ano de mil novecentos e cinco, nesta igreja paroquial de Santa Marinha da freguesia do Pombal, concelho de Alfândega da Fé, diocese de Bragança, batizei solenemente um indivíduo do sexo feminino, a quem dei o nome de Maria d'Assumpção, e que nasceu nesta freguesia às quatro horas da tarde do dia nove do mês de Outubro do ano de mil novecentos e cinco, filha legítima de Antonio José Leitão, proprietário, natural desta freguesia, e de Candida d'Assumpção, proprietária, natural da Quinta da Cabreira, anexa da freguesia da Gouveia, deste concelho e diocese, paroquianos e moradores nesta freguesia do Pombal e recebidos na da Gouveia;\nneta paterna de José Leitão d'Almeida e de Francisca d'Assumpção, e materna de José Luiz e de Maria Izabel.\nFoi padrinho José Joaquim de Moraes e madrinha sua mulher Candida Joaquina d'Escovar, proprietários, os quais todos sei serem os próprios.\nE para constar lavrei em duplicado este assento, que, depois de ser lido e conferido perante os padrinhos, comigo o não assinaram por não saberem escrever. Era ut supra.\nO Pároco Adriano Augusto de Moraes Sortes [?]",
+   "margem": "N.º 5. Maria d'Assumpção.\nEntreguei ao próprio a cédula pessoal em 15 de Novembro de 1924. O oficial [assinatura]\nN.º 1. Casou com João Carlos Dias [?], então de vinte nove anos, natural de Soeima [?], filho de António Manuel Dias e de Maria das Neves, na Conservatória de Alfândega da Fé, no dia quinze de Novembro [?] de mil novecentos e vinte e quatro. Assento cinquenta e nove [?] de mil novecentos e vinte e quatro. Em doze [?] de Agosto de mil novecentos e sessenta e cinco. O conservador [assinatura]\nN.º 2. O casamento referido no averbamento número um foi dissolvido por óbito do cônjuge João Carlos Dias [?], falecido na freguesia de Soeima [?], concelho de Alfândega da Fé, no dia dez de Agosto de mil novecentos e sessenta e cinco. Assento de óbito sessenta e sete do ano corrente. Doze [?] de Agosto de mil novecentos e sessenta e cinco. O conservador [assinatura]\nN.º 3. Faleceu em 18 de Março de 1992 na freguesia e concelho de Alfândega da Fé. Assento n.º 30 de óbito. Em 19 de Março de 1992. O Escriturário Superior [assinatura]",
+   "seguro": "média",
+   "aviso": "As notas 1 e 2 têm letra muito difícil: o apelido e a terra do marido, o mês do casamento, o número do assento e a data em que as notas foram escritas são leituras prováveis. O último apelido do pároco é duvidoso («Sortes» ou «Fortes»).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/fa31ebf6153e49399879cbf70fe7202c?isRepresentation=false&selectedFile=37853638&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

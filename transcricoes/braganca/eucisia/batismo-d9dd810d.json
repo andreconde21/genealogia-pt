@@ -1,0 +1,45 @@
+{
+ "livro": {
+  "titulo": "Batismos de Eucísia, 1840–1911",
+  "freguesia": "Eucísia",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "batismo",
+  "anos": [
+   1840,
+   1911
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE04/001/00036",
+  "docId": "d9dd810d05784f4f967b6fb5acae657e",
+  "url": "https://digitarq.arquivos.pt/fileViewer/d9dd810d05784f4f967b6fb5acae657e?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1885,
+   "tipo": "batismo",
+   "numero": "1",
+   "imagens": [
+    361
+   ],
+   "pessoas": [
+    "Adelina do Nascimento",
+    "Joanna da Encarnação",
+    "Manoel Lourenço",
+    "Maria do Carmo",
+    "Silvino dos Santos",
+    "Francisca da Ressurreição",
+    "Antonio Bernardo Fernandes"
+   ],
+   "resumo": "Adelina do Nascimento nasceu em Eucisia a 15 de Janeiro de 1885, às seis da tarde, filha de Joanna da Encarnação, solteira. O pai não é nomeado. A nota à margem diz que morreu em Vilarelhos a 4 de Abril de 1951.",
+   "texto": "No primeiro de Fevereiro de mil e oitocentos e oitenta e cinco, nesta Igreja paroquial de São Paiio da Eucisia, concelho de Alfandiga da Fé, Diocese de Bragança, batizei solenemente um indivíduo do sexo feminino, a quem dei o nome de Adelina do Nascimento, que nasceu nesta freguesia pelas seis horas da tarde do dia quinze de Janeiro do dito ano, filho natural de Joanna da Encarnação, solteira, desta freguesia;\nneto materno de Manoel Lourenço e de Maria do Carmo, desta freguesia.\nForam padrinhos Silvino dos Santos e sua irmã Francisca da Ressurreição, ambos solteiros, desta freguesia, que sei serem os próprios.\nE para constar lavrei em duplicado este assento, que, depois de lido e conferido perante os padrinhos, comigo o assinaram. Era ut supra.\nO padrinho Silvino dos Santos\nO dito Francisca da Ressurreição\nO pároco Padre Antonio Bernardo Fernandes",
+   "margem": "N.º 1. Adelina do Nascimento.\nFaleceu ontem na freguesia de Vilarelhos, deste concelho. Registo de óbito n.º 58 do ano corrente. Alfândega da Fé, 5 de Abril de 1951. O Conservador [assinatura]",
+   "seguro": "alta",
+   "aviso": "O padre escreveu «filho» e «neto», embora se trate de uma menina.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/d9dd810d05784f4f967b6fb5acae657e?isRepresentation=false&selectedFile=37847027&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

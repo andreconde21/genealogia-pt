@@ -1,0 +1,50 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Borbela, 1860–1862",
+  "freguesia": "Borbela",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "casamento",
+  "anos": [
+   1860,
+   1862
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL05/002/019",
+  "docId": "ed812800a13c48d0825724e8ad43e295",
+  "url": "https://digitarq.arquivos.pt/fileViewer/ed812800a13c48d0825724e8ad43e295?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1861,
+   "tipo": "casamento",
+   "numero": "6",
+   "imagens": [
+    9
+   ],
+   "pessoas": [
+    "Paulo Pinto",
+    "Joaquina Augusta de Carvalho",
+    "Antonio de Carvalho",
+    "Joana Ribeiro",
+    "Francisco de Carvalho",
+    "Anna Correia",
+    "Antonio Joze Camillo",
+    "Maria Ribeiro",
+    "Joze Manoel Lopes Pinto",
+    "Manoel Antonio Fernandes",
+    "Manoel de Carvalho",
+    "Alexandre Rodrigues"
+   ],
+   "resumo": "Paulo Pinto, de 26 anos, exposto na Roda de Vila Real e criado por uma ama em Gravelos, casou em Borbela a 11 de Dezembro de 1861 com Joaquina Augusta de Carvalho, de 34 anos. O registo dá os pais e os avós dela.",
+   "texto": "Aos onze dias do mês de Dezembro de mil oitocentos e sessenta e um, pelas quatro horas da tarde, na Paroquial Igreja de Borbela, concelho e Distrito Eclesiástico de Vila Real, Arquidiocese de Braga, perante mim, o Presbítero Joze Manoel Lopes Pinto, Abade desta freguesia, compareceram os nubentes Paulo Pinto e Joaquina Augusta de Carvalho, aos quais [falta uma palavra na página] serem os próprios, com certidões de prévia e livre denunciação por três dias festivos nesta freguesia e nas outras respetivas, e com os mais papéis do estilo correntes, sem impedimento algum canónico ou civil para o casamento dos mesmos nubentes:\nele, de idade de vinte e seis anos, solteiro, batizado na Igreja de São Pedro de Vila Real, exposto na Roda da dita vila e criado por uma ama em Gravelos, freguesia de Adoufe;\ne ela, de idade de de [sic] trinta e quatro anos, solteira, batizada nesta freguesia, filha legítima de Antonio de Carvalho, lavrador, e de Joana Ribeiro, moradores no lugar de Ferreiros, desta freguesia, neta paterna de Francisco de Carvalho e de Anna Correia, e materna de Antonio Joze Camillo e Maria Ribeiro;\naos quais interroguei solenemente e, havido o seu mútuo consentimento por palavras de presente, se receberam por marido e mulher e os uni em matrimónio, e seguidamente lhes lancei a bênção nupcial, digo, não lhes lancei a bênção por ser tempo proibido, procedendo em todo este ato conforme o rito da Santa Madre Igreja Católica, Apostólica, Romana;\nsendo testemunhas presentes, que conheço serem os próprios, Manoel Antonio Fernandes, jornaleiro, casado e morador no bairro do Casal, e Manoel de Carvalho, lavrador, solteiro e morador no lugar de Ferreiros, ambos desta freguesia.\nE para constar fiz lavrar em duplicado o presente assento, que, depois de ser lido e conferido perante os cônjuges e testemunhas, com todos o assinei, e e [sic] pela cônjuge Alexandre Rodrigues. Era ut supra.\nDe Paulo + Pinto\nAlexandre Rodrigues\nManoel Antonio Fernandes\nManoel de Carvalho\nO Presbítero Abade Joze Manoel Lopes Pinto",
+   "margem": "N.º 6.º. Dezembro, 11 de 1861.",
+   "seguro": "alta",
+   "aviso": "Na frase «aos quais serem os próprios» falta uma palavra na própria página.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ed812800a13c48d0825724e8ad43e295?isRepresentation=false&selectedFile=53556619&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

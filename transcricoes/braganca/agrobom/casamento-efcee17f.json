@@ -1,0 +1,78 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Agrobom, 1704–1723",
+  "freguesia": "Agrobom",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "casamento",
+  "anos": [
+   1704,
+   1723
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBM/PRQ/AFE01/002/0001M",
+  "docId": "efcee17fbef244afb8198e6a05886e9f",
+  "url": "https://digitarq.arquivos.pt/fileViewer/efcee17fbef244afb8198e6a05886e9f?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1710,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    15
+   ],
+   "pessoas": [
+    "Maria Rodrigues",
+    "João Carvalho",
+    "Violante Borges",
+    "Isabel Rodrigues",
+    "Migel Borges",
+    "Migel Gonçalves",
+    "João Rodrigues",
+    "Maria Fernandes",
+    "João Borges",
+    "Pedro Fernandes",
+    "João de Sá"
+   ],
+   "resumo": "Migel Borges, do lugar de Coeijma, e Maria Rodrigues, da quinta das Felgueiras, casaram a 23 de janeiro de 1710 na igreja de Agrobom.",
+   "texto": "No ano do Senhor de mil e setecentos e dez, sendo em os vinte três dias de janeiro, corridos os banhos na forma do Sagrado Concílio Tridentino, e não me constando algum impedimento que entre os contraentes houvesse, eu, o Licenciado João de Sá, cura nesta igreja de Santo Migel de Agrobom, por mútuo consentimento de ambos os recebi solenemente em face de igreja:\na Migel Borges, filho legítimo de João Carvalho e Violante Borges, do lugar de Coeijma, e a Maria Rodrigues, filha legítima de Migel Gonçalves e Isabel Rodrigues, da quinta das Felgueijras.\nForam padrinhos João Rodrigues e Maria Fernandes, todos das Felgueijras. Testemunhas: Antonio Rodrigues, João Borges, Pedro Fernandes. E por verdade fiz este que assinei hoje, dia, mês e era ut supra.\nO Licenciado João de Sá",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "O lugar do noivo está escrito «Coeijma», com C.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/efcee17fbef244afb8198e6a05886e9f?isRepresentation=false&selectedFile=38679761&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1719,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    33,
+    34
+   ],
+   "pessoas": [
+    "Maria Madalena de Sá",
+    "Joseph Martins",
+    "Pedro de Sá",
+    "Izabel Rodrigues",
+    "Maria Martins",
+    "João Pires",
+    "Manoel Bernardo Sarmento",
+    "Gonçallo Fernandes",
+    "João de Moraes Castro"
+   ],
+   "resumo": "Joseph Martins, de Crasto Vicente, e Maria Madalena de Sá, de Agrobom, casaram a 27 de novembro de 1719. Antes, ela tinha contraído esponsais com um Antonio Rodrigues, que se desfizeram diante do vigário geral.",
+   "texto": "Em os vinte e sete dias do mês de novembro da era de mil e setecentos e dezanove, corridos os banhos em três dias santos contínuos à estação da missa conventual, na forma do Sagrado Concílio Tridentino e Constituição deste arcebispado, assim nesta freguesia de São Miguel de Agrobom como na de São Vicente de Crasto Vicente, o que me constou por certidão do reverendo pároco, em como queriam casar Maria Madalena de Sá, filha legítima de Pedro de Sá, já defunto, e de Izabel Rodrigues, deste lugar, com Joseph Martins, solteiro, filho legítimo de Maria Martins, já defunta, e de João Pires, da vila de Crasto Vicente;\ne deles não resultando impedimento algum, mais que ter a contraente contraído esponsais com um Antonio Rodrigues, deste lugar, os quais esponsais se dissolveram diante do doutor vigário geral desta comarca, por ordem que tive sua se receberam solenemente in facie ecclesiae em minha presença e da maior parte do povo.\nSendo testemunhas presentes Manoel Bernardo Sarmento, de Crasto Vicente, e Antonio Rodrigues, das Felgueyras, Gonçallo Fernandes, deste lugar, e eu, João de Moraes Castro, que este fiz e assinei, dia, mês, era ut supra.\nManoel Bernardo de Aragão Sarmento\nGonçalo + Fernandes, testemunha\nAntonio Rodrigues\nO abade João de Moraes Castro",
+   "margem": "Declaro que houveram as bênçãos.\n[No fundo, visto do visitador, de outra mão:] Visto em visitação de 22 de Dezembro [?] 719 [?]. Gomes [?]",
+   "seguro": "alta",
+   "aviso": "Um borrão tapa parte do dia, mas «vinte e» foi reescrito por cima. No visto do fundo, o mês, o ano e a assinatura são duvidosos.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/efcee17fbef244afb8198e6a05886e9f?isRepresentation=false&selectedFile=38679783&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

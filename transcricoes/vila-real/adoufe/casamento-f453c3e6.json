@@ -1,0 +1,74 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Adoufe, 1847–1859",
+  "freguesia": "Adoufe",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "casamento",
+  "anos": [
+   1847,
+   1859
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL02/002/020",
+  "docId": "f453c3e615614b9890f3cf384bf20f32",
+  "url": "https://digitarq.arquivos.pt/fileViewer/f453c3e615614b9890f3cf384bf20f32?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1847,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    2,
+    3
+   ],
+   "pessoas": [
+    "Manoel Gonçalves",
+    "José Gonçalves Conde",
+    "Marianna Ferreira",
+    "Margarida Alves",
+    "Joaquina Alves",
+    "Manoel de Carvalho Campos",
+    "Joaquim José da Silva e Costa"
+   ],
+   "resumo": "Manoel Gonçalves, do Ribeiro, em Borbella, casou com Margarida Alves, de Minhava, a 9 de Maio de 1847. O registo dá os nomes dos pais de ambos.",
+   "texto": "Aos nove dias do mês de Maio de mil e oitocentos e quarenta e sete anos, nesta Matriz Igreja de Sancta Maria de Adoufe, da Comarca de Villa Real, e eu, Joaquim José da Silva e Costa, Abade desta Igreja, assisti ao Sacramento do Matrimónio, que com todas as formas do Sagrado Concílio Tridentino e Constituição deste nosso Arcebispado, e ajuntaram certidões do estilo, e com palavras de presente, e tiveram Bênçãos segundo o Ritual Romano, aí celebrou\nManoel Gonçalves, filho legítimo de José Gonçalves Conde e de Marianna Ferreira, do lugar do Ribeiro, da Freguesia de Sancta Maria de Borbella,\ncom Margarida Alves, filha legítima de Antonio Rudrigues e de Joaquina Alves, do lugar de Minhava, desta Freguesia de Sancta Maria de Adoufe.\nForam testemunhas Antonio Joaquim Gomes, Manoel de Carvalho Campos, ambos do lugar de Borbella.\nPara constar fiz este assento, era ut supra.\nO Abade Joaquim José da Silva e Costa\nManoel de Carvalho Campos\nAntonio Joaquim Gomes",
+   "margem": "Minhava. Manoel Gonçalves, Margarida Alves.",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f453c3e615614b9890f3cf384bf20f32?isRepresentation=false&selectedFile=53546466&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1850,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    18,
+    19
+   ],
+   "pessoas": [
+    "José Vieira",
+    "Luis Vieira",
+    "Maria José Ribeira",
+    "Maria Joze Fernandes Pereira",
+    "Francisco Fernandes",
+    "Maria Bernarda Pereira",
+    "Joaquim José da Silva e Costa",
+    "José Manoel Fernandes Coutinho"
+   ],
+   "resumo": "José Vieira, de Comhedo, casou com Maria Joze Fernandes Pereira, do Cazal de Gravellos, a 13 de Outubro de 1850. O registo dá os nomes dos pais de ambos.",
+   "texto": "Aos treze dias do mês de Outubro de mil e oitocentos e cinquenta, nesta Matriz Igreja de Sancta Maria de Adoufe, Julgado de Villa Real, aonde eu, o Padre José Manoel Fernandes Coutinho, do lugar do Couto, desta Freguesia, por especial comissão do Reverendo Abade Joaquim José da Silva e Costa, assisti ao Matrimónio que aí celebrou\nJosé Vieira, filho legítimo de Luis Vieira e de Maria José Ribeira, do lugar de Comhedo, desta Freguesia,\ncom Maria Joze Fernandes Pereira, filha legítima de Francisco Fernandes e de Maria Bernarda Pereira, do lugar do Cazal de Gravellos, todos desta Freguesia de Adoufe, proferindo clara e distintamente as palavras de presente, e de livre vontade, e recíproco e consentimento, sem contradição alguma de pessoa alguma, tendo procedido as três canónicas admoestações, e feito mais que determina o Sagrado Concílio Tridentino e constituições do nosso Arcebispado. E também tiveram as Bênçãos segundo o Ritual Romano, e tudo presente mim e das testemunhas Antonio Joaquim Borges, do lugar de Gravellos, e Joaquim José da Silva e Costa, Abade desta Freguesia, e todos desta Freguesia de Adoufe.\nPara constar fiz este assento, era ut supra.\nO Padre Joze Manoel Fernandes Coutinho\nJoaquim José da Silva e Costa\nAntonio Joaquim Borge",
+   "margem": "Quinta da Ermida de Gravellos. José Vieira e Maria José Fernandes Pereira.",
+   "seguro": "alta",
+   "aviso": "O lugar da noiva é «Cazal de Gravellos» no texto e «Quinta da Ermida de Gravellos» na margem.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f453c3e615614b9890f3cf384bf20f32?isRepresentation=false&selectedFile=53546451&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

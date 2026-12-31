@@ -1,0 +1,77 @@
+{
+ "livro": {
+  "titulo": "Batismos de Santa Justa, 1817–1856",
+  "freguesia": "Santa Justa",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "batismo",
+  "anos": [
+   1817,
+   1856
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE19/001/00002",
+  "docId": "4d374ba313b14a89bbb4198d340c4de2",
+  "url": "https://digitarq.arquivos.pt/fileViewer/4d374ba313b14a89bbb4198d340c4de2?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1823,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "Manoel",
+    "Francisco Martins Cravete",
+    "Ilena Thereza",
+    "Maria da Conceição",
+    "Manoel de Oliveira",
+    "Maria Ines",
+    "Manoel da Costa",
+    "Henrique Rodrigues Cordeiro"
+   ],
+   "resumo": "Manoel nasceu a 23 de novembro de 1823 e foi batizado no dia 27 em Santa Justa. O pai e o avô paterno têm no assento o mesmo nome, Francisco Martins Cravete [?].",
+   "texto": "Manoel, filho legítimo de Francisco Martins Cravete [?] e de Ilena Thereza;\nneto paterno de Francisco Martins Cravete [?], natural de Urros, e de Maria da Conceição, desta, desta freguesia, e neto materno de Manoel de Oliveira, da freguesia de Adeguanha, e Maria Ines, de Valverde, comarca de Moncorvo, arcebispado primaz.\nNasceu aos vinte e três de novembro de mil, oitocentos, e vinte três, e foi solenemente batizado sob a pia batismal por mim, o cura Henrique Rodrigues Cordeiro, aos vinte sete do mesmo mês, sendo padrinhos Manoel da Costa, de Villas Boas, e Maria da Conceição, desta freguesia. Santa Justa, dia, mês, era ut supra.\nO cura Henrique Rodrigues Cordeiro\nPadrinho Manoel + da Costa",
+   "margem": "[A lápis: 1[?]62 / 1823]",
+   "seguro": "média",
+   "aviso": "A última letra do apelido do pai e do avô paterno é duvidosa: parece «Cravete», pode ser «Craveta». Do primeiro número a lápis na margem não se lê o segundo algarismo.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/4d374ba313b14a89bbb4198d340c4de2?isRepresentation=false&selectedFile=37871491&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1840,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    29,
+    30
+   ],
+   "pessoas": [
+    "Antonio Joaquim",
+    "Francisco dos Santos",
+    "Joanna Rita",
+    "Manoel Domingues",
+    "Maria Joze",
+    "Elena Tereza",
+    "Manoel Joaquim",
+    "Maria de Nazaré",
+    "Francisco Diogo",
+    "Antonio Gonçalo",
+    "Antonio Joaquim de Castro"
+   ],
+   "resumo": "Antonio Joaquim nasceu a 27 de dezembro de 1839 e foi batizado em Santa Justa a 5 de janeiro de 1840.",
+   "texto": "Antonio Joaquim, filho legítimo de Francisco dos Santos e de sua mulher Joanna Rita;\nneto paterno de Manoel Domingues, do lugar da Parada [?], e de sua mulher Maria Joze, da freguesia de São Thomé de Villarelhos, e por via materna de Francisco Cravete [?], desta freguesia, e de Elena Tereza, da freguesia de São Thiago de Adganha.\nNasceu em o dia vinte e sete de dezembro de mil oitocentos e trinta e nove, e foi batizado solenemente na pia batismal desta freguesia no dia cinco de janeiro de mil oitocentos e quarenta, por mim, o Padre Antonio Joaquim de Castro, pároco no lugar da Eucisia. Pus-lhe os Santos Óleos e fiz as mais cerimónias que manda o Cerimonial Romano.\nForam seus padrinhos Manoel Joaquim e sua mulher Maria de Nazaré, e testemunhas Francisco Diogo e Antonio Gonçalo, do lugar de Valverde. E para constar fiz este termo, que assino. Santa Justa, 5 de janeiro de 1840.\nO encomendado da Eucisia, Antonio Joaquim de Castro",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "O lugar do avô paterno (Parada?) e a última letra do apelido do avô materno (Craveta ou Cravete) são duvidosos. As duas imagens mostram a mesma página.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/4d374ba313b14a89bbb4198d340c4de2?isRepresentation=false&selectedFile=37871513&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

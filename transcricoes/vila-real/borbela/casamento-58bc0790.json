@@ -1,0 +1,75 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Borbela, 1836–1859",
+  "freguesia": "Borbela",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "casamento",
+  "anos": [
+   1836,
+   1859
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL05/002/018",
+  "docId": "58bc07909a5b40de912fca9c2057b99b",
+  "url": "https://digitarq.arquivos.pt/fileViewer/58bc07909a5b40de912fca9c2057b99b?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1841,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    12
+   ],
+   "pessoas": [
+    "Joze Alves Ferreira Mourão",
+    "Perpetua das Dores",
+    "André Alves",
+    "Maria Joze Mourão",
+    "Manoel de Carvalho",
+    "Anna das Dores",
+    "Joze Manoel Lopes Pinto",
+    "Reverendo Alexandre Manoel de Carvalho",
+    "Francisco Ferreira Mourão"
+   ],
+   "resumo": "Joze Alves Ferreira Mourão casou com Perpetua das Dores em Borbela a 5 de Junho de 1841, com o consentimento dos pais. O pai dela, Manoel de Carvalho, já tinha morrido.",
+   "texto": "Aos cinco dias do mês de Junho de mil oitocentos e quarenta e um, depois de feitas as três canónicas admoestações na forma do Concílio Tridentino, não me resultando impedimento algum canónico ou civil, precedendo o consenso pátrio para cada um dos contraentes, eu, Joze Manoel Lopes Pinto, Abade desta Igreja de Santa Maria de Borbela, na mesma assisti ao matrimónio que entre si solenemente celebraram, com bênçãos,\nJoze Alves Ferreira Mourão, filho legítimo de André Alves e de Maria Joze Mourão,\ncom Perpetua das Dores, filha legítima de Manoel de Carvalho, já defunto, e Anna das Dores, viúva, todos deste lugar e freguesia de Borbela.\nForam testemunhas, que assistiram de presente, o Reverendo Alexandre Manoel de Carvalho e Francisco Ferreira Mourão, ambos deste lugar. E para constar fiz este termo, que com as testemunhas assinei.\nO Abade Joze Manoel Lopes Pinto",
+   "margem": "Varge e Paço.",
+   "seguro": "alta",
+   "aviso": "O texto diz que as testemunhas assinam, mas só está a assinatura do abade.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58bc07909a5b40de912fca9c2057b99b?isRepresentation=false&selectedFile=53557032&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1844,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    16
+   ],
+   "pessoas": [
+    "Antonio Mourão",
+    "Maria Engracia",
+    "Antonio Joze Mourão",
+    "Luiza Janeiro",
+    "Luiz Fernandes do Cabo",
+    "Maria Thereza",
+    "Joze Manoel Lopes Pinto",
+    "Antonio Salgueiro",
+    "Joze Fernandes"
+   ],
+   "resumo": "Antonio Mourão, da Relva, casou com Maria Engracia, de Paredes (Adoufe), a 10 de Julho de 1844. Eram ambos maiores de idade.",
+   "texto": "Aos dez dias do mês de Julho de mil oitocentos quarenta e quatro, nesta Igreja de Borbela, dadas as três canónicas admoestações e não me resultando impedimento algum canónico ou civil, e sendo-me apresentada certidão de banhos da freguesia da contraente, por onde mostrou [?] não haver também algum impedimento, e juntamente certidões de seus batismos, o Reverendo Manoel Alves Roçadas, Coadjutor desta Igreja, assistiu, por impedimento e licença [?] minha, ao matrimónio que entre si solenemente celebraram, com bênçãos,\nAntonio Mourão, filho legítimo de Antonio Joze Mourão e de Luiza Janeiro [?], do lugar da Relva, desta freguesia,\ncom Maria Engracia, filha legítima de Luiz Fernandes do Cabo e de Maria Thereza, do lugar de Paredes, freguesia de Adoufe; ambos os contraentes de maioridade.\nForam testemunhas, que assistiram de presente, Antonio Salgueiro, da Relva, e Joze Fernandes, de Paredes. E para constar fiz este termo, que com as testemunhas e Reverendo Assistente assinei.\nO Abade Joze Manoel Lopes Pinto\nAntonio Salgueiro\nJoze Fernandes do Cabo\nO Padre Manoel Alves Rouçadas [?]",
+   "margem": "Relva e Paredes.",
+   "seguro": "média",
+   "aviso": "No apelido da mãe do noivo não se distingue Janeiro de Janeira. O apelido do coadjutor lê-se Roçadas no texto e parece Rouçadas na assinatura. «Mostrou» e «licença» são leituras prováveis.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/58bc07909a5b40de912fca9c2057b99b?isRepresentation=false&selectedFile=53557028&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

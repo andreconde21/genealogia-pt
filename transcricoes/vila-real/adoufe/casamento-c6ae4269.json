@@ -1,0 +1,301 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Adoufe, 1745–1808",
+  "freguesia": "Adoufe",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "casamento",
+  "anos": [
+   1745,
+   1808
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL02/002/018",
+  "docId": "c6ae4269ea8c4fae9082b8017b889bc4",
+  "url": "https://digitarq.arquivos.pt/fileViewer/c6ae4269ea8c4fae9082b8017b889bc4?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1748,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    8
+   ],
+   "pessoas": [
+    "Domingos Fernandes",
+    "Roza Alves",
+    "Domingos Francisco",
+    "Domingas Fernandes",
+    "Anna",
+    "Duarte Teyxeyra de Macedo",
+    "Domingos Jorge",
+    "Luiza Alves",
+    "Francisco Barreyro",
+    "João Fernandes",
+    "Manoel Melrro"
+   ],
+   "resumo": "Domingos Fernandes casou com Roza Alves, ambos do Couto, a 29 de Maio de 1748. A noiva era filha natural de Anna, solteira, e de Duarte Teyxeyra de Macedo, que se deu por pai e vivia na sua quinta do Assento de Adoufe.",
+   "texto": "Em os vinte e nove dias do mês de Maio de mil e setecentos e quarenta e oito anos, nesta Igreja de Santa Maria de Adoufe, Comarca de Villa Real, do Arcebispado de Braga Primaz, dadas as três canónicas admoestações na forma do Sagrado Concílio Tridentino e Constituições Bracarenses, e resultando nenhum Impedimento canónico, na presença de mim, o padre Antonio Alves de Meyrelles, Cura desta Igreja, se receberam solenemente\nDomingos Fernandes, filho legítimo de Domingos Francisco e de Domingas Fernandes, do lugar do Couto, desta freguesia,\ncom Roza Alves, filha natural de Anna, solteira, e esta filha legítima de Domingos Jorge e de Luiza Alves, todos do dito lugar e freguesia, e de Duarte Teyxeyra de Macedo, o qual se deu por pai, assistente e morador na sua quinta do Assento de Adoufe. Têm as bênçãos nupciais.\nForam testemunhas Francisco Barreyro, João Fernandes, Domingos Jorge, todos do Couto, e Antonio Fernandes, de Comhedo, e João Fernandes, de Escaris, e Manoel Melrro, de Villa Seca, todos desta freguesia. Fiz e assinei, dia, mês e era ut supra.\nO Padre Antonio Alves de Meyrelles\nDe João + Fernandes, testemunha\nFrancisco Alves [?] solteiro [?]\nDomingos Jorge Fernandes\nAntonio Fernandes\nDe Manoel + Melrro, testemunha\nDe João + Fernandes, testemunha",
+   "margem": "Couto. Domingos Fernandes e Roza Alves.",
+   "seguro": "alta",
+   "aviso": "A segunda assinatura («Fran.co Al… sol.ro») lê-se com dúvida.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c6ae4269ea8c4fae9082b8017b889bc4?isRepresentation=false&selectedFile=53548852&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1750,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    10,
+    11
+   ],
+   "pessoas": [
+    "Luis Fernandes Alves",
+    "Maria Gomes",
+    "Domingos Alves",
+    "Domingas Fernandes",
+    "Domingos Gonçalves",
+    "Duarte Teixeira de Macedo",
+    "Manoel Alves",
+    "Pedro Jorge",
+    "Francisco Gonçalves",
+    "Manoel Fernandes",
+    "Manoel Ayres de Azevedo"
+   ],
+   "resumo": "Luis Fernandes Alves, do Couto, casou com Maria Gomes, de Borbelinha, a 19 de Janeiro de 1750. O pai da noiva já tinha morrido.",
+   "texto": "Em os dezanove dias do mês de Janeiro de mil e setecentos e cinquenta anos, nesta igreja de Santa Maria de Adoufe, Comarca de Villa Real, Arcebispado de Braga, dadas as três canónicas admoestações na forma do Sagrado Concílio Tridentino e Constituições Bracarenses, e resultando nenhum impedimento impediente nem dirimente, na presença de mim, o Abade Manoel Ayres de Azevedo, Pároco desta igreja, se receberam\nLuis Fernandes Alves, filho de Domingos Alves e de sua mulher Domingas Fernandes, do lugar do Couto, desta freguesia,\ncom Maria Gomes, filha legítima de Domingos Gonçalves, já defunto, e de sua mulher Maria Gomes, do lugar de Borbelinha, desta mesma freguesia. Têm as bênçãos nupciais.\nForam testemunhas Duarte Teixeira de Macedo, e Manoel Alves, e Domingos Fernandes Vás, e Pedro Jorge, e Francisco Gonçalves, todos de Borbelinha, e Antonio, solteiro, filho de Pedro Fernandes, Almocreve, do lugar de Comhedo, desta freguesia, e Manoel Fernandes, do lugar de Oiteyro, freguesia de Santa Maria de Borbella. E para constar fiz este assento que assinei hoje, dia, mês e era ut supra.\nO Abade Manoel Ayres de Azevedo\nDuarte Teixeira de Macedo\nManoel Alves\nDomingos Fernandes Vás\nPedro + Jorge\nFrancisco + Gonçalves\nAntonio Solteyro\nManoel + Fernandes",
+   "margem": "Borbelinha. Luis Fernandes Pimenta e Maria Gomes.",
+   "seguro": "alta",
+   "aviso": "O noivo é «Luis Fernandes Alves» no texto e «Luis Fernandes Pimenta» na margem.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c6ae4269ea8c4fae9082b8017b889bc4?isRepresentation=false&selectedFile=53548851&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1751,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    17
+   ],
+   "pessoas": [
+    "Jozeph Fernandes",
+    "Maria Alves",
+    "Domingos Francisco",
+    "Domingas Fernandes",
+    "Domingos Alves",
+    "Duarte Teyxeyra de Macedo",
+    "João",
+    "Manoel",
+    "Manoel Fernandes",
+    "Manoel Ayres de Azevedo"
+   ],
+   "resumo": "Jozeph Fernandes casou com Maria Alves, ambos do Couto, a 6 de Outubro de 1751. Uma das testemunhas foi Duarte Teyxeyra de Macedo.",
+   "texto": "Em os seis dias do mês de Outubro de mil e setecentos e cinquenta e um anos, nesta Igreja de Santa Maria de Adoufe, Comarca de Villa Real, do Arcebispado Primaz, dadas as três canónicas admoestações na forma do Sagrado Concílio Tridentino e Constituições Bracarenses, e resultando nenhum impedimento canónico, na presença do Reverendo Manoel Ayres de Azevedo, Abade desta Igreja, se receberam\nJozeph Fernandes, filho legítimo de Domingos Francisco e de sua mulher Domingas Fernandes,\ncom Maria Alves, filha legítima de Domingos Alves e de sua mulher Domingas Fernandes, todos do lugar do Couto, desta freguesia de Santa Maria de Adoufe. Têm as bênçãos nupciais.\nForam testemunhas Duarte Teyxeyra de Macedo, João, solteiro, filho de Domingos Francisco, Manoel, solteiro, filho de Jozeph Gonçalves, de Caravellas, todos desta freguesia, e Manoel Fernandes, do lugar de Oyteyro, freguesia de Borbella, e eu, o padre Antonio Alves de Meyrelles, que este fiz e assinei como testemunha e de mandado do Reverendo Pároco. Hoje, dia, mês e era ut supra.\nO Padre Antonio Alves de Meyrelles\nDuarte Teixeira de Macedo e F[...]ra [?]\nDe João + Solteiro\nDe Manoel + Solteiro\nDe Manoel + Fernandes\nO Abade Manoel Ayres de Azevedo",
+   "margem": "Coutto. Joze Fernandes com Maria Alves.",
+   "seguro": "alta",
+   "aviso": "Na assinatura de Duarte Teixeira de Macedo, a última palavra, depois de «e», está apagada e não se lê toda.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c6ae4269ea8c4fae9082b8017b889bc4?isRepresentation=false&selectedFile=53548845&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1757,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    34
+   ],
+   "pessoas": [
+    "Manoel Alves",
+    "Manoel",
+    "Gonçalo da Silva",
+    "Francisco da Costa",
+    "Ventura de Morais",
+    "Antonio Gonsalves Masikeyra",
+    "Domingas Francisca",
+    "Antonio",
+    "Duarte Teixeyra de Masedo",
+    "Antonio Fernandes",
+    "Gonsallo da Silva",
+    "Manoel Alves Caramelam",
+    "Manoel Ayres de Azevedo"
+   ],
+   "resumo": "A 19 de Junho de 1757, em Santa Maria de Adoufe, casaram Manoel de Jezus de Morais, filho de Francisco da Costa e Ventura de Morais, da Granja Nova, bispado de Lamego, e Maria Gonsalves, filha de Antonio Gonsalves Masikeyra [?] e Domingas Francisca, de Comhedo. Uma das testemunhas é Antonio, solteiro, filho de Duarte Teixeyra de Masedo, da quinta de Adoufe.",
+   "texto": "Em os dezanove dias do mês de Junho de mil e setecentos e cinquenta e sete anos, nesta igreja de Santa Maria de Adoufe, Comarca de Villa, Arcebispado de Braga Primaz, dadas as três canónicas admoestações na forma do Sagrado Concílio Tridentino, e resultando nenhum impedimento, e de licença do muito Reverendo Doutor Vigário Geral da Comarca de Villa Real, por ser o contraente do Bispado de Lamego, na presença de mim, o Abade Manoel Ayres de Azevedo, se receberam Manoel de Jezus de Morais, filho de Francisco da Costa e de sua mulher Ventura de Morais, da freguesia de São Sebastião da Granja Nova, do couto de Santa Maria de Salzedas, Bispado de Lamego, com Maria Gonsalves, filha de Antonio Gonsalves Masikeyra [?] e de sua mulher Domingas Francisca, do lugar de Comhedo, desta freguesia de Santa Maria de Adoufe. Não levaram bênçãos.\nTestemunhas que presentes estavam: Manoel Alves, Antonio Fernandes, Manoel, solteiro, filho de João Alves, todos do lugar de Comhedo, e Gonsallo da Silva, de Escariz, e Manoel Alves Caramelam [?], de Borbelinha, e Antonio, solteiro, filho de Duarte Teixeyra de Masedo, da quinta de Adoufe, todos desta freguesia.\nFiz este assento hoje, dia, mês e era ut supra.\nO Abade Manoel Ayres de Azevedo\nManoel Alves\nAntonio Fernandes\nManoel Alves [...]\nAntonio\nManoel Alves\nGonçalo da Silva\n[Por baixo, de outra mão:] [Visto] em visitação de 12 [?] de Julho de 1757 [rubrica]",
+   "margem": "Comhedo\nManoel de Morais com Maria Gonçalves",
+   "seguro": "média",
+   "aviso": "São duvidosos o segundo apelido do pai da noiva (Masikeyra), o da testemunha Manoel Alves (Caramelam), uma abreviatura numa das assinaturas e o dia da nota de visitação (12).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c6ae4269ea8c4fae9082b8017b889bc4?isRepresentation=false&selectedFile=53548872&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1760,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    37
+   ],
+   "pessoas": [
+    "Maria Gomes",
+    "João",
+    "Domingos Alves",
+    "Manoel Fernandes Borges",
+    "Antonio Borges",
+    "Ventura Fernandes",
+    "Anna de Moura",
+    "Manoel Alves",
+    "Antonio Teyxeyra",
+    "Antonio Alves de Meyrelles"
+   ],
+   "resumo": "A 30 de Junho de 1760, em Santa Maria de Adoufe, casaram Manoel Fernandes Borges, filho de Antonio Borges e Ventura Fernandes, viúvo de Anna de Moura, e Maria Gomes, filha de Manoel Alves e Maria Gomes, todos de Paredes. Uma das testemunhas é Antonio Teyxeyra, solteiro, filho de Duarte Teyxeyra, do Assento da quinta de Adoufe, que assina.",
+   "texto": "Em os trinta dias do mês de Junho de mil setecentos e sessenta anos, nesta igreja de Santa Maria de Adoufe, Comarca de Villa Real, Arcebispado de Braga Primaz, dadas as três canónicas admoestações na forma que manda o Sagrado Concílio Tridentino e Constituições deste Arcebispado, sendo-me apresentado certidões de banhos sem impedimento do Reverendo Pároco de Santa Maria de Borbella e do de São Dionizio e de São Pedro de Villa Real, onde a contraente assistiu, e resultando nenhum impedimento, eu, o Padre Antonio Alvares de Meyrelles, cura desta freguesia, assisti ao matrimónio que solenemente celebraram Manoel Fernandes Borges, filho legítimo de Antonio Borges e de sua mulher Ventura Fernandes, e viúvo de Anna de Moura, com Maria Gomes, filha legítima de Manoel Alves e de sua mulher Maria Gomes, todos do lugar de Paredes desta freguesia. Não [...]tiveram [?] bênçãos ex causa.\nForam testemunhas João, solteiro, filho de Domingos Alves, de Paredes, e Antonio Teyxeyra, solteiro, filho de Duarte Teyxeyra, deste Assento da quinta de Adoufe.\nE para constar fiz este termo, hoje dia, mês e era ut supra.\nO Padre Antonio Alves de Meyrelles\nDe João + solteiro, testemunha\nAntonio Teixeira, testemunha",
+   "margem": "Paredes\nManoel Fernandes e Maria Gomes",
+   "seguro": "alta",
+   "aviso": "O verbo de «não … bênçãos» está partido por duas linhas («nam le / tiveram») e não se decide.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c6ae4269ea8c4fae9082b8017b889bc4?isRepresentation=false&selectedFile=53548875&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1765,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    44
+   ],
+   "pessoas": [
+    "Antonio Fernandes Jorge",
+    "Maria Joze Alves",
+    "Domingos Alves Pimenta",
+    "Domingas Fernandes",
+    "João Alves Rabello",
+    "Roza Maria Alves",
+    "Duarte Teyxeyra de Macedo"
+   ],
+   "resumo": "Antonio Fernandes Jorge casou com Maria Joze Alves a 29 de Dezembro de 1765. Não receberam as bênçãos nupciais. As testemunhas foram Duarte Teyxeyra de Macedo e o filho Antonio Teyxeyra, da quinta de Adoufe.",
+   "texto": "Em os vinte e nove dias do mês de Dezembro de mil setecentos sessenta e cinco anos, nesta Igreja de Santa Maria de Adoufe, Comarca de Villa Real, Arcebispado de Braga Primaz, dadas as três canónicas admoestações na forma que manda o Sagrado Concílio Tridentino e Constituição deste Arcebispado, resultando nenhum Impedimento canónico, na presença de mim, o Padre Antonio Alves de Meyrelles, Cura desta Igreja, se receberam\nAntonio Fernandes Jorge, filho legítimo de Domingos Alves Pimenta e de Domingas Fernandes,\ncom Maria Joze Alves, filha legítima de João Alves Rabello e de Roza Maria Alves, todos do lugar do Couto, desta freguesia. Não têm as bênçãos nupciais, ex causa.\nForam testemunhas Duarte Teyxeyra de Macedo e seu filho Antonio Teyxeyra, ambos assistentes neste assento e quinta de Adoufe, e para constar fiz este termo, era ut supra.\nO Padre Antonio Alves de Meyrelles\nDuarte Teixeira\nAntonio Teixeira",
+   "margem": "Rebordinho e Couto. Antonio Fernandes Jorge e Maria Joze Alves.",
+   "seguro": "alta",
+   "aviso": "A margem diz «Rebordinho e Couto»; o texto dá todos como do lugar do Couto.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c6ae4269ea8c4fae9082b8017b889bc4?isRepresentation=false&selectedFile=53548890&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1770,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    53
+   ],
+   "pessoas": [
+    "Manoel Pimenta",
+    "Tareza Coutinha",
+    "Domingas Fernandes",
+    "Manoel Coutinho",
+    "Luiza Fernandes",
+    "Domingos Alves Pimenta",
+    "Pedro Fernandes",
+    "Martinho Fernandes",
+    "Manoel Ayres de Azevedo"
+   ],
+   "resumo": "Casamento de Manoel Pimenta com Tareza (Thereza) Coutinha, ambos do Couto, em Adoufe, a 26 de fevereiro de 1770. Uma das testemunhas era padre.",
+   "texto": "Em os vinte e seis dias do mês de fevereiro de mil e setecentos e setenta anos, nesta igreja de Santa Maria de Adoufe, dadas as três canónicas admoestações na forma do sagrado Concílio Tridentino e Constituições do Arcebispado, resultando nenhum impedimento, na presença de mim, o Abade Manoel Ayres de Azevedo, se receberam:\nManoel Pimenta, filho de Domingos Alves Pimenta e de sua mulher Domingas Fernandes,\ncom Tareza Coutinha, filha de Manoel Coutinho e de sua mulher Luiza Fernandes, todos do lugar do Couto, desta freguesia de Santa Maria de Adoufe. Têm as bênçãos.\nForam testemunhas o Padre Pedro Fernandes e Martinho Fernandes, ambos do lugar de Comhedo, desta freguesia.\nFiz e assinei, dia, mês e era ut supra.\nO Abade Manoel Ayres de Azevedo\nO Padre Pedro Fernandes\nMartinho Fernandes",
+   "margem": "Couto. Manoel Pimenta e Thereza Coutinha. Serviu de procurador [?].",
+   "seguro": "alta",
+   "aviso": "A última letra de «Coutinha», no texto, tanto pode ser a como o; na margem está abreviado com a. O fim da nota da margem («servio de pro.cor») lê-se com dúvida.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c6ae4269ea8c4fae9082b8017b889bc4?isRepresentation=false&selectedFile=53548895&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1802,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    116
+   ],
+   "pessoas": [
+    "Antonio Fernandes Pimenta",
+    "Anna Luiza Fernandes",
+    "Antonio Fernandes Jorge",
+    "Domingos Fernandes",
+    "Roza Fernandes",
+    "Constantino Pereira da Costa Monteiro"
+   ],
+   "resumo": "Antonio Fernandes Pimenta casou com Anna Luiza Fernandes a 2 de Junho de 1802. Eram do lugar do Couto. O registo dá os nomes dos pais de ambos.",
+   "texto": "Antonio Fernandes Pimenta, filho legítimo de Antonio Fernandes Jorge e sua mulher Maria Joze Alves,\ne Anna Luiza Fernandes, filha legítima de Domingos Fernandes e de sua mulher Roza Fernandes, ambos ou todos do lugar do Couto, desta freguesia de Santa Maria de Adoufe, comarca de Villa Real, Arcebispado de Braga,\nse receberam solenemente na presença de mim, Constantino Pereira da Costa Monteiro, Abade desta Igreja, em os dois dias do mês de Junho de mil e oitocentos e dois anos, dadas as três canónicas admoestações na forma do Concílio de Trento e constituição deste Arcebispado, e não resultou impedimento algum, nem eu o sei, depois de alcançar licença do Muito Reverendo Senhor Doutor Vigário geral desta comarca de Villa Real, Domingos Manoel Pereira. Tiveram as bênçãos nupciais.\nForam testemunhas Ignacio Alves Pimenta e Joze Alves Pimenta, filho de Ignacio Alves Pimenta, todos do lugar do Couto, desta freguesia. E para constar fiz este termo que assinei, era ut supra.\nO Abade Constantino Pereira da Costa Monteiro\nIgnacio Alves Pimenta\nJoze Alves Pimenta",
+   "margem": "Couto.",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c6ae4269ea8c4fae9082b8017b889bc4?isRepresentation=false&selectedFile=53548957&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1805,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    124
+   ],
+   "pessoas": [
+    "Francisco da Costa",
+    "Anna Luiza",
+    "Francisco",
+    "Maria Carvalha",
+    "Luis Fernandes Alves",
+    "Maria Gomes",
+    "Joaquim da Costa",
+    "Miguel Giraldo",
+    "Constantino Pereira da Costa Monteiro"
+   ],
+   "resumo": "Em Junho de 1805 casaram em Adoufe Francisco da Costa, do lugar das Cales, em Lordello, e Anna Luiza, de Borbelinha, filha de Luis Fernandes Alves e de Maria Gomes.",
+   "texto": "Francisco da Costa, filho legítimo de outro Francisco da Costa e de Maria Carvalha, do lugar das Cales, freguesia de Santa Maria Magdalena de Lordello, e Anna Luiza, filha legítima de Luis Fernandes Alves e de Maria Gomes, do lugar de Borbelinha, desta freguesia de Sancta Maria de Adoufe, todos da comarca de Villa Real, Arcebispado de Braga, se receberam solenemente na presença de mim, Constantino Pereira da Costa Monteiro, Abade desta Igreja, em os [...] dias do mês de Junho de mil e oitocentos e cinco anos, dadas, dadas as três canónicas admoestações na forma do Concílio de Trento e Constituição deste Arcebispado, e não resultou impedimento algum, nem eu o sei, depois de corridos os banhos na freguesia de Santa Maria Magdalena de Lordello, de donde juntou certidão jurada e autêntica sem impedimento. Tiveram as bênçãos nupciais.\nForam testemunhas Joaquim da Costa, filho do dito Francisco da Costa e assistente em o lugar de Comhedo, desta freguesia, e Miguel Giraldo, do lugar [...] freguesia da Bi[...], desta comarca. Fiz e assinei, era ut supra.\nO Abade Constantino Pereira da Costa Monteiro\n[...] Joaquim + da Costa\nDe Miguel + Giraldo",
+   "margem": "Borbelinha.",
+   "seguro": "média",
+   "aviso": "O dia do casamento está coberto por manchas de tinta e não se lê. Também não se leem o lugar e a freguesia da testemunha Miguel Giraldo. A palavra «dadas» está repetida na passagem de página.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c6ae4269ea8c4fae9082b8017b889bc4?isRepresentation=false&selectedFile=53548963&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1807,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    126
+   ],
+   "pessoas": [
+    "Francisco Fernandes",
+    "Maria Bernarda",
+    "Anna Maria Fernandes",
+    "Joze Pereira",
+    "Thereza Pereira"
+   ],
+   "resumo": "Francisco Fernandes casou com Maria Bernarda, ambos de Gravellos, a 27 de Abril de 1807. Uma das testemunhas era criado do abade.",
+   "texto": "Francisco Fernandes, filho legítimo de Francisco Fernandes e de Anna Maria Fernandes, e Maria Bernarda, filha legítima de Joze Pereira e Thereza Pereira, todos do lugar de Gravellos, desta freguesia de Santa Maria de Adoufe, comarca de Villa Real, Arcebispado de Braga,\nse receberam solenemente na minha presença, o Padre Agostinho Joze Fernandes, cura desta mesma freguesia, em os vinte e sete dias do mês de Abril de mil e oitocentos e sete anos, dadas as três canónicas admoestações na forma do Sagrado Concílio Tridentino e Constituição deste Arcebispado, e não resultando impedimento algum, nem eu o sei. Tiveram as bênçãos nupciais.\nForam testemunhas Antonio Teixeira, da quinta do Assento de Adoufe, e Antonio Joze, criado do Reverendo Abade da mesma freguesia, e para constar fiz este termo que assinei no dia, mês e ano, era ut supra.\nO Padre Agostinho Joze Fernandes\nDe Antonio + Joze\nAntonio Teixeira",
+   "margem": "Gravellos.",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/c6ae4269ea8c4fae9082b8017b889bc4?isRepresentation=false&selectedFile=53548965&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

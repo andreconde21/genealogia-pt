@@ -1,0 +1,101 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Borbela, 1863–1878",
+  "freguesia": "Borbela",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "casamento",
+  "anos": [
+   1863,
+   1878
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL05/002/020",
+  "docId": "fdf7cc11d9c04259b597c253c1ec4d48",
+  "url": "https://digitarq.arquivos.pt/fileViewer/fdf7cc11d9c04259b597c253c1ec4d48?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1865,
+   "tipo": "casamento",
+   "numero": "5",
+   "imagens": [
+    12
+   ],
+   "pessoas": [
+    "Victorino Pereira Baptista",
+    "Manoel Baptista",
+    "Maria Thereza",
+    "Gracinda Rodrigues",
+    "Luiza Rodrigues",
+    "Antonio Alves Monteiro Novaes",
+    "Manoel Antonio Fernandes",
+    "João Rodrigues Mourão"
+   ],
+   "resumo": "Victorino Pereira Baptista, de 22 anos, casou com Gracinda Rodrigues, de 16, a 4 de Maio de 1865. Eram ambos de Ferreiros; ela era filha natural de Luiza Rodrigues. Ele assinou o nome.",
+   "texto": "Aos quatro dias do mês de Maio do ano de mil oitocentos e sessenta e cinco, nesta Igreja Paroquial de Santa Maria de Borbela, concelho de Vila Real, Arcebispado de Braga, perante mim, o Presbítero Antonio Alves Monteiro Novaes, Abade da mesma freguesia, compareceram os nubentes Victorino Pereira Baptista e Gracinda Rodrigues, aos quais sei serem os próprios, com todos os papéis do estilo correntes e com licença do Vigário Geral da Comarca, sem impedimento algum canónico ou civil para o casamento:\nele, de idade de vinte e dois anos, solteiro, filho legítimo de Manoel Baptista e de Maria Thereza, lavrador;\ne ela, de idade de dezasseis anos, solteira, filha natural de Luiza Rodrigues, ambos do lugar de Ferreiros, desta freguesia;\naos quais nubentes interroguei solenemente e, havido o seu mútuo consentimento por palavras de presente, se receberam por marido e mulher e os uni em matrimónio, precedendo a todo este ato conforme o rito da Santa Madre Igreja Católica Romana;\nsendo testemunhas presentes Manoel Antonio Fernandes, casado, jornaleiro, e João Rodrigues Mourão, solteiro, lavrador, ambos desta freguesia, aos quais sei serem os próprios.\nE para constar lavrei em duplicado este assento, que, depois de lido e conferido perante os cônjuges e testemunhas, com todos assinei. Era ut supra.\nO Cônjuge Victorino Pereira Baptista\nA rogo e como testemunhas: Manoel Antonio Fernandes, João Rodrigues Mourão\nO Abade Antonio Alves Monteiro Novaes",
+   "margem": "N.º 5. Dia 4, mês Maio, ano 1865. Victorino e Gracinda. Ferreiros.",
+   "seguro": "alta",
+   "aviso": "Na idade da noiva, dezasseis, há uma letra emendada a meio.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/fdf7cc11d9c04259b597c253c1ec4d48?isRepresentation=false&selectedFile=53557328&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1874,
+   "tipo": "casamento",
+   "numero": "2",
+   "imagens": [
+    46
+   ],
+   "pessoas": [
+    "Joze Joaquim Mourão",
+    "Maria Joaquina",
+    "Antonio Mourão",
+    "Maria Engracia",
+    "Manoel Moreira",
+    "Marianna Lopes",
+    "Antonio Alves Monteiro Novaes",
+    "Antonio Martins Ramadas",
+    "Francisco Alves Lopes"
+   ],
+   "resumo": "Joze Joaquim Mourão, carpinteiro da Relva, solteiro, de 27 anos, casou a 6 de Março de 1874 com Maria Joaquina, de 22 anos, de Varge. Os dois assinaram.",
+   "texto": "Aos seis dias do mês de Março do ano de mil oitocentos e setenta e quatro, nesta paroquial Igreja de Santa Maria de Borbela, concelho de Vila Real, Arcebispado de Braga, perante mim, o Presbítero Antonio Alves Monteiro Novaes, Abade da mesma freguesia, compareceram os nubentes Joze Joaquim Mourão e Maria Joaquina, os quais sei serem os próprios, com todos os papéis do estilo correntes e com licença e dispensa das três proclamações do Excelentíssimo Prelado da Diocese, sem impedimento algum canónico ou civil para o casamento;\nele, de idade de vinte e sete anos, solteiro, carpinteiro, filho legítimo de Antonio Mourão e Maria Engracia, do lugar da Relva;\ne ela, de idade de vinte e dois anos, solteira, filha legítima de Manoel Moreira e Marianna Lopes, do lugar de Varge;\nos quais interroguei solenemente e, havido o seu mútuo consentimento por palavras de presente, se receberam por marido e mulher e os uni em matrimónio, procedendo a todo este ato conforme o rito da Santa Madre Igreja Católica;\nsendo testemunhas presentes Antonio Martins Ramadas, casado, lavrador, da Relva, e Francisco Alves Lopes, solteiro, jornaleiro, de Parada de Cunhos, os quais sei serem os próprios.\nE para constar lavrei em duplicado este assento, que que [sic], depois de lido e conferido perante os cônjuges, com todos assinei. Era ut supra.\nOs cônjuges: Joze Joaquim Mourão, Maria Joaquina\nTestemunhas: De Francisco + Alves Lopes, Antonio Martins Teixeira Ramadas [?]\nO Abade Antonio Alves Monteiro Novaes",
+   "margem": "N.º 2. Dia 6 de Março de 1874. Joze e Maria. Varge.",
+   "seguro": "alta",
+   "aviso": "O último apelido na assinatura da testemunha Antonio Martins lê-se mal; no texto é Ramadas.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/fdf7cc11d9c04259b597c253c1ec4d48?isRepresentation=false&selectedFile=53557368&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1878,
+   "tipo": "casamento",
+   "numero": "3",
+   "imagens": [
+    57
+   ],
+   "pessoas": [
+    "Joze Joaquim Mourão",
+    "Maria Raquel",
+    "Maria Joaquina",
+    "Joze Alves Ferreira",
+    "Perpetua Dias Xavier",
+    "Antonio Alves Monteiro Novaes",
+    "Manoel Alves Fraga",
+    "Joze Martins"
+   ],
+   "resumo": "Joze Joaquim Mourão, viúvo de Maria Joaquina, casou com Maria Raquel, de 18 anos, a 10 de Abril de 1878. Eram parentes em quarto grau de consanguinidade e tiveram dispensa.",
+   "texto": "Aos dez dias do mês de Abril do ano de mil oitocentos e setenta e oito, nesta paroquial Igreja de Santa Maria de Borbela, concelho de Vila Real, Arcebispado de Braga, perante mim, o Presbítero Antonio Alves Monteiro Novaes, Abade da mesma freguesia, compareceram os nubentes Joze Joaquim Mourão, viúvo de Maria Joaquina, e Maria Raquel, os quais sei serem os próprios, com todos os papéis do estilo correntes, com dispensa Apostólica do parentesco de quarto grau de consanguinidade e com licença do Reverendo Juiz dos casamentos da Comarca de Braga para o casamento;\nela, de idade de dezoito anos, solteira, filha legítima de Joze Alves Ferreira e Perpetua Dias Xavier;\nos quais interroguei solenemente e, havido o seu mútuo consentimento por palavras de presente, se receberam por marido e mulher e os uni em matrimónio, procedendo a todo este ato conforme o rito da Santa Madre Igreja;\nsendo testemunhas presentes Manoel Alves Fraga, casado, lavrador, e Joze Martins, casado, jornaleiro, ambos do lugar da Timpeira, os quais sei serem os próprios.\nE para constar lavrei em duplicado este assento, que, depois de lido e conferido perante os cônjuges e testemunhas, com todos assinei. Era ut supra.\nOs cônjuges: Joze Joaquim Mourão\nA rogo e como testemunha: Manoel Alves Fraga\nDe Joze + Martins, uma cruz\nO Abade Antonio Alves Monteiro Novaes",
+   "margem": "N.º 3. Dia 10 de Abril de 1878. Joze e Maria. Varge.",
+   "seguro": "alta",
+   "aviso": "A página não dá a idade nem os pais do noivo.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/fdf7cc11d9c04259b597c253c1ec4d48?isRepresentation=false&selectedFile=53557366&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

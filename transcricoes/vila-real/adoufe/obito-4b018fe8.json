@@ -1,0 +1,125 @@
+{
+ "livro": {
+  "titulo": "Óbitos de Adoufe, 1710–1748",
+  "freguesia": "Adoufe",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "obito",
+  "anos": [
+   1710,
+   1748
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL02/003/025",
+  "docId": "4b018fe88ffe4e7c85db4e2a9c4e2f61",
+  "url": "https://digitarq.arquivos.pt/fileViewer/4b018fe88ffe4e7c85db4e2a9c4e2f61?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1710,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    3,
+    4
+   ],
+   "pessoas": [
+    "Belchior de Macedo",
+    "Violante",
+    "Brites",
+    "Marianna",
+    "Joam Taveyra de Magalhamis",
+    "Matheus Correia",
+    "Antonio Alves",
+    "Baltezar Joam",
+    "Domingos Barreyro",
+    "Antonio",
+    "Francisco Pimenta",
+    "Domingos Alves",
+    "Manoel de Azevedo Dias"
+   ],
+   "resumo": "Belchior de Macedo, morgado da quinta de Adoufe, morreu a 23 de Dezembro de 1710 com todos os sacramentos. Fez testamento: deixou as casas de Vila Real à filha Violante, com cinco missas por ano; umas casas pequenas, pegadas a essas, ao filho Jerónimo; vinho e dinheiro de foro à filha Brites; a quinta de Adoufe ao filho Duarte Teixeira; e à filha natural Marianna um souto, pão de foro e duas oliveiras, em paga das soldadas. O testamenteiro foi o primo João Taveira de Magalhães, de Vila Real.",
+   "texto": "Em os vinte e três dias do mês de Dezembro de mil e setecentos e dez anos faleceu, com todos os sacramentos, Belchior de Macedo, morgado da quinta de Adoufe. Fez testamento. Deixou que por sua alma lhe mandariam dizer três dias de missas gerais e um ofício geral; e que deixava a sua filha Violante as casas de Vila Real em as quais ele vivia.\nDisse mais que deixava a seu filho Jheronimo umas casas pequenas que estão pegado às acima ditas. Disse mais que deixava a sua filha Brites dez almudes de vinho e dezasseis tostões em dinheiro, de prazo para sempre, em casa de Matheus Correia, em Vila Real.\nDisse que as casas que deixava a sua filha Violante era com obrigação de ela mandar dizer em cada um ano cinco missas para sempre, às quais as ditas casas estão obrigadas já há muitos tempos.\nDisse que tinha uma filha natural por nome Marianna, à qual deixava o souto da Varge e dois alqueires de pão de foro para sempre em casa de Domingos Afonso Motta de Fortunho, e mais três em Agoas Santas, também para sempre; e mais duas oliveiras que estão no caminho de Borbelinha, aonde chamam as Bajoguas; e que tudo isto lhe deixava por suas soldadas, por ela o ter servido, e o que valesse de mais, que lho deixava pelo amor de Deus.\nDisse que deixava a sua quinta de Adoufe a seu filho Duarte Teyxeyra. Disse que deixava por seu testamenteiro a seu primo Joam Taveyra de Magalhamis, de Vila Real.\nForam testemunhas Antonio Alves, Baltezar Joam, Domingos Barreyro, Antonio Solteiro, Francisco Pimenta, Domingos Alves, todos do lugar do Couto. Fiz e assinei dia, mês e era ut supra.\nO Abade de Adoufe Manoel de Azevedo Dias",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "O nome «Joam» do testamenteiro está em parte debaixo de um borrão, mas a parte de baixo das letras lê-se. «Baltezar Joam» está sem vírgula: pode ser um homem ou dois. O assento não diz quem era a mulher de Belchior.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/4b018fe88ffe4e7c85db4e2a9c4e2f61?isRepresentation=false&selectedFile=53545300&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1723,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    37
+   ],
+   "pessoas": [
+    "Jerónimo Teixeira",
+    "Belchior de Macedo",
+    "Manoel de Azevedo Dias"
+   ],
+   "resumo": "Jerónimo Teixeira, filho de Belchior de Macedo, já falecido, morreu a 12 de Dezembro de 1723 «de um perigo», com a penitência e a extrema-unção, e foi sepultado dentro da igreja.",
+   "texto": "Em os doze dias do mês de Dezembro de mil e setecentos e vinte e três anos faleceu de um perigo Jerónimo Teixeira, filho de Belchior de Macedo já defunto, com o sacramento da penitência e sagrada comunhão — digo, penitência e extrema-unção.\nEstá sepultado dentro na igreja; fiz e assinei, dia, mês e era ut supra.\nManoel de Azevedo Dias",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "O princípio do nome do mês está debaixo de um borrão, mas lê-se «-zembro». O assento não diz o nome da mãe.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/4b018fe88ffe4e7c85db4e2a9c4e2f61?isRepresentation=false&selectedFile=53545232&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1741,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    78,
+    79
+   ],
+   "pessoas": [
+    "Belchior de Macedo",
+    "Dona Arcângela",
+    "Duarte Teixeira de Macedo",
+    "Dona Brites de Macedo",
+    "Jerónimo Teixeira",
+    "Dona Violante",
+    "Domingos Alves Pimenta",
+    "Manoel",
+    "Francisco"
+   ],
+   "resumo": "Dona Violante, solteira, filha de Belchior de Macedo e de Dona Arcângela, que foram moradores em Vila Real, freguesia de São Pedro Velho, morreu em Adoufe a 2 de Agosto de 1741 com todos os sacramentos. Por testamento de palavra deixou as suas casas e quintal da rua do Pioledo, em Vila Real, aos irmãos Duarte Teixeira de Macedo e Dona Brites de Macedo, em vida deles, e por morte de ambos ao sobrinho Jerónimo Teixeira, filho da irmã Dona Manoela, de Provesende, com encargo de cinco missas rezadas por ano.",
+   "texto": "Em os vinte — e digo, em os dois — dias do mês de Agosto de mil e setecentos e quarenta e um anos faleceu, com todos os sacramentos, Dona Violante, solteira, filha que ficou de Belchior de Macedo e de sua mulher Dona Arcângela, moradores que foram em Vila Real, freguesia de São Pedro Velho, e faleceu nesta freguesia de Santa Maria de Adoufe, aonde está sepultada. Fez testamento por palavra; deixou as suas casas com seu quintal que tinha em Vila Real, na rua do Pioledo, a seus irmãos Duarte Teixeira de Macedo e a Dona Brites de Macedo, isto em suas vidas; e por morte deles ambos as deixava a seu sobrinho Jerónimo Teixeira, filho de sua irmã Dona Manoela, da vila de Provesende.\nE lhas deixava na forma acima, com encargo de cinco missas rezadas todos os anos, cuja obrigação tinha também ela testadora.\nTestemunhas: o Padre António de Barros, do lugar de Comhedo; António Pires; André Pires; Domingos Alves Pimenta; Manoel e Francisco, solteiros, filhos de Domingos Barreiro; António, solteiro, filho de Domingas Fernandes, viúva; todos do lugar do Couto desta freguesia de Santa Maria de Adoufe.\nFiz este termo, que assinei, dia, mês, era ut supra.\nO Coadjutor António Alves de Meireles",
+   "margem": "Missas do uso ditas",
+   "seguro": "alta",
+   "aviso": "O escrivão começou a escrever «vinte» e emendou para «dois».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/4b018fe88ffe4e7c85db4e2a9c4e2f61?isRepresentation=false&selectedFile=53545270&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1748,
+   "tipo": "obito",
+   "numero": "",
+   "imagens": [
+    98
+   ],
+   "pessoas": [
+    "Marianna",
+    "João Gonçalves",
+    "Marianna Teixeira"
+   ],
+   "resumo": "Marianna, solteira, maior de 25 anos, filha de João Gonçalves e Marianna Teixeira, do lugar de Outeiro, freguesia de Borbela, vivia na quinta de Adoufe. Morreu a 20 de Julho de 1748 com os sacramentos, sem testamento, e foi sepultada dentro da igreja.",
+   "texto": "Em os vinte dias do mês de Julho de mil e setecentos e quarenta e oito anos faleceu, com os sacramentos necessários, Marianna, solteira, maior de vinte e cinco anos, filha que ficou de João Gonçalves e de sua mulher Marianna Teixeira, do lugar de Outeiro, freguesia de Santa Maria de Borbela, e assistente na quinta de Adoufe desta freguesia.\nNão fez testamento; está sepultada dentro da igreja; e para constar fiz este termo. Eu, o Padre António Alves de Meireles, cura desta igreja, o qual assinei hoje, dia, mês e era ut supra.\nO Padre António Alves de Meireles",
+   "margem": "[Notas cortadas pela costura do livro; ilegíveis.]",
+   "seguro": "alta",
+   "aviso": "As notas à margem estão metidas na costura e não se leem.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/4b018fe88ffe4e7c85db4e2a9c4e2f61?isRepresentation=false&selectedFile=53545289&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

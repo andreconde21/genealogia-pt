@@ -1,0 +1,49 @@
+{
+ "livro": {
+  "titulo": "Batismos de Peredo, 1680–1728",
+  "freguesia": "Peredo",
+  "concelho": "Macedo de Cavaleiros",
+  "distrito": "Bragança",
+  "tipo": "batismo",
+  "anos": [
+   1680,
+   1728
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBM/PRQ/MCD24/001/0003M",
+  "docId": "f8fb74d4559345698b5c85b6f6dcdd29",
+  "url": "https://digitarq.arquivos.pt/fileViewer/f8fb74d4559345698b5c85b6f6dcdd29?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1718,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    119,
+    120
+   ],
+   "pessoas": [
+    "Maria",
+    "Francisco Luis",
+    "Izabel Pinheira",
+    "Matheus Luis",
+    "Margaria Alves",
+    "Domingos Luis Caldeira",
+    "Maria Luis Pinheira",
+    "Domingos Martins da Rocha",
+    "Maria Rodrigues",
+    "Domingos da Rocha Castro"
+   ],
+   "resumo": "Maria nasceu a 2 de agosto de 1718 e foi batizada no dia 9, filha de Francisco Luis e Izabel Pinheira. Os avós maternos eram Domingos Luis Caldeira e Maria Luis Pinheira; a seguir a eles vem o lugar de Val de Gouvinhas, da Torre de Dona Chamas.",
+   "texto": "Maria, filha legítima de Francisco Luis e sua mulher Izabel Pinheira, nasceu aos dois dias do mês de agosto da era de mil e setecentos e oitenta [à margem: digo dezoito], e foi batizada por mim, o vigário Domingos da Rocha Castro, aos nove dias do mesmo mês.\nSão seus avós paternos Matheus Luis e sua mulher Margaria Alves, e maternos Domingos Luis Caldeira e sua mulher Maria Luis Pinheira, de lugar de Val de Gouvinhas, da Torre de Dona Chamas, bispado de Miranda.\nPadrinhos: Domingos Martins da Rocha e Maria Rodrigues, solteira, filha de João Rodrigues. E por verdade fiz este que assino. Testemunhas: Simão Luis e João Cordeira. Mês, era ut supra.\nO vigário Domingos da Rocha Castro\nSimão Luis\nJoão Cordeiro",
+   "margem": "Maria\nDigo dezoito",
+   "seguro": "alta",
+   "aviso": "O padre escreveu no texto «mil e setecentos e oitenta» e corrigiu à margem para «dezoito». O dia do nascimento, «dois», está escrito por cima de outra palavra. No apelido da mãe parece haver uma pinta de i a mais («Pirinheira»); o da avó lê-se «Pinheira».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f8fb74d4559345698b5c85b6f6dcdd29?isRepresentation=false&selectedFile=38514403&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

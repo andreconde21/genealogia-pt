@@ -1,0 +1,76 @@
+{
+ "livro": {
+  "titulo": "Batismos de Santa Justa, 1860–1911",
+  "freguesia": "Santa Justa",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "batismo",
+  "anos": [
+   1860,
+   1911
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE19/001/00057",
+  "docId": "b4d3f20ca4664687a415e7607d4136ae",
+  "url": "https://digitarq.arquivos.pt/fileViewer/b4d3f20ca4664687a415e7607d4136ae?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1861,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    54
+   ],
+   "pessoas": [
+    "Luis Antonio",
+    "Manoel de Sá",
+    "Maria das Dores",
+    "Antonio de Sá",
+    "Maria Joaquina",
+    "Manoel Antonio Romano",
+    "Maria Paula",
+    "Maria Francisca",
+    "Manoel Antonio Trindade"
+   ],
+   "resumo": "Luis Antonio nasceu a 1 de agosto de 1861 e foi batizado no dia 24 em Santa Justa, filho de Manoel de Sá, jornaleiro, e de Maria das Dores. À margem alguém escreveu «Morto».",
+   "texto": "Aos vinte quatro dias do mês de agosto do ano de mil oitocentos e sessenta e um, pelas sete horas da manhã, na igreja paroquial de Santa Justa, concelho e distrito eclesiástico da villa de Alfandega da Fé, diocese de Braga, eu, o presbítero Manoel Antonio Trindade, encomendado da mesma freguesia, batizei solenemente e pus os Santos Óleos a uma criança do sexo masculino a que dei o nome de Luis Antonio, que nasceu às onze horas do dia primeiro do mês de agosto do ano de mil oitocentos e sessenta e um;\nfilho legítimo de Manoel de Sá, de profissão jornaleiro, e Maria das Dores, recebidos nesta freguesia de Santa Justa e nela moradores;\nneto paterno de Antonio de Sá e Maria Joaquina, e materno de Manoel Antonio Romano e Maria Paula.\nPadrinho Luis Antonio, lavrador, solteiro, morador na Eucisia; madrinha Maria Francisca, solteira, moradora nesta freguesia, aos quais todos conheço serem os próprios.\nE para constar lavrei em duplicado o presente assento de batismo, que, depois de ser lido e conferido perante os padrinhos, comigo assinaram. Era ut supra.\nOs padrinhos: Luis + Antonio\nMaria Francisca\nO presbítero Manoel Antonio Trindade",
+   "margem": "N.º 2 [riscado; ao lado: 1]\nDia 24\nMês agosto\nAno 1861\nMorto",
+   "seguro": "alta",
+   "aviso": "O registo não diz se as onze horas do nascimento eram da manhã ou da noite.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/b4d3f20ca4664687a415e7607d4136ae?isRepresentation=false&selectedFile=37873219&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1910,
+   "tipo": "batismo",
+   "numero": "3",
+   "imagens": [
+    222,
+    223
+   ],
+   "pessoas": [
+    "Carolino dos Santos",
+    "Diogo Arestides",
+    "Adelina do Nascimento",
+    "Antonio Joaquim Salgueiro",
+    "Ricardina Beatriz",
+    "Manoel Ignacio",
+    "Joanna Flores",
+    "Horacio Augusto",
+    "Francelina Roboredo"
+   ],
+   "resumo": "Carolino dos Santos nasceu em Santa Justa a 29 de Julho de 1910, filho dos jornaleiros Diogo Arestides e Adelina do Nascimento. As notas à margem dizem que casou com Elisa Augusta em 1933, que ela morreu no dia 13 (nota de 14 de Setembro de 1977) e que ele morreu em Vilarelhos no dia 6 (nota de 7 de Março de 1984).",
+   "texto": "Aos quinze dias do mês de Agosto do ano de mil novecentos e dez, nesta igreja paroquial de Santa Justa, concelho de Alfandega da Fé, diocese de Bragança, batizei solenemente um indivíduo do sexo masculino, a quem dei o nome de Carolino dos Santos, que nasceu nesta freguesia às sete horas da tarde do dia vinte nove do mês de Julho do ano supra, filho legítimo de Diogo Arestides, natural desta freguesia, e de Adelina do Nascimento, natural da Eucisia, deste concelho e diocese, jornaleiros, recebidos, paroquianos e moradores nesta freguesia,\nneto paterno de Antonio Joaquim Salgueiro e Ricardina Beatriz e materno de Manoel Ignacio e Joanna Flores.\nForam padrinhos Horacio Augusto e Francelina Roboredo, solteiros, proprietários, os quais todos sei serem os próprios.\nE para constar lavrei em duplicado este assento que assino. Era ut supra, digo, depois de lido e conferido perante os padrinhos, o assino com eles. Era ut supra.\nO Padrinho Horacio Augusto\nA Madrinha Francelina Roboredo\nO Pároco Raphael dos Santos Amiães [?]",
+   "margem": "N.º 3. Carolino dos Santos.\nCasou com Elisa Augusta em 10 de Fevereiro de 1933. Registo de casamento n.º 4. Alfândega da Fé, aos 11 de Fevereiro de 1933. O conservador [assinatura]\nN.º 2. O casamento averbado sob o n.º 1 foi dissolvido por óbito da mulher em 13. Assento n.º 53 de óbito. Em 14 de Setembro de 1977. O ajudante em exercício [assinatura]\nN.º 3. Faleceu na freguesia de Vilarelhos, concelho de Alfândega da Fé, em 6. Assento 17 de óbito. Em 7 de Março de 1984. A escriturária [assinatura]",
+   "seguro": "alta",
+   "aviso": "As notas das mortes dão só o dia; o mês e o ano são os da data em que foram escritas. O último apelido do pároco é duvidoso.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/b4d3f20ca4664687a415e7607d4136ae?isRepresentation=false&selectedFile=37873387&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "livro": {
+  "titulo": "Batismos de Mateus, 1908–1911",
+  "freguesia": "Mateus",
+  "concelho": "Vila Real",
+  "distrito": "Vila Real",
+  "tipo": "batismo",
+  "anos": [
+   1908,
+   1911
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADVRL/PRQ/PVRL15/001/005B",
+  "docId": "09d07697f27b412ba72748ed8ed2971c",
+  "url": "https://digitarq.arquivos.pt/fileViewer/09d07697f27b412ba72748ed8ed2971c?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1908,
+   "tipo": "batismo",
+   "numero": "43",
+   "imagens": [
+    15
+   ],
+   "pessoas": [
+    "Maria Emilia",
+    "Manoel Fernandes",
+    "Filomena dos Santos Cardão",
+    "Julio Fernandes",
+    "Anna Taveira",
+    "Bento Baptista Cardão",
+    "Luiza Barbosa",
+    "Manoel Vaz",
+    "Maria Luiza Cardão",
+    "Antonio Affonso Tavares"
+   ],
+   "resumo": "Maria Emilia nasceu no lugar da Preguiça, Matheus, a 26 de Novembro de 1908, às onze da noite, filha do jornaleiro Manoel Fernandes e de Filomena dos Santos Cardão. O padrinho trabalhava na Estação de Villa Real.",
+   "texto": "Aos seis dias do mês de Dezembro do ano de mil novecentos e oito, nesta Igreja paroquial de São Martinho de Matheus, Concelho de Villa Real, diocese de Braga, batizei solenemente um indivíduo do sexo feminino, a quem dei o nome de Maria Emilia, que nasceu no lugar da Preguiça, desta freguesia, às onze horas da noite do dia vinte e seis do mês de Novembro do ano de mil novecentos e oito, filha legítima de Manoel Fernandes, jornaleiro, e Filomena dos Santos Cardão, naturais desta freguesia, aqui recebidos e dela paroquianos, moradores no dito lugar;\nneta paterna de Julio Fernandes e Anna Taveira, e materna de Bento Baptista Cardão e Luiza Barbosa.\nForam padrinhos Manoel Vaz [?], solteiro, empregado trabalhador na Estação de Villa Real, e Maria Luiza Cardão, casada, moradora em Abbambres, os quais sei serem os próprios.\nE para constar lavrei em duplicado este termo, que, depois de lido e conferido perante os padrinhos, comigo não assinaram por não saberem escrever. Era ut supra.\nO pároco Antonio Affonso Tavares",
+   "margem": "N.º 43. Maria Emilia. Preguiça.",
+   "seguro": "média",
+   "aviso": "O apelido do padrinho, curto e no fim da linha, parece «Vaz», mas não é seguro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/09d07697f27b412ba72748ed8ed2971c?isRepresentation=false&selectedFile=53583157&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

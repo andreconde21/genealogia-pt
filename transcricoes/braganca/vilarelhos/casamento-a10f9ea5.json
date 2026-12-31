@@ -1,0 +1,103 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Vilarelhos, 1791–1857",
+  "freguesia": "Vilarelhos",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "casamento",
+  "anos": [
+   1791,
+   1857
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE19/002/00001",
+  "docId": "a10f9ea5fde74140bed38c4bc76434f8",
+  "url": "https://digitarq.arquivos.pt/fileViewer/a10f9ea5fde74140bed38c4bc76434f8?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1827,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    73
+   ],
+   "pessoas": [
+    "Luis José",
+    "Eufrazia Maria",
+    "Antonio Fernandes",
+    "Anna Maria",
+    "Clemente de Souza",
+    "Bernarda",
+    "Diogo Felix",
+    "Luis Lopes",
+    "José Camelo",
+    "João Felix de Morais"
+   ],
+   "resumo": "Luís José e Eufrásia Maria, ambos de Vilarelhos, casaram a 1 de outubro de 1827. A data não está no texto do assento, só numa declaração à margem.",
+   "texto": "Luis José, filho de Antonio Fernandes e de sua mulher Anna Maria, com sua esposa Eufrazia Maria, filha de Clemente de Souza e de sua mulher Bernarda, todos desta freguesia de São Tomé de Vilarelhos;\ndepois de corridos os banhos e feitas todas as diligências que manda o Ritual Romano, se receberam por marido e mulher, com palavras de presente, em face eclésia, na minha presença, o Padre João Felix de Morais, cura atual desta freguesia, e das testemunhas abaixo assinadas. Tiveram bênçãos.\nForam testemunhas presentes Diogo Felix, Luis Lopes e José Camelo, todos desta freguesia, todos casados. E para constar fiz este termo, que assinei, dia, mês, era ut supra.\nDiogo Fellis\nLuis Lopes\nDe José + Camelo\nO cura João Felix de Morais",
+   "margem": "Contraentes: Luis José e Eufrazia\nDeclaro que se receberam no dia primeiro de outubro da era de mil oitocentos e vinte e sete",
+   "seguro": "alta",
+   "aviso": "A data do casamento só está na nota à margem, em tinta sumida.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a10f9ea5fde74140bed38c4bc76434f8?isRepresentation=false&selectedFile=37872468&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1846,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    110
+   ],
+   "pessoas": [
+    "Luiz José",
+    "Maria dos Prazeres",
+    "Antonio Manoel",
+    "Maria de Deos",
+    "Francisca da Anunciação",
+    "José Ignacio",
+    "Antonio Luiz de Azevedo"
+   ],
+   "resumo": "Luís José e Maria dos Prazeres casaram em Vilarelhos a 11 de maio de 1846. Só é dito o nome da mãe da noiva, Francisca.",
+   "texto": "Luiz José, filho legítimo de Antonio Manoel e de Maria de Deos, desta freguesia, e Maria dos Prazeres, filha de Francisca da Anunciação [?], desta mesma freguesia;\nao depois de tidos [?] os banhos à estação da missa conventual de três dias festivos, de que não resultou impedimento algum canónico ou civil, em o dia onze de maio da era de mil oitocentos quarenta e seis se receberam por marido e mulher (in facie ecclesiae) e na minha presença, o Padre Antonio Luiz de Azevedo, vigário desta freguesia de São Tomé de Vilarelhos, e das testemunhas Felizardo José, casado, da freguesia de Santa Justa, José Ignacio e Maria do Carmo Ameno [?], desta freguesia.\nE para constar fiz este termo em o dia, mês e ano ut supra.\nDe Felizardo + José\nDe José + Ignacio\nO vigário Antonio Luiz de Azevedo\nJosé + Ignacio",
+   "margem": "1846\nContraentes: Luiz José e Maria do Espírito Santo",
+   "seguro": "média",
+   "aviso": "A noiva é Maria dos Prazeres no texto, mas Maria do Espírito Santo na nota à margem. São duvidosos o segundo nome da mãe da noiva (Anunciação ou Assunção) e o apelido Ameno.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a10f9ea5fde74140bed38c4bc76434f8?isRepresentation=false&selectedFile=37872505&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1847,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    110
+   ],
+   "pessoas": [
+    "Diogo Feliz",
+    "Maria Rita",
+    "Manoel Meirelles",
+    "Joaquina Pinheira",
+    "Luiz Fernandes",
+    "Eufrazia Maria",
+    "Luiz",
+    "Francisco Manoel Sobral",
+    "Francisco José Machado",
+    "Antonio Luiz de Azevedo"
+   ],
+   "resumo": "Diogo Félix e Maria Rita casaram em Vilarelhos a 9 de julho de 1847. Ele era filho de Manoel Meirelles e de Joaquina, da freguesia de Agrobom; ela, de Luiz Fernandes e Eufrazia Maria. Os apelidos dos pais leem-se mal.",
+   "texto": "Diogo Feliz, filho legítimo de Manoel Meirelles [?] e de Joaquina Pinheira [?], da freguesia de São Miguel de Agrobom, e aquele desta de São Tomé de Vilarelhos; e sua esposa Maria Rita, filha legítima de Luiz Fernandes [?] e de Eufrazia Maria, ambos desta freguesia;\nao depois de tidos [?] os banhos à estação da missa conventual de três dias festivos, de que não resultou impedimento algum canónico ou civil, em o dia nove de julho da era de mil oitocentos quarenta e sete se receberam por marido e mulher, por palavras de presente (in facie ecclesiae), na minha presença [à margem: Padre Antonio Luiz de Azevedo, vigário da dita freguesia] e das testemunhas Francisco Manoel Sobral, casado, e Francisco José Machado, casado, e ambos desta freguesia.\nE para constar fiz este termo em o dia, mês e ano ut supra.\nO vigário Antonio Luiz de Azevedo",
+   "margem": "1847\nPadre Antonio Luiz de Azevedo, vigário da dita freguesia",
+   "seguro": "média",
+   "aviso": "A tinta está muito sumida nas primeiras linhas e há uma marca de água por cima dos nomes. São duvidosos os apelidos Meirelles, Pinheira e Fernandes.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/a10f9ea5fde74140bed38c4bc76434f8?isRepresentation=false&selectedFile=37872505&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "livro": {
+  "titulo": "Batismos de Vilarelhos, 1845–1911",
+  "freguesia": "Vilarelhos",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "batismo",
+  "anos": [
+   1845,
+   1911
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE19/001/00056",
+  "docId": "9e19cdb1d223404080306646f96957cd",
+  "url": "https://digitarq.arquivos.pt/fileViewer/9e19cdb1d223404080306646f96957cd?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1864,
+   "tipo": "batismo",
+   "numero": "4",
+   "imagens": [
+    119
+   ],
+   "pessoas": [
+    "Luciano Alberto",
+    "Diogo Meirelles",
+    "Maria Rita Fernandes",
+    "Manoel Meirelles",
+    "Luis Fernandes",
+    "Eufrazia Maria",
+    "Manoel Antonio Romano"
+   ],
+   "resumo": "Luciano Alberto nasceu em Villarelhos a 15 de Junho de 1864, às cinco da manhã, filho do lavrador Diogo Meirelles e de Maria Rita Fernandes. Uma nota à margem, datada de 18 de Setembro de 1955, diz que morreu nesse dia em Vilarelhos.",
+   "texto": "Aos vinte quatro dias do mês de Junho do ano de mil e oitocentos e sessenta e quatro, nesta Igreja Paroquial de São Thome de Villarelhos, concelho de Alfandiga da Fé, Diocese de Braga, eu, o Encomendado Manoel Antonio Romano, batizei solenemente uma criança do sexo masculino, a quem dei o nome de Luciano Alberto, e que nasceu nesta freguesia às cinco horas da manhã do dia quinze de Junho do ano de mil e oitocentos e sessenta e quatro, filho legítimo de Diogo Meirelles, lavrador, e Maria Rita Fernandes, naturais desta freguesia, moradores e paroquianos da mesma;\nneto paterno de Manoel Meirelles e de Joaquina Pinheira [?], e materno de Luis Fernandes e Eufrazia Maria [continua noutra página]",
+   "margem": "N.º 4. Luciano Alberto.\nFaleceu hoje na freguesia de Vilarelhos, deste concelho. Registo de óbito n.º 118 do ano corrente. Alf.ª da Fé, 18/9/1955. O Conservador [assinatura]",
+   "seguro": "média",
+   "aviso": "O fim do assento, com os padrinhos, está na página seguinte, que não está nas imagens. A última letra do apelido da avó paterna (Pinheira ou Pinheiro) está borrada.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9e19cdb1d223404080306646f96957cd?isRepresentation=false&selectedFile=37873518&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1869,
+   "tipo": "batismo",
+   "numero": "10",
+   "imagens": [
+    168
+   ],
+   "pessoas": [
+    "Rozelina da Conceição",
+    "Luis Joze Correia",
+    "Maria Florenda",
+    "Antonio Manoel",
+    "Maria de Deus",
+    "avô incógnito",
+    "Francisca Florinda",
+    "Gregorio da Paixão Moreira",
+    "Emilia",
+    "Manoel Antonio Romano"
+   ],
+   "resumo": "Rozelina da Conceição nasceu em Villarelhos a 6 de Julho de 1869, à uma da noite, filha dos proprietários Luis Joze Correia e Maria Florenda. O avô materno é dado como incógnito.",
+   "texto": "Aos trinta e um dias do mês de Julho do ano de mil e oitocentos e sessenta e nove, nesta Igreja Paroquial de São Thome de Villarelhos, concelho de Alfandiga da Fé, Diocese de Braga, batizei solenemente um indivíduo do sexo feminino, a quem dei o nome de Rozelina da Conceição, que nasceu nesta freguesia à uma hora da noite do dia seis do mês de Julho do ano de mil e oitocentos e sessenta e nove, filha legítima de Luis Joze Correia, proprietário, natural desta freguesia, e de Maria Florenda, proprietária, natural da mesma freguesia, foram recebidos nesta Igreja, paroquianos e moradores neste lugar;\né neto paterno de Antonio Manoel e Maria de Deus, e materno de avô incógnito e de Francisca Florinda.\nFoi padrinho Gregorio da Paixão Moreira, solteiro, proprietário, e madrinha Emilia, viúva, proprietária, os quais todos sei serem os próprios.\nE para constar lavrei em duplicado este assento, que, depois de ser lido e conferido perante os os padrinhos, ele comigo assinou. Era ut supra.\nO Padrinho [espaço em branco]\nA madrinha não assinou por não saber escrever.\nO Encomendado Manoel Antonio Romano",
+   "margem": "N.º 10. Rozelinda da Conceição.",
+   "seguro": "alta",
+   "aviso": "O nome da criança está escrito Rozelina no texto e Rozelinda à margem. O lugar da assinatura do padrinho está em branco.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9e19cdb1d223404080306646f96957cd?isRepresentation=false&selectedFile=37873567&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1885,
+   "tipo": "batismo",
+   "numero": "2",
+   "imagens": [
+    305
+   ],
+   "pessoas": [
+    "Flora Maria dos Anjos",
+    "Antonia Bernardina",
+    "Jeronimo Joze de Amaral",
+    "Luis de Amaral",
+    "Anna Luiza",
+    "Joze Castelobranco",
+    "Maria Clara",
+    "Francisco Antonio Pereira de Lemos",
+    "Flora Pereira de Lemos"
+   ],
+   "resumo": "Flora Maria dos Anjos nasceu em Villarelhos a 2 de janeiro de 1885, às seis da manhã, e foi batizada a 23 de fevereiro. A mãe era jornaleira; o ofício do pai está escrito «muleiro» [?].",
+   "texto": "Aos vinte três dias do mês de fevereiro do ano de mil e oitocentos e oitenta e cinco, nesta igreja paroquial de São Thome de Villarelhos, concelho de Alfandega da Fé, bispado de Bragança, batizei solenemente um indivíduo do sexo feminino, a quem dei o nome de Flora Maria dos Anjos, que nasceu nesta freguesia às seis horas da manhã do dia dois do mês de janeiro do supradito ano;\nfilha legítima de Jeronimo Joze de Amaral, muleiro [?], e de Antonia Bernardina, jornaleira, naturais desta freguesia, e na mesma foram recebidos e nela são paroquianos e moradores;\né neta paterna de Luis de Amaral e de Anna Luiza, e materna de Joze Castelobranco e Maria Clara.\nForam padrinhos Francisco Antonio Pereira de Lemos, casado, e Flora Pereira de Lemos, solteira, os quais todos sei serem os próprios.\nE para constar lavrei em duplicado este assento, que, depois de ser lido e conferido perante os padrinhos, não assinou a madrinha por não\n[continua noutra página]",
+   "margem": "N.º 2\nFlora Maria",
+   "seguro": "alta",
+   "aviso": "O fim do assento está na página seguinte, que não está nas imagens. O ofício do pai (muleiro ou moleiro) fica por decidir.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9e19cdb1d223404080306646f96957cd?isRepresentation=false&selectedFile=37873704&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1897,
+   "tipo": "batismo",
+   "numero": "6",
+   "imagens": [
+    483,
+    484
+   ],
+   "pessoas": [
+    "Benjamim",
+    "Olympia dos Santos",
+    "Verginia Roza",
+    "João Manuel",
+    "Maria Roza",
+    "Francisco Antonio",
+    "Antonia Marcelina",
+    "Domingos Antonio Vieira"
+   ],
+   "resumo": "Verginia Roza nasceu em Villarelhos a 15 de maio de 1896 e foi batizada a 11 de fevereiro de 1897. Os pais eram jornaleiros; os avós maternos ignoram-se. As notas à margem dizem que casou com José Felix a 20 de Maio de 1914 e que morreu em Vilarelhos a 6 de Maio de 1956.",
+   "texto": "Aos onze dias do mês de fevereiro de mil oitocentos noventa e sete, nesta igreja paroquial de São Thomé de Villarelhos, concelho de Villa Flor, diocese de Bragança, batizei solenemente, com licença do Reverendo Arcipreste, um indivíduo do sexo feminino a quem dei o nome de Verginia Roza, que nasceu nesta freguesia às quatro horas da tarde do dia quinze de maio de mil oitocentos noventa e seis,\nfilha legítima de Benjamim e de Olympia dos Santos, jornaleiros, naturais desta freguesia e nela recebidos,\nneta paterna de João Manuel, natural de Lagoa, e de Maria Roza, natural desta freguesia, e materna ignoram-se.\nForam seus padrinhos, que sei serem os próprios, Francisco Antonio, solteiro, jornaleiro, e Antonia Marcelina, solteira, jornaleira, ambos de Villarelhos.\nE para constar mandei lavrar em duplicado este assento que, depois de lido e conferido perante os padrinhos, o não assinam por não saberem escrever. Era ut supra.\nO Pároco Domingos Antonio Vieira [?]",
+   "margem": "N.º 6. Verginia Roza.\nFaleceu hoje na freguesia de Vilarelhos, deste concelho. Reg.º de óbito n.º 63 [?] do ano corrente desta Conservatória. Alf.ª da Fé, 6/5/1956 [?]. O Conservador [assinatura]\nCasou com José Felix, então de vinte e oito [?] anos, natural de [...]hedes [?], filho de João de Morais [?] e de Maria do Patrocínio [?], na Conservatória de Alfândega da Fé, no dia vinte de Maio de mil novecentos e quatorze. Assento casamento quarenta e três de mil novecentos e quatorze. Em dezasseis [?] de Setembro de mil novecentos sessenta e cinco [?]. O Conservador [assinatura]",
+   "seguro": "alta",
+   "aviso": "Nas notas à margem são duvidosos o número do registo de óbito, a idade, a naturalidade e os nomes dos pais de José Felix, e a data da nota do casamento. O apelido do pároco (Vieira) é provável. O último algarismo do ano da morte lê-se mal nesta página; a nota no batismo do marido diz 1956.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9e19cdb1d223404080306646f96957cd?isRepresentation=false&selectedFile=37873882&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1908,
+   "tipo": "batismo",
+   "numero": "5",
+   "imagens": [
+    655,
+    656
+   ],
+   "pessoas": [
+    "Manoel Jose",
+    "Luciano Alberto",
+    "Rosalina d'Assumpção",
+    "Diogo Feliz",
+    "Maria Rita",
+    "Luiz Jose",
+    "Maria do Espirito Santo",
+    "Manoel Mota",
+    "Amelia da Encarnação"
+   ],
+   "resumo": "Manoel Jose nasceu em Villarelhos a 18 de Fevereiro de 1908, filho dos proprietários Luciano Alberto e Rosalina d'Assumpção. As notas à margem dizem que casou a 22 de Setembro de 1930 com Laura da Conceição, de 17 anos, e que morreu em Vilarelhos num dia 13 (nota de 14 de Abril de 198[?]).",
+   "texto": "Ao primeiro dia do mês de Março do ano de mil novecentos e oito, nesta igreja paroquial de São Thomé de Villarelhos, concelho de Alfandega da Fé, diocese de Bragança, batizei solenemente um indivíduo do sexo masculino, a quem dei o nome de Manoel Jose, que nasceu nesta freguesia às onze horas do dia dezoito do mês de Fevereiro do ano supra, filho legítimo de Luciano Alberto e de Rosalina d'Assumpção, recebidos, proprietários, naturais, paroquianos e moradores nesta freguesia;\nneto paterno de Diogo Feliz e Maria Rita, e materno de Luiz Jose e Maria do Espirito Santo.\nForam seus padrinhos Manoel do Nascimento, digo, Manoel Mota, casado, e sua filha Amelia da Encarnação, os quais todos sei serem os próprios.\nE para constar lavrei em duplicado este assento, que, depois de lido e conferido perante os padrinhos, o assino só com o padrinho, por a madrinha não saber escrever. Era ut supra.\nO Padrinho Manoel Jose Correia [?] Motta\nO Pároco Raphael dos Santos Amiães",
+   "margem": "N.º 5. Manoel Jose.\nN.º 1 — Casou com Laura da Conceição, então de dezassete anos, natural de Eucísia, filha de Aristides Diogo e de Adelina do Nascimento, nesta Conservatória, no dia vinte e dois de Setembro de mil novecentos e trinta. Assento quarenta e seis desta Conservatória, de mil novecentos e trinta. Em vinte e dois de Outubro de mil novecentos e sessenta e dois. A ajudante Maria Isabel Baptista Trigo.\nN.º 2 — Faleceu na freguesia de Vilarelhos, deste concelho, em 13. Assento n.º 23 de óbito. Em 14 de Abril de 198[?]. O ajudante [...] Trigo.",
+   "seguro": "alta",
+   "aviso": "O último algarismo do ano da nota do óbito está tapado; a nota dá só o dia da morte (13). Na assinatura do padrinho, «Correia» é o desdobrar provável de uma abreviatura.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/9e19cdb1d223404080306646f96957cd?isRepresentation=false&selectedFile=37874054&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

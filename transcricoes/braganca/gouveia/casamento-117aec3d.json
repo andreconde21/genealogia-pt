@@ -1,0 +1,49 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Gouveia, 1891–1911",
+  "freguesia": "Gouveia",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "casamento",
+  "anos": [
+   1891,
+   1911
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE07/002/00018",
+  "docId": "117aec3d4b964cb8965d276ad080feb0",
+  "url": "https://digitarq.arquivos.pt/fileViewer/117aec3d4b964cb8965d276ad080feb0?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1902,
+   "tipo": "casamento",
+   "numero": "3",
+   "imagens": [
+    70,
+    71
+   ],
+   "pessoas": [
+    "Antonio José Leitão",
+    "José Luiz Penasroias",
+    "Maria Izabel",
+    "Candida d'Assumpção",
+    "Bernardina da Conceição",
+    "José Leitão d'Almeida",
+    "Francisca d'Assumpção",
+    "Manoel Joaquim Jacob",
+    "Genoveva Maria",
+    "Antonio Bernardo Fernandes"
+   ],
+   "resumo": "Antonio José Leitão, jornaleiro do Pombal e viúvo de Bernardina da Conceição, casou na Gouveia a 26 de novembro de 1902 com Candida d'Assumpção, de 27 anos, da quinta da Cabreira.",
+   "texto": "Aos vinte e seis dias do mês de novembro do ano de mil novecentos e dois, nesta igreja paroquial de São Bartolomeu da Gouvêa, concelho de Alfândega da Fé, diocese de Bragança, na minha presença compareceram os nubentes Antonio José Leitão e Candida d'Assumpção, os quais sei serem os próprios, munidos de um alvará de licença passado em Bragança dia dezoito de novembro do dito ano e sem impedimento algum canónico ou civil para o casamento;\nele viúvo de Bernardina da Conceição, falecida no Pombal de Alfândega da Fé, jornaleiro, natural do dito Pombal, aqui morador, filho legítimo de José Leitão d'Almeida e Francisca d'Assumpção, naturais do Pombal;\ne ela solteira, cabaneira, de idade de vinte e sete anos, natural da quinta da Cabreira, anexa desta freguesia da Gouvêa, aqui batizada e moradora, filha legítima de José Luiz Penasroias e Maria Izabel, naturais da dita quinta da Cabreira, anexa desta freguesia da Gouvêa;\nos quais nubentes se receberam por marido e mulher e os uni em matrimónio, procedendo em todo este ato conforme o rito da santa madre Igreja católica apostólica romana.\nForam testemunhas presentes, que sei serem os próprios, Manoel Joaquim Jacob e sua mulher Genoveva Maria, proprietários, naturais desta freguesia e nela moradores. E para constar lavrei em duplicado este termo, que, depois de lido e conferido perante os cônjuges e testemunhas, comigo assinou só a testemunha Manoel Joaquim Jacob, não assinando os mais por não saberem escrever. Era ut supra.\nA testemunha: Manoel Joaquim Jacob\nO encomendado, Padre Antonio Bernardo Fernandes",
+   "margem": "N.º 3\nAntonio Joaquim Leitão e Candida da Assumpção\nDoc. n.º 3\n[no fim da página] Vistos e aprovados. Peredo, 18 de fevereiro de 1903. O arcipreste, Antonio Joaquim Villa",
+   "seguro": "alta",
+   "aviso": "A margem chama ao noivo Antonio Joaquim Leitão, mas o texto diz Antonio José Leitão. A idade do noivo não é dita.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/117aec3d4b964cb8965d276ad080feb0?isRepresentation=false&selectedFile=37851863&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

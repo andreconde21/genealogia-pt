@@ -1,0 +1,104 @@
+{
+ "livro": {
+  "titulo": "Batismos de Vilarelhos, 1817–1843",
+  "freguesia": "Vilarelhos",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "batismo",
+  "anos": [
+   1817,
+   1843
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE19/001/00001",
+  "docId": "91cb969bf0fd4b1295614cc3e806d24b",
+  "url": "https://digitarq.arquivos.pt/fileViewer/91cb969bf0fd4b1295614cc3e806d24b?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1825,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    18
+   ],
+   "pessoas": [
+    "Maria",
+    "Francisca Florinda",
+    "pai incógnito",
+    "Florinda Roza",
+    "Antonio de Souza",
+    "Joze Manoel",
+    "Francisca da Asumção",
+    "João Felix de Morais"
+   ],
+   "resumo": "Maria, filha natural de Francisca Florinda e de pai incógnito, nasceu em junho de 1825, provavelmente no dia 6, e foi batizada em Villarelhos no mesmo mês, provavelmente no dia 18.",
+   "texto": "Maria, filha natural de Francisca Florinda e de pai incógnito, nasceu no dia seis [?] do mês de junho da era de mil oitocentos e vinte e cinco; foi batizada solenemente na pia batismal desta igreja de São Thome de Villarelhos no dia dezoito [?] do mesmo mês, por mim, o Padre João Felix de Morais, cura atual desta freguesia. Pus-lhe os Santos Óleos e fiz-lhe todas as cerimónias que manda o Ritual Romano e Constituição deste arcebispado.\nÉ neta pela parte paterna de avós incógnitos e pela materna de Florinda Roza e de seu marido Antonio de Souza, desta freguesia.\nForam padrinhos Joze Manoel, casado, desta freguesia, e Francisca da Asumção, da Villa de Alfandega da Fé. E para constar fiz este termo, que assinei, dia, mês, era ut supra.\nJoze Manoel\nO cura João Felix de Morais",
+   "margem": "",
+   "seguro": "média",
+   "aviso": "A tinta está muito sumida: o dia do nascimento (6) e o do batismo (18) são prováveis.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/91cb969bf0fd4b1295614cc3e806d24b?isRepresentation=false&selectedFile=37871752&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1826,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    24
+   ],
+   "pessoas": [
+    "Luis",
+    "Antonio Manoel",
+    "Maria de Deos",
+    "Luis Caetano",
+    "Thereza Maria",
+    "Antonio Fernandes",
+    "Anna Maria",
+    "João Lopes",
+    "Maria Joaquina",
+    "João Felix de Morais"
+   ],
+   "resumo": "Luis nasceu em Villarelhos a 3 de setembro de 1826 e foi batizado no dia 11. Os avós maternos eram do Larinho.",
+   "texto": "Luis, filho de Antonio Manoel e de sua mulher Maria de Deos, desta freguesia de São Thome de Villarelhos, nasceu dia três do mês de setembro da era de mil oitocentos e vinte e seis; foi batizado no dia onze do mesmo mês solenemente na pia batismal desta igreja matriz, por mim, o Padre João Felix de Morais, cura atual desta mesma freguesia. Pus-lhe os Santos Óleos e fiz-lhe todas as cerimónias que manda o Ritual Romano e Constituição deste arcebispado.\nÉ neto pela parte paterna de Luis Caetano e de sua mulher Thereza Maria, desta freguesia, e pela materna de Antonio Fernandes e de sua mulher Anna Maria, do lugar do Larinho.\nForam padrinhos João Lopes, solteiro, desta freguesia, e Maria Joaquina, solteira, do lugar do Larinho. E para constar fiz este termo, que assinei, dia, mês, era ut supra.\nO cura João Felix de Morais\nJoão Lopes",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/91cb969bf0fd4b1295614cc3e806d24b?isRepresentation=false&selectedFile=37871758&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1829,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    33
+   ],
+   "pessoas": [
+    "Maria Ritta",
+    "Eufrazia Maria",
+    "Luis Joze de Moraes",
+    "Antonio Fernandes",
+    "Anna Maria",
+    "Clemente de Souza",
+    "Bernarda Maria",
+    "Antonio Bernardino",
+    "Maria Rita de Azevedo",
+    "Joze Joaquim Lopes Correia de Almeida"
+   ],
+   "resumo": "Maria Ritta, filha de Luis Joze de Moraes e Eufrazia Maria, nasceu em Villarelhos a 6 de julho de 1829 e foi batizada no dia 14.",
+   "texto": "Maria Ritta, filha legítima de Luis Joze de Moraes e de sua mulher Eufrazia Maria, ambos desta freguesia de São Thomé de Villarelhos, comarca de Moncorvo, arcebispado de Braga Primaz;\né neta por via paterna de Antonio Fernandes e sua mulher Anna Maria, ambos desta mesma freguesia, e materna de Clemente de Souza e sua mulher Bernarda Maria, todos desta mesma freguesia.\nNasceu no dia seis do mês de julho da era de mil oitocentos e vinte e nove, e foi batizada solenemente na pia batismal desta freguesia em dia quatorze do mesmo mês e era, por mim, o Padre Joze Joaquim Lopes Correia de Almeida, cura desta freguesia. Houve os Santos Óleos e mais cerimónias que dispõe o Ritual de Paulo Quinto.\nForam seus padrinhos Antonio Bernardino e Maria Rita de Azevedo. Para constar fiz este termo, que assino, dia, mês e era ut supra.\nO cura Joze Joaquim Lopes Correia de Almeida\n1829",
+   "margem": "",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/91cb969bf0fd4b1295614cc3e806d24b?isRepresentation=false&selectedFile=37871767&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

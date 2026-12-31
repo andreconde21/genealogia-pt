@@ -1,0 +1,47 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Vilarelhos, 1867–1890",
+  "freguesia": "Vilarelhos",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "casamento",
+  "anos": [
+   1867,
+   1890
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBGC/PRQ/AFE19/002/00003",
+  "docId": "1309792788bc48159efbba5607796204",
+  "url": "https://digitarq.arquivos.pt/fileViewer/1309792788bc48159efbba5607796204?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1888,
+   "tipo": "casamento",
+   "numero": "7",
+   "imagens": [
+    33,
+    34
+   ],
+   "pessoas": [
+    "Luciano Alberto de Meirelles",
+    "Rozalina da Conceição Correia",
+    "Diogo Meirelles",
+    "Rita Fernandes",
+    "Luis Joze Correia da Motta",
+    "Maria do Espirito Santo",
+    "Luciano Augusto Correia",
+    "Manoel Antonio Romano"
+   ],
+   "resumo": "Luciano, lavrador, dado com 28 anos, casou com Rozalina, jornaleira, dada com 23, em Vilarelhos a 6 de Dezembro de 1888. Nenhum dos dois sabia escrever.",
+   "texto": "Aos seis dias do mês de Dezembro do ano de mil oitocentos e oitenta e oito, nesta igreja paroquial de São Tomé de Vilarelhos, concelho de Alfândega da Fé, diocese de Bragança, na minha presença compareceram os nubentes Luciano Alberto de Meirelles e Rozalina da Conceição Correia, os quais sei serem os próprios, com todos os papéis do estilo correntes, sem impedimento algum canónico ou civil para o casamento:\nele, de idade de vinte e oito anos, solteiro, lavrador, natural, batizado e morador desta freguesia, filho legítimo de Diogo Meirelles e Rita Fernandes, naturais desta freguesia;\nela, de idade de vinte e três [?] anos, solteira, jornaleira, natural desta freguesia, e na mesma foi batizada e é paroquiana, filha legítima de Luis Joze Correia da Motta e de Maria do Espirito Santo, naturais desta freguesia;\nos quais nubentes se receberam por marido e mulher e os uni em matrimónio, procedendo em todo este ato conforme o rito da santa madre igreja católica, apostólica, romana.\nForam testemunhas presentes, que sei serem os próprios, Luciano Augusto Correia e Maria Barbara [?] Correia, proprietários, moradores nesta freguesia.\nE para constar lavrei em duplicado este assento, que, depois de ser lido e conferido perante os cônjuges e testemunhas, só assinou uma testemunha, e não assinaram os cônjuges por não saberem escrever. Era ut supra.\nO pároco Manoel Antonio Romano\nA testemunha [sem assinatura]",
+   "margem": "N.º 7. Luciano Alberto, Rozalina da Conceição.",
+   "seguro": "média",
+   "aviso": "A idade da noiva (23) e o segundo nome da testemunha Maria (Barbara ou Barboza) não são seguros. Depois de «A testemunha» não há assinatura. As duas imagens são a mesma página.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/1309792788bc48159efbba5607796204?isRepresentation=false&selectedFile=37871659&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "livro": {
+  "titulo": "Batismos de Roge, 1717–1738",
+  "freguesia": "Roge",
+  "concelho": "Vale de Cambra",
+  "distrito": "Aveiro",
+  "tipo": "batismo",
+  "anos": [
+   1717,
+   1738
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADAVR/PVLC07/1/3",
+  "docId": "f5a561347dd8475ebddc35cd8d5d066d",
+  "url": "https://digitarq.arquivos.pt/fileViewer/f5a561347dd8475ebddc35cd8d5d066d?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1717,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    3
+   ],
+   "pessoas": [
+    "Maria",
+    "Atanázio Mendes",
+    "Anna Fernandes"
+   ],
+   "resumo": "Batismo de Maria, filha de Atanázio Mendes e Anna Fernandes, do lugar de Função, a 28 de Fevereiro de 1717.",
+   "texto": "Em os vinte e oito dias do mês de Fevereiro de mil e setecentos e dezassete anos batizou o padre Manoel Tavares, cura desta igreja, a Maria, filha de Atanázio Mendes e de sua mulher Anna Fernandes do lugar de Função. Foram padrinhos João Domingues e madrinha Izabel, solteira, do mesmo lugar; e nasceu aos vinte dias do mesmo mês, de que fiz este assento, dia era ut supra. O Prior B.or Teix.ra Louz.ro.",
+   "margem": "Maria",
+   "seguro": "alta",
+   "aviso": "No topo do fólio, da mão do escrivão: «Anno de 1717». No canto superior direito, em tinta e mão diferentes: «O P.e Joam do Couto». A assinatura do pároco vai como está abreviada («B.or Teix.ra Louz.ro»); o segundo apelido pode ser Louzeiro ou Loureiro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f5a561347dd8475ebddc35cd8d5d066d?isRepresentation=false&selectedFile=34729905&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1717,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    3
+   ],
+   "pessoas": [
+    "Jozeph",
+    "João Pereira",
+    "Maria de Almeida"
+   ],
+   "resumo": "Batismo de Jozeph, filho de João Pereira e Maria de Almeida, do lugar de Fuste, em Fevereiro de 1717. Tem notas à margem.",
+   "texto": "Jozeph, filho de João Pereira e de sua mulher Maria de Almeida do lugar de Fuste, foi batizada pelo padre Manoel Tavares, cura desta igreja, em os vinte e nove de Fevereiro de mil e setecentos e dezassete. Foram padrinhos Giraldo Pereira do mesmo lugar e madrinha Inácia, solteira, do lugar de Função, todos desta freguesia; nasceu aos vinte e dois do mesmo mês, de que fiz este assento, dia era ut supra. B.or Teix.ra Louz.ro.",
+   "margem": "Jozeph — Em 2 de Janeiro de 99 passei deste assento huma certidão a requerimento de Francisco José Roiz e outros para Ultramar. Valente [rubrica]",
+   "seguro": "média",
+   "aviso": "O original diz «vinte e nove de Fevereiro», data que não existiu em 1717; fica como está escrito. Escreve «baptizada», embora diga «filho» e a margem diga «Jozeph». No apelido do padrinho há uma letra borrada. Na nota de margem o ano está só «99», sem século. A assinatura do pároco vai como está abreviada («B.or Teix.ra Louz.ro»); o segundo apelido pode ser Louzeiro ou Loureiro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f5a561347dd8475ebddc35cd8d5d066d?isRepresentation=false&selectedFile=34729905&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1717,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    3
+   ],
+   "pessoas": [
+    "Maria",
+    "Manoel Leite",
+    "Joanna Borges"
+   ],
+   "resumo": "Batismo de Maria, filha de Manoel Leite e Joanna Borges, do lugar de Sandiães, a 5 de Março de 1717; foi padrinho um desembargador.",
+   "texto": "Maria, filha de Manoel Leite e de sua mulher Joanna Borges do lugar de Sandiães, foi por mim batizada aos sinco do mês de Março de 1717. Foram padrinhos o Desembargador Antonio Tavares da Rocha do lugar de Refoyos da freguesia de Vila Chã, e Angélica, filha de Antonio Borges do lugar do Moradal da mesma freguesia; e nasceu no primeiro do mesmo mês, de que fiz este assento, dia era ut supra. B.or Teix.ra Louz.ro.",
+   "margem": "Maria",
+   "seguro": "alta",
+   "aviso": "A assinatura do pároco vai como está abreviada («B.or Teix.ra Louz.ro»); o segundo apelido pode ser Louzeiro ou Loureiro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f5a561347dd8475ebddc35cd8d5d066d?isRepresentation=false&selectedFile=34729905&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1717,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    3
+   ],
+   "pessoas": [
+    "Antonio",
+    "Antonio Ferreira",
+    "Maria João"
+   ],
+   "resumo": "Batismo de Antonio, filho de Antonio Ferreira e Maria João, do lugar de Sandiães, a 15 de Março de 1717.",
+   "texto": "Antonio, filho de Antonio Ferreira e de sua mulher Maria João do lugar de Sandiães, foi por mim batizado aos quinze de Março de mil e setecentos e dezassete; nasceu aos dez dias do mesmo mês. Foram padrinhos Antonio, solteiro, filho de Manoel de Almeyda do lugar de Irijo [?], freguesia de Cepelos deste bispado, e madrinha Maria Simoa, mulher de João de Bastos de Sandiães, de que fiz este termo, dia era ut supra. B.or Teix.ra Louz.ro.",
+   "margem": "Antonio",
+   "seguro": "média",
+   "aviso": "A primeira letra de «Irijo» não é segura. A assinatura do pároco vai como está abreviada («B.or Teix.ra Louz.ro»); o segundo apelido pode ser Louzeiro ou Loureiro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f5a561347dd8475ebddc35cd8d5d066d?isRepresentation=false&selectedFile=34729905&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1717,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Pascoal",
+    "João Tavares",
+    "Francisca Jorge"
+   ],
+   "resumo": "Batismo de Pascoal, filho de João Tavares e Francisca Jorge, do lugar da Moreira, a 4 de Abril de 1717.",
+   "texto": "Pascoal, filho de João Tavares e de sua mulher Francisca Jorge do lugar da Moreira, foi batizada pelo padre Manoel Tavares do lugar da Moreira — digo, cura desta igreja — aos quatro dias do mês de Abril de mil e setecentos e dezassete anos, e nasceu os vinte e quatro dias do mês de Março da sobredita era. Foram padrinhos Manoel do Couto do lugar do Paço e madrinha Domingas [?], filha de Domingos Soares do lugar da Moreira, todos desta freguesia, de que fiz este assento, dia era ut supra. B.or Teix.ra Louz.ro.",
+   "margem": "Pascoal",
+   "seguro": "média",
+   "aviso": "O escrivão emenda-se a si próprio com «digo», e escreve «baptizada» para um rapaz. O nome da madrinha está abreviado e borrado: parece «D.as», Domingas. A assinatura do pároco vai como está abreviada («B.or Teix.ra Louz.ro»); o segundo apelido pode ser Louzeiro ou Loureiro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f5a561347dd8475ebddc35cd8d5d066d?isRepresentation=false&selectedFile=34729904&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1717,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Manoel",
+    "Manoel Tavares",
+    "Domingas do Couto"
+   ],
+   "resumo": "Batismo de Manoel, filho de Manoel Tavares e Domingas do Couto, do lugar do Paço, a 4 de Abril de 1717. Tem notas à margem.",
+   "texto": "Manoel, filho de Manoel Tavares e de sua mulher Domingas do Couto do lugar do Paço, foi batizada pelo padre cura Manoel Tavares aos quatro de Abril de mil e setecentos e dezassete, e foi nacido aos vinte e sinco dias de Março do sobredito ano, de que foram padrinhos Bernardo, filho de João Tavares do Paço, e madrinha Anna, filha de Gonçalo Francisco do lugar da Videira, todos desta freguesia, de que fiz este termo que assinei, dia era ut supra. B.or Teix.ra Louz.ro.",
+   "margem": "Manoel — Passou-se certidão deste assento para o Ultramar em 7 de Fevereiro de 1780. [rubrica]",
+   "seguro": "alta",
+   "aviso": "Escreve «baptizada» para um rapaz. A nota de margem é de mão posterior, em tinta esmaecida; a rubrica que a fecha não se lê. A assinatura do pároco vai como está abreviada («B.or Teix.ra Louz.ro»); o segundo apelido pode ser Louzeiro ou Loureiro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f5a561347dd8475ebddc35cd8d5d066d?isRepresentation=false&selectedFile=34729904&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1717,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Maria",
+    "João de Bastos"
+   ],
+   "resumo": "Batismo de Maria, filha de João de Bastos, do lugar da Moreira, a 11 de Abril de 1717. O assento não chega a dizer o nome da mãe.",
+   "texto": "Maria, filha de João de Bastos e sua mulher do lugar da Moreira, foi batizada pelo padre cura Manoel Tavares aos onze de Abril de mil e setecentos e dezassete, e nasceu aos sinco do mesmo mês. Foram padrinhos Bernardo, filho de João Tavares do Paço, e madrinha Domingas, solteira, filha de Domingos Fernandes de Carvalheda, todos desta freguesia, de que fiz este assento que assinei, dia era ut supra. B.or Teix.ra Louz.ro.",
+   "margem": "Maria",
+   "seguro": "alta",
+   "aviso": "O nome da mãe não está escrito: o original passa de «e sua mulher» para «do lugar da Moreira». A assinatura do pároco vai como está abreviada («B.or Teix.ra Louz.ro»); o segundo apelido pode ser Louzeiro ou Loureiro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f5a561347dd8475ebddc35cd8d5d066d?isRepresentation=false&selectedFile=34729904&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1717,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Esperança",
+    "Pedro Tavares",
+    "Domingas Gomes"
+   ],
+   "resumo": "Batismo de Esperança, filha de Pedro Tavares e Domingas Gomes, do lugar de Função, a 11 de Abril de 1717.",
+   "texto": "Esperança, filha de Pedro Tavares e sua mulher Domingas Gomes do lugar de Função, foi batizada pelo padre cura Manoel Tavares aos onze dias do mês de Abril de mil e setecentos e dezassete, e nasceu aos dois dias do mesmo mês. Foram padrinhos João Tavares do lugar da Videira e Izabel, solteira, filha de Domingas João, viúva, de Função, todos desta freguesia, de que fiz este assento que assinei, dia era ut supra. B.or Teix.ra Louz.ro.",
+   "margem": "Esperança",
+   "seguro": "alta",
+   "aviso": "Um clipe tapa o começo das duas últimas linhas. A assinatura do pároco vai como está abreviada («B.or Teix.ra Louz.ro»); o segundo apelido pode ser Louzeiro ou Loureiro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f5a561347dd8475ebddc35cd8d5d066d?isRepresentation=false&selectedFile=34729904&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1717,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Domingas",
+    "Domingos Fernandes",
+    "Pascoa João"
+   ],
+   "resumo": "Batismo de Domingas, filha de Domingos Fernandes e Pascoa João, do lugar de Função, a 18 de Abril de 1717.",
+   "texto": "Domingas, filha de Domingos Fernandes e de Pascoa João do lugar de Função, foi batizada pelo padre Manoel Tavares, cura desta igreja, aos dezoito dias do mês de Abril de mil e setecentos e dezassete, e nasceu aos dez do mesmo mês. Foram padrinhos Manoel Pereira, solteiro, do lugar de Sandiães, e Maria Martins, mulher de Manoel Pedro do lugar da Felgueira, freguesia de Arões, bispado de Viseu, de que fiz este assento que assinei, dia era ut supra. B.or Teix.ra Louz.ro.",
+   "margem": "Domingas",
+   "seguro": "alta",
+   "aviso": "A assinatura do pároco vai como está abreviada («B.or Teix.ra Louz.ro»); o segundo apelido pode ser Louzeiro ou Loureiro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f5a561347dd8475ebddc35cd8d5d066d?isRepresentation=false&selectedFile=34729904&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1717,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Jozefa",
+    "Pascoal de Almeida",
+    "Maria Tavares"
+   ],
+   "resumo": "Batismo de Jozefa, filha de Pascoal de Almeida e Maria Tavares, do lugar de Sandiães, a 28 de Abril de 1717.",
+   "texto": "Jozefa, filha de Pascoal de Almeida e de sua mulher Maria Tavares do lugar de Sandiães, foi batizada pelo padre cura Manoel Tavares aos vinte e oito dias do mês de Abril, e nasceu aos vinte e dois dias do mesmo mês de mil e setecentos e dezassete. Foram padrinhos Antonio, solteiro, filho de Antonio Tavares do mesmo lugar, e Úrsula de Almeida do lugar de Casaldorão [?], todos desta freguesia de Roge, de que fiz este assento que assinei, dia era ut supra. B.or Teix.ra Louz.ro.",
+   "margem": "Jozefa",
+   "seguro": "média",
+   "aviso": "O nome do lugar da madrinha, «Cazaldorão», tem as últimas letras borradas. A assinatura do pároco vai como está abreviada («B.or Teix.ra Louz.ro»); o segundo apelido pode ser Louzeiro ou Loureiro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f5a561347dd8475ebddc35cd8d5d066d?isRepresentation=false&selectedFile=34729904&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1717,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Anna",
+    "João Correya",
+    "Izabel Martins"
+   ],
+   "resumo": "Batismo de Anna, filha de João Correya e Izabel Martins, do lugar de Fuste, a 20 de Maio de 1717.",
+   "texto": "Anna, filha de João Correya e de sua mulher Izabel Martins do lugar de Fuste, foi batizada pelo padre Manoel Tavares, cura desta igreja, aos vinte dias do mês de Maio, e nasceu aos catorze dias do mesmo mês da era de mil e setecentos e dezassete. Foram padrinhos Gaspar Fernandes e Anna Ferreira, mulher de Manoel Fernandes do lugar de Fuste, desta freguesia, de que fiz este assento que assinei, dia era ut supra. B.or Teix.ra Louz.ro.",
+   "margem": "Anna",
+   "seguro": "alta",
+   "aviso": "A assinatura do pároco vai como está abreviada («B.or Teix.ra Louz.ro»); o segundo apelido pode ser Louzeiro ou Loureiro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f5a561347dd8475ebddc35cd8d5d066d?isRepresentation=false&selectedFile=34729904&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1717,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "João",
+    "João Manoel",
+    "Maria Carvalha"
+   ],
+   "resumo": "Batismo de João, filho de João Manoel e Maria Carvalha, do lugar de Função, a 20 de Junho de 1717.",
+   "texto": "João, filho de João Manoel e de sua mulher Maria Carvalha do lugar de Função, foi batizada pelo padre cura Manoel Tavares aos vinte dias do mês de Junho de mil e setecentos e dezassete, e nasceu aos dezassete do mesmo mês. Foram padrinhos João, solteiro, filho de Antonio Carvalho do mesmo lugar, e Maria, filha de Domingos João, viúvo, do lugar da Felgueira, bispado de Viseu, de que fiz este termo que assinei, dia era ut supra. B.or Teix.ra Louz.ro.",
+   "margem": "João",
+   "seguro": "alta",
+   "aviso": "Escreve «baptizada» para um rapaz. As últimas linhas estão esmaecidas; «viúvo» está abreviado, «v.o». A assinatura do pároco vai como está abreviada («B.or Teix.ra Louz.ro»); o segundo apelido pode ser Louzeiro ou Loureiro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f5a561347dd8475ebddc35cd8d5d066d?isRepresentation=false&selectedFile=34729904&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

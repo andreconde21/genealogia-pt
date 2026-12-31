@@ -1,0 +1,222 @@
+{
+  "titulo": "A família Quintela, de Vale Formoso",
+  "subtitulo": "Exemplo. As pessoas e os documentos são inventados; os lugares são genéricos.",
+  "raiz": "clara",
+  "pessoas": {
+    "clara": {
+      "nome": "Clara Quintela",
+      "n": "1991",
+      "nota": "Pessoa a partir de quem a árvore é contada. Numa árvore a sério, é você.",
+      "pai": "joaquim",
+      "mae": "deolinda",
+      "nivel": "documentado"
+    },
+    "joaquim": {
+      "nome": "Joaquim Quintela",
+      "n": "Vale Formoso, 1958",
+      "nota": "Carpinteiro, como o pai e o avô.",
+      "pai": "abilio",
+      "mae": "rosalia",
+      "nivel": "documentado"
+    },
+    "deolinda": {
+      "nome": "Deolinda Varela",
+      "n": "Fonte Má, 1962",
+      "pai": "silvino",
+      "mae": "ermelinda",
+      "nivel": "documentado"
+    },
+    "abilio": {
+      "nome": "Abílio Quintela",
+      "n": "Vale Formoso, 1921",
+      "f": "Vale Formoso, 1994",
+      "nota": "Esteve emigrado em França entre 1964 e 1971.",
+      "pai": "manuel",
+      "mae": "josefa",
+      "nivel": "documentado"
+    },
+    "rosalia": {
+      "nome": "Rosália Nogueira",
+      "n": "Vale Formoso, 1925",
+      "f": "Vale Formoso, 2009",
+      "pai": "bernardo",
+      "mae": "aurora",
+      "nivel": "documentado"
+    },
+    "silvino": {
+      "nome": "Silvino Varela",
+      "n": "Fonte Má, 1930",
+      "f": "Fonte Má, 2001",
+      "nivel": "documentado"
+    },
+    "ermelinda": {
+      "nome": "Ermelinda Peixoto",
+      "n": "cerca de 1933",
+      "nota": "A família diz que veio de fora da freguesia, mas ninguém se lembra de onde. Ainda não encontrámos o casamento.",
+      "nivel": "contado"
+    },
+    "manuel": {
+      "nome": "Manuel Quintela",
+      "n": "Vale Formoso, 1888",
+      "f": "Vale Formoso, 1951",
+      "nota": "Jornaleiro no assento do batismo do filho; carpinteiro no de 1921.",
+      "pai": "custodio",
+      "mae": "maria_luisa",
+      "nivel": "documentado"
+    },
+    "josefa": {
+      "nome": "Josefa Tavares",
+      "n": "Vale Formoso, 1893",
+      "f": "Vale Formoso, 1979",
+      "nivel": "documentado"
+    },
+    "bernardo": {
+      "nome": "Bernardo Nogueira",
+      "n": "cerca de 1890",
+      "nivel": "provavel",
+      "nota": "Provável. O casamento de 1922 dá-lhe este nome e a idade certa, mas não encontrámos o batismo que o ligue a estes pais. Enquanto não aparecer, a linha fica a tracejado."
+    },
+    "aurora": {
+      "nome": "Aurora de Jesus",
+      "n": "Vale Formoso, 1896",
+      "nota": "Filha natural: o assento do batismo não diz quem era o pai.",
+      "mae": "belmira",
+      "nivel": "documentado"
+    },
+    "custodio": {
+      "nome": "Custódio Quintela",
+      "n": "Vale Formoso, cerca de 1860",
+      "f": "Vale Formoso, 1927",
+      "nota": "O casamento de 1887 dá-lhe 27 anos, o que aponta para 1860. O batismo ainda não apareceu: faltam dois anos no livro.",
+      "nivel": "documentado"
+    },
+    "maria_luisa": {
+      "nome": "Maria Luísa Bandeira",
+      "n": "Fonte Má, cerca de 1864",
+      "nivel": "documentado"
+    },
+    "belmira": {
+      "nome": "Belmira de Jesus",
+      "n": "Vale Formoso, cerca de 1870",
+      "nota": "Solteira quando teve Aurora.",
+      "pai": "anselmo",
+      "nivel": "documentado"
+    },
+    "anselmo": {
+      "nome": "Anselmo de Lemos",
+      "nota": "Hipótese. Um Anselmo de Lemos é padrinho de Aurora em 1896 e vivia na mesma rua. Pode ser o avô, mas nenhum documento o diz. Enquanto não houver prova, fica assim marcado.",
+      "nivel": "hipotese"
+    }
+  },
+  "livros": {
+    "BVF1880": {
+      "titulo": "Batismos de Vale Formoso, 1880–1900",
+      "url": "https://exemplo.invalid/visualizador/BVF1880"
+    },
+    "CVF1885": {
+      "titulo": "Casamentos de Vale Formoso, 1885–1910",
+      "url": "https://exemplo.invalid/visualizador/CVF1885"
+    },
+    "OVF1920": {
+      "titulo": "Óbitos de Vale Formoso, 1920–1940",
+      "url": "https://exemplo.invalid/visualizador/OVF1920"
+    }
+  },
+  "registos": [
+    {
+      "titulo": "Batismo de Manuel Quintela, 1888",
+      "livro": "BVF1880",
+      "ref": "n.º 14, imagem 92",
+      "url": "https://exemplo.invalid/visualizador/BVF1880?pagina=92",
+      "pessoas": [
+        "manuel",
+        "custodio",
+        "maria_luisa"
+      ],
+      "transcricao": {
+        "resumo": "Manuel nasceu a 3 de março de 1888. O pai era jornaleiro e nenhum dos avós maternos sabia escrever.",
+        "texto": "Aos nove dias do mês de março do ano de mil oitocentos e oitenta e oito, nesta igreja paroquial de São Martinho de Vale Formoso, batizei solenemente um indivíduo do sexo masculino, a quem dei o nome de Manuel, que nasceu nesta freguesia às cinco horas da manhã do dia três do dito mês e ano,\nfilho legítimo de Custódio Quintela, jornaleiro, e de Maria Luísa Bandeira, naturais e moradores nesta freguesia;\nneto paterno de Joaquim Quintela e Rosa [?] Marinha, e materno de António Bandeira e Clara dos Santos, da freguesia de Fonte Má.\nForam padrinhos Anselmo de Lemos e sua mulher Noémia da Conceição, desta freguesia.\nE por verdade lavrei este assento, que depois de lido perante os padrinhos não assinaram por não saberem escrever.",
+        "margem": "Casou com Josefa Tavares a 11 de outubro de 1913, como consta do registo n.º 7 desta freguesia.\nFaleceu nesta freguesia a [...] de 1951.",
+        "seguro": "alta",
+        "aviso": ""
+      }
+    },
+    {
+      "titulo": "Casamento de Custódio Quintela e Maria Luísa, 1887",
+      "livro": "CVF1885",
+      "ref": "n.º 3, imagens 18 e 19",
+      "url": "https://exemplo.invalid/visualizador/CVF1885?pagina=18",
+      "pessoas": [
+        "custodio",
+        "maria_luisa"
+      ],
+      "transcricao": {
+        "resumo": "Casaram a 5 de fevereiro de 1887. Ele tinha 27 anos e ela 23. É daqui que vem a data de nascimento aproximada dele.",
+        "texto": "Aos cinco dias do mês de fevereiro de mil oitocentos e oitenta e sete, nesta igreja paroquial de São Martinho de Vale Formoso, perante mim compareceram os nubentes Custódio Quintela, de idade de vinte e sete anos, solteiro, jornaleiro, natural e morador desta freguesia,\ne Maria Luísa Bandeira, de idade de vinte e três anos, solteira, natural da freguesia de Fonte Má e moradora nesta,\ne na presença das testemunhas abaixo assinadas se receberam por marido e mulher.\nNão houve selo por serem pobres.",
+        "margem": "",
+        "seguro": "média",
+        "aviso": "A idade dele está escrita por cima de outro número. Pode ser 27 ou 21."
+      }
+    },
+    {
+      "titulo": "Óbito de Custódio Quintela, 1927",
+      "livro": "OVF1920",
+      "ref": "n.º 21, imagem 55",
+      "url": "https://exemplo.invalid/visualizador/OVF1920?pagina=55",
+      "pessoas": [
+        "custodio"
+      ],
+      "transcricao": {
+        "resumo": "Morreu a 14 de agosto de 1927, viúvo, com cerca de 67 anos.",
+        "texto": "Aos catorze dias do mês de agosto de mil novecentos e vinte e sete faleceu nesta freguesia Custódio Quintela, viúvo de Maria Luísa Bandeira, de idade de sessenta e sete anos, [...] e foi sepultado no cemitério desta paróquia.",
+        "margem": "",
+        "seguro": "alta",
+        "aviso": "A causa da morte não se lê."
+      }
+    },
+    {
+      "titulo": "Batismo de Aurora, 1896",
+      "livro": "BVF1880",
+      "ref": "n.º 31, imagem 204",
+      "url": "https://exemplo.invalid/visualizador/BVF1880?pagina=204",
+      "pessoas": [
+        "aurora",
+        "belmira",
+        "anselmo"
+      ],
+      "transcricao": {
+        "resumo": "Aurora nasceu a 2 de maio de 1896, filha de mãe solteira. O assento não nomeia o pai.",
+        "texto": "Aos dez dias do mês de maio de mil oitocentos e noventa e seis batizei solenemente um indivíduo do sexo feminino, a quem dei o nome de Aurora, que nasceu nesta freguesia no dia dois do dito mês,\nfilha natural de Belmira de Jesus, solteira, desta freguesia.\nFoi padrinho Anselmo de Lemos, desta freguesia, e madrinha a avó materna.",
+        "margem": "",
+        "seguro": "alta",
+        "aviso": "O nome do padrinho é o mesmo do homem que a família aponta como avô, mas o assento não diz que fosse parente."
+      }
+    }
+  ],
+  "historias": [
+    {
+      "titulo": "O casal que não pagou o selo",
+      "texto": "No casamento de 1887, o padre escreveu que não houve selo «por serem pobres». A frase repete-se em muitos assentos da freguesia nesses anos. Era a maneira oficial de dizer que o casal não tinha com que pagar o imposto, e é muitas vezes a única coisa que um livro de registos conta sobre o dinheiro de uma família.",
+      "pessoas": [
+        "custodio",
+        "maria_luisa"
+      ]
+    },
+    {
+      "titulo": "Uma avó sem pai no papel",
+      "texto": "Aurora nasceu em 1896 e o assento diz apenas «filha natural de Belmira de Jesus, solteira». O padrinho, Anselmo de Lemos, vivia na mesma rua, e a família sempre disse que era o avô. Pode ser verdade, mas nenhum documento o afirma: por isso Anselmo está na árvore como hipótese, com a linha a pontinhado, e não como avô.",
+      "pessoas": [
+        "aurora",
+        "belmira",
+        "anselmo"
+      ]
+    },
+    {
+      "titulo": "A vizinha que ninguém sabe de onde veio",
+      "texto": "Ermelinda Peixoto está na árvore porque três pessoas da família se lembram dela, não porque a tenhamos lido num livro. Diziam que «veio de fora». Sem o casamento nem o batismo, fica marcada como contada pela família — e é o primeiro sítio por onde a procura deve continuar.",
+      "pessoas": [
+        "ermelinda"
+      ]
+    }
+  ]
+}

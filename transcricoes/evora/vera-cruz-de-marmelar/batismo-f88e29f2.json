@@ -1,0 +1,318 @@
+{
+ "livro": {
+  "titulo": "Batismos de Vera Cruz de Marmelar, 1706–1749",
+  "freguesia": "Vera Cruz de Marmelar",
+  "concelho": "Portel",
+  "distrito": "Évora",
+  "tipo": "batismo",
+  "anos": [
+   1706,
+   1749
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADEVR/PRQ/PRL08/001/0001",
+  "docId": "f88e29f241dc432b8ec6e7516a859e3a",
+  "url": "https://digitarq.arquivos.pt/fileViewer/f88e29f241dc432b8ec6e7516a859e3a?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1706,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    3
+   ],
+   "pessoas": [
+    "Manoel",
+    "Antonio Martins Revoredo",
+    "Catherina Lourenço",
+    "Domingos Janeiro",
+    "Lourença Viegas",
+    "Manoel Martins Beja"
+   ],
+   "resumo": "Batismo de Manoel, filho de Antonio Martins Revoredo e de Catherina Lourenço, a 7 de Novembro de 1706. É o primeiro assento do livro.",
+   "texto": "Aos sete dias do mês de Novembro de 1706 baptizei e pus aos Santos Óleos a Manoel, filho de Antonio Martins Revoredo e de Catherina Lourenço. Foram Padrinhos Domingos Janeiro e Lourença Viegas, e por verdade fiz este assento, que assinei, dia, mês e ano ut supra. O Prior Manoel Martins Beja.",
+   "margem": "Manoel",
+   "seguro": "média",
+   "aviso": "O apelido do pai está escrito «Reuoredo»; a leitura é boa, mas a primeira letra é floreada. Primeiro assento do livro, no topo do fólio.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f88e29f241dc432b8ec6e7516a859e3a?isRepresentation=false&selectedFile=44003955&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1706,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    3
+   ],
+   "pessoas": [
+    "Maria",
+    "Manoel Gomes",
+    "Maria Rodrigues",
+    "Marcos Dias",
+    "Manoel Martins Beja"
+   ],
+   "resumo": "Batismo de Maria, filha de Manoel Gomes e de Maria Rodrigues, da freguesia da Vera Cruz, a 10 de Novembro de 1706.",
+   "texto": "Aos dez dias do mês de Novembro de 1706 baptizei e pus os Santos Óleos a Maria, filha de Manoel Gomes e de Maria Rodrigues, desta freguesia da Vera Crux. Foram Padrinhos Marcos Dias e Maria de São Romão [?], e por verdade fiz este assento, que assinei, dia e mês e ano ut supra. O Prior Manoel Martins Beja.",
+   "margem": "Maria",
+   "seguro": "média",
+   "aviso": "O nome da madrinha («de Saõ Romaõ») não é inteiramente seguro. O apelido da mãe está abreviado «Roiz» (Rodrigues).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f88e29f241dc432b8ec6e7516a859e3a?isRepresentation=false&selectedFile=44003955&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1706,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    3
+   ],
+   "pessoas": [
+    "Maria",
+    "Joam de Monte",
+    "Catherina Fialha",
+    "Pedro Marques",
+    "Manoel Martins Beja",
+    "Pedro Fialho",
+    "Lianor Fialha"
+   ],
+   "resumo": "Batismo de Maria, filha de Joam de Monte e de Catherina Fialha, a 21 de Novembro de 1706, pelo padre Pedro Marques, morador em Portel, com licença do prior do lugar. O padrinho, o doutor Pedro Fialho, morava em Vila de Frades.",
+   "texto": "Aos vinte e um dia do mês de Novembro de mil e seiscentos [sic] e seis, eu o Padre Pedro Marques, presbítero do hábito de São Pedro, morador na vila de Portel, com licença do Reverendo Padre Prior deste Lugar da Vera Crux, Manoel Martins Beja, baptizei e pus os Santos Óleos a Maria, filha de Joam de Monte e de Catherina Fialha, sendo do primeiro matrimónio dentre ambos, e não teve outra deste nome. Foram padrinhos o Doutor Pedro Fialho, morador em Vila de Frades, e Lianor Fialha, da mesma freguesia, de que fiz este termo, que assinei hoje, dia, mês, era ut supra. O Padre Pedro Marques.",
+   "margem": "Maria, filha de Joam de Monte e de Catherina Fialha",
+   "seguro": "média",
+   "aviso": "O padre escreveu «mil e seis sentos e seis», por lapso: o assento está entre os de 10 de Novembro e 26 de Dezembro de 1706. Na assinatura há um sinal, semelhante a uma cruz, entre «Pedro» e «Marques».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f88e29f241dc432b8ec6e7516a859e3a?isRepresentation=false&selectedFile=44003955&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1706,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Manoel",
+    "Antonio Rodrigues",
+    "Catherina Nunes",
+    "Manoel Ribeiro",
+    "Domingas Fialha",
+    "Manoel Martins Beja"
+   ],
+   "resumo": "Batismo de Manoel, filho de Antonio Rodrigues e de Catherina Nunes, a 26 de Dezembro de 1706.",
+   "texto": "Em os vinte e seis dias do mês de Dezembro de mil e setecentos e seis baptizei e pus os Santos Óleos a Manoel, filho de Antonio Rodrigues e de Catherina Nunes, do primeiro Matrimónio. Foram Padrinhos Manoel Ribeiro e Domingas Fialha, e por verdade fiz este assento, dia, mês e ano ut supra. O Prior Manoel Martins Beja.",
+   "margem": "[Mano]el",
+   "seguro": "alta",
+   "aviso": "A nota de margem está cortada: só se lê o fim da abreviatura. O apelido do pai está abreviado «Roiz» (Rodrigues).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f88e29f241dc432b8ec6e7516a859e3a?isRepresentation=false&selectedFile=44003954&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1707,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Francisco",
+    "Manoel Sobrinho",
+    "Catherina Jorge",
+    "Pedro Marques",
+    "Manoel Pires",
+    "Ignes Afonso"
+   ],
+   "resumo": "Batismo de Francisco, filho de Manoel Sobrinho e de Catherina Jorge, a 23 de Janeiro de 1707. O padrinho Manoel Pires é hortelão; a madrinha é da herdade do Pinel, termo de Beja.",
+   "texto": "Aos vinte e três dias do mês de Janeiro de mil e setecentos e sete, eu o Padre Pedro Marques, presbítero do hábito de São Pedro, encomendado nesta Igreja da Vera Cruz pelo Reverendo Vigário Antonio Fernandes, baptizei e pus os Santos Óleos a Francisco, filho de Manoel Sobrinho e de Catherina Jorge, sendo do primeiro Matrimónio, e não teve outro deste nome. Foram padrinhos Manoel Pires, hortelão, e Ignes Afonso, da herdade do Pinel [?], termo de Beja, e por verdade fiz este termo, que assinei hoje, dia, mês e era ut supra. O Padre Pedro Marques.",
+   "margem": "Francisco, filho de Manoel Sobrinho",
+   "seguro": "média",
+   "aviso": "No ano, o padre riscou «e seis» antes de «e sete centos». O apelido do vigário está abreviado «Frz» (Fernandes). O nome da herdade («Pinel») não é seguro.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f88e29f241dc432b8ec6e7516a859e3a?isRepresentation=false&selectedFile=44003954&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1707,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Sabastião",
+    "Domingos Martins",
+    "Guimar Rodrigues",
+    "Pedro Marques",
+    "Manoel da Costa",
+    "Maria Lourenço",
+    "Manoel Martins Beja"
+   ],
+   "resumo": "Batismo de Sebastião, filho de Domingos Martins e de Guiomar Rodrigues, a 30 de Janeiro de 1707, pelo padre Pedro Marques, na ausência do prior Manoel Martins Beja. O assento começa numa página e termina na seguinte.",
+   "texto": "Aos trinta dias do mês de Janeiro de mil e setecentos e sete, eu o Padre Pedro Marques, presbítero do hábito de São Pedro, encomendado nesta Igreja da Vera Cruz pelo Reverendo Vigário Antonio Fernandes, da vila de Portel, em ausência do Reverendo Padre Prior Manoel Martins Beja, baptizei e pus os Santos Óleos a Sabastião, filho de Domingos Martins, sendo do primeiro. Declaro que a mãe se chama Guimar Rodrigues, e não tiveram outro deste nome. Foram padrinhos Manoel da Costa e Maria Lourenço, de que fiz este termo, que assinei hoje, dia, mês e era ut supra. O Padre Pedro Marques.",
+   "margem": "Sabastião, filho de Domingos Martins",
+   "seguro": "média",
+   "aviso": "Na passagem de uma página para a outra o padre repetiu «de Domingos» («filho de domingos / de do mingos Martins»); aqui vai uma só vez. Repetiu também «de» antes de «mil» e «de São» antes de «Pedro». Depois de «sendo do primeiro» falta a palavra «matrimónio» no original. O apelido do vigário está abreviado «Frz» e o da madrinha «L.co» (Lourenço).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f88e29f241dc432b8ec6e7516a859e3a?isRepresentation=false&selectedFile=44003954&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1707,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Manoel",
+    "Andre Gomes",
+    "Catherina Barras",
+    "Thome Martins",
+    "Francisca Gomes",
+    "Pedro Marques",
+    "Manoel Martins Beja"
+   ],
+   "resumo": "Batismo de Manoel, filho de Andre Gomes e de Catherina Barras, a 13 de Fevereiro de 1707. O padrinho Thome Martins é lavrador da Corte do Pereiro, termo de Portel; uma declaração final diz que a madrinha é também da Corte do Pereiro, freguesia de Alqueva.",
+   "texto": "Aos treze dias do mês de Fevereiro de mil e setecentos e sete, eu o Padre Pedro Marques, presbítero do hábito de São Pedro, com licença do Reverendo Padre Prior Manoel Martins Beja, desta Igreja da Vera Cruz, baptizei e pus os Santos Óleos a Manoel, filho de Andre Gomes e de Catherina Barras [?], sendo do primeiro matrimónio dentre ambos, e não tiveram outro deste nome. Foram padrinhos Thome Martins, lavrador da Corte do Pireiro, do termo de Portel, e Francisca Gomes, do mesmo Lugar da Vera Cruz, de que fiz este termo, que assinei hoje, dia, mês e era ut supra. O Padre Pedro Marques. Declaro que a Francisca Gomes acima nomeada, que é também da Corte do Pireiro, freguesia de Alqueva.",
+   "margem": "Manoel, filho de Andre Gomes e de Catherina Barras",
+   "seguro": "média",
+   "aviso": "O apelido da mãe pode ser «Barra» ou «Barras»: o traço final parece um «s». A declaração sobre a madrinha está depois da assinatura.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f88e29f241dc432b8ec6e7516a859e3a?isRepresentation=false&selectedFile=44003954&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1707,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Josephe",
+    "Manoel Vicente",
+    "Catherina Rodrigues",
+    "Josephe Rodrigues Cavalleiro",
+    "Pedro Marques"
+   ],
+   "resumo": "Batismo de Josephe, filho de Manoel Vicente e de Catherina Rodrigues, a 20 de Fevereiro de 1707.",
+   "texto": "Ao vinte dias do mês de Fevereiro de mil e sete [sic] e sete, eu o Padre Pedro Marques, presbítero do hábito de São Pedro, encomendado nesta Igreja da Vera Cruz pelo Reverendo Padre Vigário Antonio Fernandes, da vila de Portel, baptizei e pus os Santos Óleos a Josephe, filho de Manoel Vicente e de Catherina Rodrigues, dentre ambos, e não teve outro deste nome, sendo do primeiro matrimónio. Foram padrinhos Josephe Rodrigues Cavalleiro, do mesmo Lugar, e Catherina Rodrigues, de que fiz este termo, que assinei hoje, dia, mês e ano ut supra. O Padre Pedro Marques.",
+   "margem": "Josephe, filho de Manoel Vicente e de Catherina Rodrigues",
+   "seguro": "média",
+   "aviso": "No ano falta a palavra «centos»: está escrito «mil e sete e sete». Os apelidos «Rodrigues» estão abreviados «Roz» e o do vigário «Frz» (Fernandes). Há uma pequena rasura antes de «dentre ambos».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f88e29f241dc432b8ec6e7516a859e3a?isRepresentation=false&selectedFile=44003953&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1707,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Maria",
+    "Manoel Dias",
+    "Maria de São Pedro",
+    "Manoel da Cruz",
+    "Manoel Godinho",
+    "Maria da Trindade",
+    "Pedro Marques"
+   ],
+   "resumo": "Batismo de Maria, filha de Manoel Dias e de Maria de São Pedro, a 6 de Março de 1707. O casal já tivera duas filhas do mesmo nome.",
+   "texto": "Aos seis dias do mês de Março de mil e setecentos e sete anos, eu o Padre Pedro Marques, presbítero do hábito de São Pedro, nesta Igreja da Vera Cruz baptizei e pus os Santos Óleos a Maria, filha de Manoel Dias e de Maria de São Pedro, sendo do primeiro matrimónio dentre ambos, e do mesmo matrimónio teve já duas do mesmo nome. Foram padrinhos Manoel da Cruz, filho de Manoel Godinho, e Maria da Trindade, todos da mesma freguesia, de que fiz este termo, que assinei hoje, dia, mês e ano ut supra. O Padre Pedro Marques.",
+   "margem": "Maria, de Manoel Dias e de Maria de São Pedro",
+   "seguro": "média",
+   "aviso": "O apelido do pai do padrinho parece escrito «Gadinho».",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f88e29f241dc432b8ec6e7516a859e3a?isRepresentation=false&selectedFile=44003953&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1707,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Suzana",
+    "Inacio G.do",
+    "Maria do Monte",
+    "Manoel Gomes Caldeirão",
+    "Antonia Bautista",
+    "Pedro Marques"
+   ],
+   "resumo": "Batismo de Suzana, filha de Inacio G.do e de Maria do Monte, a 6 de Março de 1707. O padrinho Manoel Gomes Caldeirão é da vila de Portel.",
+   "texto": "Aos seis dias do mês de Março de mil e setecentos e sete anos, eu o Padre Pedro Marques, presbítero do hábito de São Pedro, nesta Igreja da Vera Cruz baptizei e pus os Santos Óleos a Suzana, filha de Inacio G.do [?] e de Maria do Monte, sendo do primeiro matrimónio dentre ambos, e não teve outra deste nome. Foram padrinhos Manoel Gomes Caldeirão, da vila de Portel, e Antonia Bautista, da mesma freguesia, de que fiz este termo, que assinei hoje, dia, mês e ano ut supra. O Padre Pedro Marques.",
+   "margem": "Suzana, filha de Inacio G.do e de Maria de Monte",
+   "seguro": "média",
+   "aviso": "O apelido do pai está abreviado «G.do», no texto e na margem, e não se desdobra com segurança.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f88e29f241dc432b8ec6e7516a859e3a?isRepresentation=false&selectedFile=44003953&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1707,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Manoel",
+    "Pedro Rodrigues",
+    "Catherina Lourenço",
+    "Antonio Alures",
+    "Catherina Rodrigues",
+    "Pedro Marques"
+   ],
+   "resumo": "Batismo de Manoel, filho de Pedro Rodrigues e de Catherina Lourenço, a 13 de Março de 1707.",
+   "texto": "Aos treze dias do mês de Março de mil e setecentos e sete anos, eu o Padre Pedro Marques, encomendado nesta Igreja da Vera Cruz, baptizei e pus os Santos Óleos a Manoel, filho de Pedro Rodrigues e de Catherina Lourenço, sendo do primeiro matrimónio dentre ambos, e não tiveram outro deste nome. Foram padrinhos Antonio Alures e Catherina Rodrigues, todos do mesmo Lugar da Vera Cruz, de que fiz este termo, que assinei hoje, dia, mês e ano ut supra. O Padre Pedro Marques.",
+   "margem": "Manoel, filho de Pedro Rodrigues e de Catherina Lourenço",
+   "seguro": "alta",
+   "aviso": "Os apelidos «Rodrigues» estão abreviados «Roz». «Alures» é a grafia antiga de Álvares.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f88e29f241dc432b8ec6e7516a859e3a?isRepresentation=false&selectedFile=44003953&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1707,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5,
+    6
+   ],
+   "pessoas": [
+    "Bento",
+    "Antonia Baptista"
+   ],
+   "resumo": "Batismo de Bento, filho de Antonia Baptista e de pai cujo nome não se lê, a 31 de Março de 1707. O assento começa numa página e termina no topo da seguinte, com a tinta quase apagada.",
+   "texto": "Aos trinta e um dias do mês de Março de mil e setecentos e sete baptizei e pus os Santos Óleos nesta Igreja da Vera Cruz a Bento [?], filho do primeiro matrimónio de [...] e de Antonia Baptista. Foram Padrinhos [...]",
+   "margem": "Bento, filho de [...] e de Antonia Bautista",
+   "seguro": "baixa",
+   "aviso": "As duas primeiras linhas estão na imagem 5 e o resto no topo da página esquerda da imagem 6, com a tinta desvanecida e a do verso transpassada. Dessa parte só se leem as duas primeiras linhas, e mal: não se leem o nome do pai, os dos padrinhos, o fecho nem a assinatura. O nome do batizado apoia-se também na nota de margem da imagem 5.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/f88e29f241dc432b8ec6e7516a859e3a?isRepresentation=false&selectedFile=44003953&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

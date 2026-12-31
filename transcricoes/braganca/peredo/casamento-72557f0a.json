@@ -1,0 +1,46 @@
+{
+ "livro": {
+  "titulo": "Casamentos de Peredo, 1684–1722",
+  "freguesia": "Peredo",
+  "concelho": "Macedo de Cavaleiros",
+  "distrito": "Bragança",
+  "tipo": "casamento",
+  "anos": [
+   1684,
+   1722
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBM/PRQ/MCD24/002/0003M",
+  "docId": "72557f0ac97442069ce714638cffa199",
+  "url": "https://digitarq.arquivos.pt/fileViewer/72557f0ac97442069ce714638cffa199?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1722,
+   "tipo": "casamento",
+   "numero": "",
+   "imagens": [
+    48,
+    49
+   ],
+   "pessoas": [
+    "Izabel Pinheira",
+    "Francisco Luis",
+    "Manoel Cordeiro",
+    "Izabel Rodrigues",
+    "Domingos da Rocha Castro",
+    "Gaspar da Rocha",
+    "Gregorio Luis"
+   ],
+   "resumo": "A 12 de julho de 1722, Izabel Pinheira, viúva de Francisco Luis, casou com Manoel Cordeiro, viúvo de Izabel Rodrigues, do lugar de Agrebom.",
+   "texto": "Aos doze dias do mês de julho da era de mil e setecentos e vinte dois, feitas todas as denunciações como manda o Sagrado Concílio e Constituição deste arcebispado, se receberam em minha presença, o vigário Domingos da Rocha Castro, Izabel Pinheira, viúva que ficou de Francisco Luis, deste lugar, com Manoel Cordeiro, viúvo que ficou de Izabel Rodrigues, do lugar de Agrebom, desta mesma terra e comarca.\nE me não resultou impedimento algum, porquanto me apresentaram certidão do muito reverendo abade de Agrebom, e eu da minha parte o não tinha.\nTestemunhas: Cristovão da Silva e Gaspar da Rocha e o Padre Gregorio Luis e a mais parte do povo. E por verdade fiz este que assino, mês, era ut supra.\nO vigário Domingos da Rocha Castro\nCristovão da Silva e Sarmento [?]\nO Padre Gregorio Luis\nGaspar da Rocha",
+   "margem": "Manoel Cordeiro e Izabel Pinheira",
+   "seguro": "alta",
+   "aviso": "O último apelido da assinatura de Cristovão da Silva está abreviado («Sarm.to»).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/72557f0ac97442069ce714638cffa199?isRepresentation=false&selectedFile=38513928&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

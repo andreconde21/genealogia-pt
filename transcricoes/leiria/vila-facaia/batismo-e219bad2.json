@@ -1,0 +1,357 @@
+{
+ "livro": {
+  "titulo": "Batismos de Vila Facaia, 1604–1769",
+  "freguesia": "Vila Facaia",
+  "concelho": "Pedrógão Grande",
+  "distrito": "Leiria",
+  "tipo": "batismo",
+  "anos": [
+   1604,
+   1769
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADLRA/PRQ/PPGR03/001/0001",
+  "docId": "e219bad29bd9493891cd77ce60628706",
+  "url": "https://digitarq.arquivos.pt/fileViewer/e219bad29bd9493891cd77ce60628706?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1631,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Manoel",
+    "Balthezar Fernandes",
+    "Catharina Thomás",
+    "Domingos Simões",
+    "Maria",
+    "Pedro Fernandes",
+    "Domingos da Gama"
+   ],
+   "resumo": "Baptismo de Manoel, filho de Balthezar Fernandes e Catharina Thomás, da Salaborda Nova.",
+   "texto": "Em os dois dias de Julho de seiscentos e trinta e um baptizei Manoel, filho de Balthezar Fernandes e Catharina Thomás, moradores na Salaborda Nova; foram padrinhos Domingos Simões, e Maria, filha de Pedro Fernandes do dito lugar; em cuja certeza fiz esta lembrança que assinei, dia, mês e ano ut supra. Domingos da Gama.",
+   "margem": "Salaborda Nova | Manoel",
+   "seguro": "alta",
+   "aviso": "Estes assentos não são os originais: o fólio 1r do livro traz uma nota de 1700, assinada pelo Licenciado Manoel de Sousa Arnaut, declarando que nele se trasladaram os assentos antigos de baptismo da igreja por os originais estarem ilegíveis e esfarrapados. As datas não seguem ordem cronológica, o que confirma tratar-se de cópias. O nome Balthezar está abreviado (B.ar); desdobra-se como o livro o escreve por extenso na imagem 12.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e219bad29bd9493891cd77ce60628706?isRepresentation=false&selectedFile=46466393&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1632,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Antonio",
+    "Balthezar Paes",
+    "Catharina Simões",
+    "Manoel Correa",
+    "Domingas Fernandes",
+    "Vicente Fernandes",
+    "Domingos da Gama"
+   ],
+   "resumo": "Baptismo de Antonio, filho de Balthezar Paes e Catharina Simões, de Aldeia das Freiras.",
+   "texto": "Em os quatro de Janeiro de seiscentos e trinta e dois baptizei Antonio, filho de Balthezar Paes e Catharina Simões, sua mulher, do lugar de Aldeia das Freiras desta freguesia; foram padrinhos Manoel Correa da vila do Pedrógão, e Domingas Fernandes, mulher de Vicente Fernandes, moradores no mesmo lugar de Aldeia das Freiras; em cuja certeza, e fé, fiz esta lembrança que assinei, dia, mês e ano ut supra. Domingos da Gama.",
+   "margem": "Aldea | Antonio",
+   "seguro": "média",
+   "aviso": "Estes assentos não são os originais: o fólio 1r do livro traz uma nota de 1700, assinada pelo Licenciado Manoel de Sousa Arnaut, declarando que nele se trasladaram os assentos antigos de baptismo da igreja por os originais estarem ilegíveis e esfarrapados. As datas não seguem ordem cronológica, o que confirma tratar-se de cópias. O nome Balthezar está abreviado (B.ar); desdobra-se como o livro o escreve por extenso na imagem 12. O nome do baptizado está abreviado no texto e na margem; lê-se Antonio por ser a mesma abreviatura usada na imagem 12, mas não está por extenso.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e219bad29bd9493891cd77ce60628706?isRepresentation=false&selectedFile=46466393&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1632,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Catharina",
+    "Simão Fernandes",
+    "Catharina João",
+    "Jorge",
+    "Manoel Fernandes",
+    "Domingas João",
+    "Domingos da Gama"
+   ],
+   "resumo": "Baptismo de Catharina, filha de Simão Fernandes e Catharina João, do Ramalho. Madrinha viúva.",
+   "texto": "Em os doze de Janeiro de seiscentos e trinta e dois baptizei a Catharina, filha de Simão Fernandes e Catharina João do Ramalho desta freguesia; foram padrinhos Jorge, filho de Manoel Fernandes do Ramalho, e Domingas João, viúva, moradora nas Várzeas; e por verdade fiz esta lembrança que assinei, hoje dia, mês e ano ut supra. Domingos da Gama.",
+   "margem": "Ramalho | Catharina",
+   "seguro": "alta",
+   "aviso": "Estes assentos não são os originais: o fólio 1r do livro traz uma nota de 1700, assinada pelo Licenciado Manoel de Sousa Arnaut, declarando que nele se trasladaram os assentos antigos de baptismo da igreja por os originais estarem ilegíveis e esfarrapados. As datas não seguem ordem cronológica, o que confirma tratar-se de cópias.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e219bad29bd9493891cd77ce60628706?isRepresentation=false&selectedFile=46466393&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1632,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    12
+   ],
+   "pessoas": [
+    "Manoel",
+    "Affonço João",
+    "Maria Lopes",
+    "Antonio Domingues",
+    "Catharina João",
+    "Simão Vaz",
+    "Domingos da Gama"
+   ],
+   "resumo": "Baptismo de Manoel, filho de Affonço João e Maria Lopes, do casal de Lopeannes.",
+   "texto": "Em os quinze de Dezembro de seiscentos e trinta e dois baptizei Manoel, filho de Affonço João e Maria Lopes, moradores no casal de Lopeannes; foram padrinhos Antonio Domingues de Vila Facaia, e Catharina João, mulher de Simão Vaz dos Povoraes, todos desta freguesia; em cuja certeza, e fé de verdade, fiz esta lembrança que assinei, hoje dia, mês e ano ut supra. Domingos da Gama.",
+   "margem": "Lopeanes | 1632 | Manoel",
+   "seguro": "alta",
+   "aviso": "Estes assentos não são os originais: o fólio 1r do livro traz uma nota de 1700, assinada pelo Licenciado Manoel de Sousa Arnaut, declarando que nele se trasladaram os assentos antigos de baptismo da igreja por os originais estarem ilegíveis e esfarrapados. As datas não seguem ordem cronológica, o que confirma tratar-se de cópias.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e219bad29bd9493891cd77ce60628706?isRepresentation=false&selectedFile=46466392&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1632,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    12
+   ],
+   "pessoas": [
+    "Maria",
+    "João Martins",
+    "Catharina Lopes",
+    "Pedro João",
+    "Izabel",
+    "Simão Lopes",
+    "Domingos da Gama"
+   ],
+   "resumo": "Baptismo de Maria, filha de João Martins e Catharina Lopes, do lugar de Lopeannes.",
+   "texto": "Em os quinze de Outubro de seiscentos e trinta e dois baptizei a Maria, filha de João Martins e Catharina Lopes, sua mulher, moradores no lugar de Lopeannes; foram padrinhos Pedro João das Sarsedas, e Izabel, filha de Simão Lopes do dito lugar; em cuja certeza fiz esta lembrança que assinei, hoje dia, mês e ano ut supra. Domingos da Gama.",
+   "margem": "Lopeanes | Maria",
+   "seguro": "alta",
+   "aviso": "Estes assentos não são os originais: o fólio 1r do livro traz uma nota de 1700, assinada pelo Licenciado Manoel de Sousa Arnaut, declarando que nele se trasladaram os assentos antigos de baptismo da igreja por os originais estarem ilegíveis e esfarrapados. As datas não seguem ordem cronológica, o que confirma tratar-se de cópias.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e219bad29bd9493891cd77ce60628706?isRepresentation=false&selectedFile=46466392&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1633,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Maria",
+    "Balthezar Lopes",
+    "Agostinha Simoa",
+    "Pedro Carvalho",
+    "Izabel Affonço",
+    "Niculao Francisco",
+    "Domingos da Gama"
+   ],
+   "resumo": "Baptismo de Maria, filha de Balthezar Lopes e Agostinha Simoa, moradores no Ramalho.",
+   "texto": "Em o primeiro de Maio de seiscentos e trinta e três baptizei a Maria, filha de Balthezar Lopes e de sua mulher Agostinha Simoa, moradores no Ramalho desta freguesia; foram padrinhos Pedro Carvalho, morador na vila do Pedrógão, e madrinha Izabel Affonço, mulher de Niculao Francisco, morador na Salaborda Velha; em cuja certeza, e fé é verdade, fiz esta lembrança que assinei, hoje dia, mês e ano ut supra. Domingos da Gama.",
+   "margem": "Ramalho | Maria",
+   "seguro": "alta",
+   "aviso": "Estes assentos não são os originais: o fólio 1r do livro traz uma nota de 1700, assinada pelo Licenciado Manoel de Sousa Arnaut, declarando que nele se trasladaram os assentos antigos de baptismo da igreja por os originais estarem ilegíveis e esfarrapados. As datas não seguem ordem cronológica, o que confirma tratar-se de cópias. O nome Balthezar está abreviado (B.ar); desdobra-se como o livro o escreve por extenso na imagem 12.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e219bad29bd9493891cd77ce60628706?isRepresentation=false&selectedFile=46466393&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1633,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Pedro",
+    "Antonio João",
+    "Izabel Fernandes",
+    "Simão",
+    "Maria",
+    "Manoel Fernandes",
+    "Domingos da Gama"
+   ],
+   "resumo": "Baptismo de Pedro, filho de Antonio João e Izabel Fernandes, moradores no Pinheiro.",
+   "texto": "Em os dez de Junho de seiscentos e trinta e três baptizei Pedro, filho de Antonio João e de Izabel Fernandes, moradores no Pinheiro desta freguesia; foram padrinhos Simão, e madrinha Maria, filhos de Manoel Fernandes do Ramalho, todos desta freguesia; em cuja certeza, e fé de verdade, fiz esta lembrança que assinei, hoje dia e ano ut supra. Domingos da Gama.",
+   "margem": "Pinheiro | Pedro",
+   "seguro": "alta",
+   "aviso": "Estes assentos não são os originais: o fólio 1r do livro traz uma nota de 1700, assinada pelo Licenciado Manoel de Sousa Arnaut, declarando que nele se trasladaram os assentos antigos de baptismo da igreja por os originais estarem ilegíveis e esfarrapados. As datas não seguem ordem cronológica, o que confirma tratar-se de cópias. O nome do baptizado lê-se partido entre linhas (Pe-/dro) e confirma-se pela margem direita.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e219bad29bd9493891cd77ce60628706?isRepresentation=false&selectedFile=46466393&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1633,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Manoel",
+    "Manoel João",
+    "Catharina Fernandes",
+    "Simão Carvalho",
+    "Anna Luis",
+    "João Fernandes",
+    "Domingos da Gama"
+   ],
+   "resumo": "Baptismo de Manoel, filho de Manoel João e Catharina Fernandes, das Várzeas.",
+   "texto": "Aos vinte e oito de Junho da sobredita era baptizei a Manoel, filho de Manoel João e de Catharina Fernandes, sua mulher; foram padrinhos Simão Carvalho, e Anna Luis, mulher de João Fernandes das Várzeas, onde moram os pais do baptizado, todos desta freguesia; em cuja certeza, e fé de verdade, fiz esta lembrança que assinei, hoje dia, mês e ano ut supra. Domingos da Gama.",
+   "margem": "Varzeas | Manoel",
+   "seguro": "alta",
+   "aviso": "Estes assentos não são os originais: o fólio 1r do livro traz uma nota de 1700, assinada pelo Licenciado Manoel de Sousa Arnaut, declarando que nele se trasladaram os assentos antigos de baptismo da igreja por os originais estarem ilegíveis e esfarrapados. As datas não seguem ordem cronológica, o que confirma tratar-se de cópias. A «sobredita era» é a do assento anterior, 1633.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e219bad29bd9493891cd77ce60628706?isRepresentation=false&selectedFile=46466393&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1634,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Marcos",
+    "Simão Carvalho",
+    "Catharina João",
+    "Pedro Francisco",
+    "Anna Luis",
+    "João Fernandes",
+    "Domingos da Gama"
+   ],
+   "resumo": "Baptismo de Marcos, filho de Simão Carvalho e Catharina João, das Várzeas.",
+   "texto": "Em os dez de Maio de seiscentos e trinta e quatro baptizei a Marcos, filho de Simão Carvalho e de Catharina João, moradores nas Várzeas desta freguesia; foram padrinhos Pedro Francisco, morador em Nodeirinho, freguesia da Senhora da Graça, e Anna Luis, mulher de João Fernandes das Várzeas; em cuja certeza fiz este assento que assinei, dia, mês e ano ut supra. Domingos da Gama.",
+   "margem": "Varzeas | Marcos",
+   "seguro": "alta",
+   "aviso": "Estes assentos não são os originais: o fólio 1r do livro traz uma nota de 1700, assinada pelo Licenciado Manoel de Sousa Arnaut, declarando que nele se trasladaram os assentos antigos de baptismo da igreja por os originais estarem ilegíveis e esfarrapados. As datas não seguem ordem cronológica, o que confirma tratar-se de cópias. O lugar de Nodeirinho está abreviado (Nodr.º); por extenso no assento de 20 de Maio de 1634.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e219bad29bd9493891cd77ce60628706?isRepresentation=false&selectedFile=46466393&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1634,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Manoel",
+    "Simão Fernandes",
+    "Maria Nunes",
+    "Jorge Fernandes",
+    "Agostinha Simoa",
+    "Balthezar Lopes",
+    "Domingos da Gama"
+   ],
+   "resumo": "Baptismo de Manoel, filho de Simão Fernandes e Maria Nunes, do Ramalho.",
+   "texto": "Em quinze de Janeiro de seiscentos e trinta e quatro baptizei Manoel, filho de Simão Fernandes e de Maria Nunes, sua mulher, moradores no Ramalho desta freguesia; foram padrinhos Jorge Fernandes, e madrinha Agostinha Simoa, mulher de Balthezar Lopes do dito lugar; e por verdade fiz esta lembrança que assinei, hoje dia, mês e ano ut supra. Domingos da Gama.",
+   "margem": "Ramalho | Manoel",
+   "seguro": "alta",
+   "aviso": "Estes assentos não são os originais: o fólio 1r do livro traz uma nota de 1700, assinada pelo Licenciado Manoel de Sousa Arnaut, declarando que nele se trasladaram os assentos antigos de baptismo da igreja por os originais estarem ilegíveis e esfarrapados. As datas não seguem ordem cronológica, o que confirma tratar-se de cópias. O nome Balthezar está abreviado (B.ar); desdobra-se como o livro o escreve por extenso na imagem 12.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e219bad29bd9493891cd77ce60628706?isRepresentation=false&selectedFile=46466393&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1634,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Marcos",
+    "Antonio Francisco",
+    "Domingas João",
+    "Pedro Francisco",
+    "Anna Luis",
+    "João Fernandes",
+    "Domingos da Gama"
+   ],
+   "resumo": "Baptismo de Marcos, declarado filho espúrio de Antonio Francisco, de Nodeirinho, e de Domingas João, viúva, das Várzeas.",
+   "texto": "Em os vinte de Maio de seiscentos e trinta e quatro baptizei a Marcos, filho espúrio de Antonio Francisco, morador em Nodeirinho, freguesia da Senhora da Graça, e de Domingas João, viúva, moradora nas Várzeas desta freguesia; foram padrinhos Pedro Francisco, morador em Nodeirinho, e Anna Luis, mulher de João Fernandes das Várzeas desta freguesia; em cuja certeza fiz esta lembrança que assinei, hoje dia, mês e ano ut supra. Domingos da Gama.",
+   "margem": "Varzeas | Marcos",
+   "seguro": "alta",
+   "aviso": "Estes assentos não são os originais: o fólio 1r do livro traz uma nota de 1700, assinada pelo Licenciado Manoel de Sousa Arnaut, declarando que nele se trasladaram os assentos antigos de baptismo da igreja por os originais estarem ilegíveis e esfarrapados. As datas não seguem ordem cronológica, o que confirma tratar-se de cópias.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e219bad29bd9493891cd77ce60628706?isRepresentation=false&selectedFile=46466393&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1634,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Izabel",
+    "Niculao Simões",
+    "Maria Fernandes",
+    "Manoel Fernandes",
+    "Domingas",
+    "Domingos Pires",
+    "Domingos da Gama"
+   ],
+   "resumo": "Baptismo de Izabel, filha de Niculao Simões e Maria Fernandes, de Vila Facaia.",
+   "texto": "Em os trinta de Setembro de seiscentos e trinta e quatro baptizei a Izabel, filha de Niculao Simões e de Maria Fernandes, sua mulher, moradores em Vila Facaia; foram padrinhos Manoel Fernandes, morador na Salaborda, e Domingas, filha de Domingos Pires do Val da Nogueira, todos desta freguesia; em cuja certeza fiz esta lembrança que assinei, hoje dia, mês e ano ut supra. Domingos da Gama.",
+   "margem": "Vila | Izabel",
+   "seguro": "alta",
+   "aviso": "Estes assentos não são os originais: o fólio 1r do livro traz uma nota de 1700, assinada pelo Licenciado Manoel de Sousa Arnaut, declarando que nele se trasladaram os assentos antigos de baptismo da igreja por os originais estarem ilegíveis e esfarrapados. As datas não seguem ordem cronológica, o que confirma tratar-se de cópias. O lugar Val da Nogueira está abreviado (Valdanog.ª); na margem, V.ª (Vila).",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e219bad29bd9493891cd77ce60628706?isRepresentation=false&selectedFile=46466393&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1635,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    11
+   ],
+   "pessoas": [
+    "Manoel",
+    "Simão Vaz",
+    "Catharina João",
+    "João Fernandes da Soalheira",
+    "Anna Luis",
+    "João Fernandes das Várzeas",
+    "Domingos da Gama"
+   ],
+   "resumo": "Baptismo de Manoel, filho de Simão Vaz e Catharina João, moradores nos Povoraes.",
+   "texto": "Em os três de Março de seiscentos e trinta e cinco baptizei a Manoel, filho de Simão Vaz e de Catharina João, sua mulher, moradores nos Povoraes desta freguesia; foram padrinhos João Fernandes da Soalheira, freguesia da Senhora da Graça, e Anna Luis, mulher de João Fernandes das Várzeas da dita freguesia; e por verdade fiz esta lembrança, dia, mês e ano ut supra. Domingos da Gama.",
+   "margem": "Povoraes | Manoel",
+   "seguro": "alta",
+   "aviso": "Estes assentos não são os originais: o fólio 1r do livro traz uma nota de 1700, assinada pelo Licenciado Manoel de Sousa Arnaut, declarando que nele se trasladaram os assentos antigos de baptismo da igreja por os originais estarem ilegíveis e esfarrapados. As datas não seguem ordem cronológica, o que confirma tratar-se de cópias.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/e219bad29bd9493891cd77ce60628706?isRepresentation=false&selectedFile=46466393&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

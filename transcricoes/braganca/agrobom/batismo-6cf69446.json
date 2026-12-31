@@ -1,0 +1,51 @@
+{
+ "livro": {
+  "titulo": "Batismos de Agrobom, 1770–1809",
+  "freguesia": "Agrobom",
+  "concelho": "Alfândega da Fé",
+  "distrito": "Bragança",
+  "tipo": "batismo",
+  "anos": [
+   1770,
+   1809
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADBM/PRQ/AFE01/001/00004",
+  "docId": "6cf694469d1448f09ce9a37e2eb40b21",
+  "url": "https://digitarq.arquivos.pt/fileViewer/6cf694469d1448f09ce9a37e2eb40b21?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1783,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    109
+   ],
+   "pessoas": [
+    "Eufemea de Sá",
+    "Joze Manoel",
+    "Manoel Martins Pinheyro",
+    "Pedro Martins",
+    "Maria Pinheyra",
+    "Amaro Borges",
+    "Maria de Sá",
+    "Joze Antonio Moreyra",
+    "Maria Borges",
+    "Joam da Sylva",
+    "Domingos do Rego",
+    "Manoel Joam",
+    "Luis Cordeyro"
+   ],
+   "resumo": "José Manoel, filho de Manoel Martins Pinheiro e de Eufemea de Sá, nasceu a 5 de Janeiro de 1783 e foi batizado no dia 12 pelo Padre João da Silva, de Soeima. Padrinhos: o pároco encomendado, José António Moreira, e Maria Borges, solteira, das Felgueiras.",
+   "texto": "Joze Manoel, filho legítimo de Manoel Martins Pinheyro e de sua mulher Eufemea de Sá; é neto pela parte paterna de Pedro Martins, do lugar de Soeyma, e de Maria Pinheyra, desta freguesia, e pela materna de Amaro Borges e de Maria de Sá, ambos desta freguesia de Sam Miguel de Agrobom.\nNasceu no dia cinco de janeiro da era de mil e setecentos e oitenta e três. Foi batizado solenemente pelo Padre Joam da Sylva, do lugar de Soeyma, com comissão do Reverendo Joze Antonio Moreyra, pároco encomendado da dita freguesia, em o dia doze do referido mês e era. Logo lhe foram postos os Santos Óleos e feitas as mais cerimónias na forma do Ritual de Paulo Quinto, Pastorais e Constituições deste arcebispado.\nForam seus padrinhos o Reverendo Joze Antonio Moreyra, natural da freguesia de Sam Lourenço do lugar de Bruinhozo, termo do Mogadouro, desta comarca e arcebispado, e Maria Borges, desta freguesia, digo, solteira, das Felgueiras, anexa desta freguesia.\nTestemunhas: Domingos do Rego, Manoel Joam e Luis Cordeyro, e a maior parte do povo. E por tudo ser verdade fiz este termo, que assinei como padrinho e pároco, juntamente com as testemunhas. Dia, mês, era ut supra.\nDomingos do\n[continua noutra página]",
+   "margem": "óleos [acrescento ao texto]",
+   "seguro": "alta",
+   "aviso": "O nome da madrinha está emendado: «Maria» foi repetido por cima da palavra borrada. As últimas assinaturas estão na página seguinte, que não faz parte das imagens.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/6cf694469d1448f09ce9a37e2eb40b21?isRepresentation=false&selectedFile=38681027&fileType=IMAGE",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}

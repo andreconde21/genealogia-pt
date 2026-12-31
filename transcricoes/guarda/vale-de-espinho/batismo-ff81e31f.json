@@ -1,0 +1,359 @@
+{
+ "livro": {
+  "titulo": "Batismos de Vale de Espinho, 1751–1763",
+  "freguesia": "Vale de Espinho",
+  "concelho": "Sabugal",
+  "distrito": "Guarda",
+  "tipo": "batismo",
+  "anos": [
+   1751,
+   1763
+  ],
+  "arquivo": "DigitArq",
+  "referencia": "PT/ADGRD/PRQ/PSBG35/001/00001",
+  "docId": "ff81e31f32914581ac85d6e02d2a94d1",
+  "url": "https://digitarq.arquivos.pt/fileViewer/ff81e31f32914581ac85d6e02d2a94d1?isRepresentation=false"
+ },
+ "assentos": [
+  {
+   "ano": 1751,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    2,
+    3
+   ],
+   "pessoas": [
+    "Manoel",
+    "Manoel Fernandes Rato",
+    "Catherina Afonso",
+    "João Fernandes",
+    "Maria Martins",
+    "Manoel Vaz",
+    "Maria Afonso",
+    "Manoel Simão",
+    "Pedro Fernandes"
+   ],
+   "resumo": "Batismo de Manoel, filho de Manoel Fernandes Rato e de Catherina Afonso, a 2 de novembro de 1751. Padrinhos: dois irmãos solteiros, filhos de Manoel Simão.",
+   "texto": "Em o segundo dia de novembro de mil e setecentos e cincoenta e hum, em esta igreja de Santa Maria Madalena deste lugar de Val d'Espinho, Riba Côa, bispado de Lamego, batizei eu, o Padre Cura Pedro Fernandes, solenemente, e pus os santos óleos e li os exorcismos a Manoel, filho legítimo do primeiro matrimónio de Manoel Fernandes Rato e de sua mulher Catherina Afonso; neto pela parte paterna de João Fernandes e de sua mulher Maria Martins, e pela materna neto de Domingos, digo, de Manoel Vaz e de sua mulher Maria Afonso, naturais deste lugar de Val d'Espinho; e foram padrinhos Manoel, solteiro, e sua irmã Maria, solteira, filhos de Manoel Simão, naturais deste lugar de Val d'Espinho; e por verdade fiz este termo que assinei, dia, mês, era ut supra. O Cura Pedro Fernandes. [a seguir à assinatura:] Padrinho [?] de Manoel + solteiro, filho da Simona [...]",
+   "margem": "Manoel, filho / de Manoel / Fernandes e de / Catheri/na Afonso",
+   "seguro": "média",
+   "aviso": "A palavra \"dia\" está repetida na passagem de página. A última palavra da nota junto ao sinal do padrinho, depois da assinatura, não se lê com segurança.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ff81e31f32914581ac85d6e02d2a94d1?isRepresentation=false&selectedFile=45528187",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1751,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    3,
+    4
+   ],
+   "pessoas": [
+    "Francisco Xavier",
+    "Domingos Gonçalves",
+    "Fabiana Afonso",
+    "Catherina Martins",
+    "João Alves",
+    "Lianor",
+    "Manoel Gonçalves",
+    "Anna Martins",
+    "Pedro Fernandes"
+   ],
+   "resumo": "Batismo de Francisco Xavier, filho de Domingos Gonçalves, moço, e de Fabiana Afonso, natural de Aldeia Velha, a 12 de dezembro de 1751. O avô paterno é moleiro.",
+   "texto": "Em os doze de dezembro de mil e setecentos e cincoenta e hum, em esta igreja de Santa Maria Madalena deste lugar de Val d'Espinho, Cima Côa, bispado de Lamego, batizei eu, o Padre Cura Pedro Fernandes, solenemente, e pus os santos óleos e fiz os exorcismos a Francisco Xavier, filho legítimo do primeiro matrimónio de Domingos Gonçalves, moço, natural deste lugar de Val d'Espinho, e de sua mulher Fabiana Afonso, natural de Aldeia Velha; neto pela parte paterna de Domingos Gonçalves, moleiro, e de sua mulher Catherina Martins, naturais deste mesmo lugar; e pela materna neto de João Alves, natural de Aldeia Velha, e de sua mulher Lianor [...], natural deste lugar de Val d'Espinho. Foram padrinhos Manoel Gonçalves [...], moço, e sua mulher Anna Martins [?], ambos naturais deste lugar de Val d'Espinho; e por verdade fiz este termo que assinei, dia, mês, era ut supra. O Cura Pedro Fernandes. Do padrinho + Manoel Gonçalves.",
+   "margem": "Francisco, / filho de / Domingos Gonçalves, / moço, e / de Fabia/na Afon/so",
+   "seguro": "média",
+   "aviso": "O apelido da avó materna, Lianor, está emendado e borrado e não se lê. O canto inferior direito da imagem 3 está desbotado: falta uma palavra a seguir ao nome do padrinho e o apelido da madrinha é de leitura insegura. O pai e o avô paterno têm o mesmo nome. Na margem da imagem 4 há uma remissão para outra folha, sobre Luzia, filha de Manoel Gonçalves Seixo.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ff81e31f32914581ac85d6e02d2a94d1?isRepresentation=false&selectedFile=45528186",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1751,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    7
+   ],
+   "pessoas": [
+    "Luzia",
+    "Manoel Gonçalves Seixo",
+    "Maria Gonçalves",
+    "Domingos Gonçalves Seixo",
+    "Maria Martins",
+    "Bernardo Pires",
+    "Manoel de Sá",
+    "Catherina",
+    "Francisco Dias Meirinho",
+    "Pedro Fernandes"
+   ],
+   "resumo": "Batismo de Luzia, filha de Manoel Gonçalves Seixo e de Maria Gonçalves, a 18 de dezembro de 1751. Padrinho natural do termo da cidade da Guarda.",
+   "texto": "Aos dezoito dias de dezembro de mil e setecentos e cincoenta e hum anos, em esta freguesia de Santa Maria Madalena, Cima Côa, bispado de Lamego, batizei eu, o Cura Pedro Fernandes, solenemente, e fiz os exorcismos e pus os santos óleos a Luzia, filha legítima do primeiro matrimónio de Manoel Gonçalves Seixo e de sua mulher Maria Gonçalves, ambos naturais deste mesmo lugar; neta pela parte paterna de Domingos Gonçalves Seixo e de sua mulher Maria Martins, e pela materna de Bernardo Pires e de sua mulher Maria Gonçalves, todos naturais deste mesmo lugar. Foram padrinhos Manoel de Sá, natural do lugar dos Mejos, termo da cidade da Guarda, solteiro, e Catherina, solteira, filha de Francisco Dias Meirinho, deste lugar; e por verdade fiz este termo que assinei, dia, mês, era ut supra. O Padre Cura Pedro Fernandes. Manoel de Sá.",
+   "margem": "Luzia, / filha de / Manoel Gonçalves / Seixo, / e de Ma/ri[a] Gonçal/ves [uma palavra riscada]",
+   "seguro": "alta",
+   "aviso": "Este assento, de 18 de dezembro de 1751, está fora da ordem cronológica: vem depois de assentos de maio de 1752 e antes de assentos de julho de 1752. A mãe e a avó materna têm o mesmo nome.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ff81e31f32914581ac85d6e02d2a94d1?isRepresentation=false&selectedFile=45528182",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1752,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    4
+   ],
+   "pessoas": [
+    "Joaquim",
+    "Lourenço Antunes",
+    "Maria Antunes",
+    "João Antunes",
+    "Catherina Martins",
+    "António Antunes",
+    "Anna Antunes",
+    "Manoel Carneiro",
+    "Pedro Fernandes"
+   ],
+   "resumo": "Batismo de Joaquim, filho de Lourenço Antunes, natural de Quadrazais, e de Maria Antunes, a 3 de fevereiro de 1752. Padrinhos de Penamacor.",
+   "texto": "Aos três de fevereiro de mil e setecentos e cincoenta [?] e dois anos, em esta igreja de Santa Maria Madalena deste lugar de Val d'Espinho, Cima Côa, deste bispado de Lamego, batizei eu, o Padre Pedro Fernandes, Cura em este mesmo lugar, solenemente, e pus os santos óleos e li os exorcismos a Joaquim, filho legítimo de Lourenço Antunes e de sua mulher Maria Antunes, primeiro matrimónio, ele natural de Quadrazais, ela natural deste lugar; neto pela parte paterna de João Antunes e de sua mulher Catherina Martins, ele natural da Ruvina [?], ela natural de Quadrazais; e pela materna neto de António Antunes, natural do lugar de Pega, bispado da Guarda, e de sua mulher Anna Antunes, natural deste de Val d'Espinho; e por verdade fiz este termo que assinei, dia, mês, era ut supra. Foram padrinhos Manoel Carneiro, de Penamacor, e sua mulher. O Cura Pedro Fernandes.",
+   "margem": "Joaquim, / filho de Lou/renço Antu/nes e Maria / Antunes",
+   "seguro": "média",
+   "aviso": "A palavra \"cincoenta\", no ano, está emendada e borrada. A naturalidade do avô paterno (\"Ruvina\") é de leitura provável. O nome da madrinha não é dito.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ff81e31f32914581ac85d6e02d2a94d1?isRepresentation=false&selectedFile=45528185",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1752,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5
+   ],
+   "pessoas": [
+    "Manoel",
+    "João Lourenço",
+    "Maria Afonsa",
+    "Anna Rodrigues",
+    "Domingos Barandos",
+    "Theresa Francisca",
+    "Manoel Gonçalves",
+    "Maria Gonçalves",
+    "Pedro Fernandes"
+   ],
+   "resumo": "Batismo de Manoel, filho de João Lourenço, natural dos Fojos, e de Maria Afonsa, a 24 de maio de 1752.",
+   "texto": "Aos vinte e coatro de maio de mil e setecentos e cincoenta e dois anos, eu, o Padre Pedro Fernandes, Cura actual em este lugar de Val d'Espinho, Cima Côa, deste bispado de Lamego, em a igreja de Santa Maria Madalena batizei solenemente e fiz os exorcismos e pus os santos óleos a Manoel, filho legítimo do primeiro matrimónio de João Lourenço, natural do lugar dos Fojos, orago de São Pedro ad Vincula, e de sua mulher Maria Afonsa, natural deste lugar de Val d'Espinho; neto pela parte paterna de João Lourenço, natural do lugar de Quadrazais, e de sua mulher Anna Rodrigues, natural dos Fojos; e pela materna neto de Domingos Barandos e de sua mulher Theresa Francisca, naturais de lugar de Val d'Espinho. Foram padrinhos Manoel Gonçalves, neto, e sua mulher Maria Gonçalves, todos deste lugar de Val d'Espinho; e por verdade fiz este termo que assinei, dia, mês, era ut supra. O Cura Pedro Fernandes. De Manoel + Gonçalves, neto.",
+   "margem": "Manoel, / filho / de João / Louren/ço e Ma/ria Afonso",
+   "seguro": "alta",
+   "aviso": "O apelido da mãe está emendado: lê-se \"Afonsa\", com as últimas letras riscadas; a margem diz \"Afonso\". O pai e o avô paterno têm o mesmo nome.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ff81e31f32914581ac85d6e02d2a94d1?isRepresentation=false&selectedFile=45528184",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1752,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    5,
+    6
+   ],
+   "pessoas": [
+    "Maria",
+    "José Gonçalves",
+    "Maria Martins",
+    "Domingos Gonçalves",
+    "Manoel Gonçalves",
+    "Maria Vaz",
+    "Pedro Fernandes"
+   ],
+   "resumo": "Batismo de Maria, filha de José Gonçalves e de Maria Martins, no mesmo dia 24 de maio de 1752.",
+   "texto": "Em o mesmo dia acima batizei eu, o Padre Pedro Fernandes, Cura actual em este lugar de Val d'Espinho, freguesia de Santa Maria Madalena, Cima Côa, deste bispado de Lamego; batizei solenemente e fiz os exorcismos e pus os santos óleos a Maria, filha legítima do primeiro matrimónio de José Gonçalves e de sua mulher Maria Martins, naturais deste lugar de Val d'Espinho; neta pela parte paterna de Domingos Gonçalves e de sua mulher Maria Martins, e pela materna de Manoel Gonçalves e Maria Martins, todos naturais deste lugar de Val d'Espinho, freguesia de Santa Maria Madalena. Foram padrinhos Domingos Gonçalves e sua mulher Maria Vaz, deste mesmo lugar; e por verdade fiz este termo que assinei com o padrinho, dia, mês, era ut supra. O Cura Pedro Fernandes. Domingos Gonçalves + Meiman [?]",
+   "margem": "Maria, / filha / de José / Gonçal/ves e / Maria / Martins",
+   "seguro": "média",
+   "aviso": "O dia (24 de maio de 1752) vem do assento anterior, na mesma página. O apelido do padrinho está emendado sobre outra palavra, com o fim riscado. A alcunha junto ao sinal do padrinho (\"Meiman\") é de leitura insegura. A mãe e as duas avós chamam-se Maria Martins.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ff81e31f32914581ac85d6e02d2a94d1?isRepresentation=false&selectedFile=45528184",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1752,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    6
+   ],
+   "pessoas": [
+    "António",
+    "Domingos Martins",
+    "Isabel Gonçalves",
+    "António Martins",
+    "Sabastiana Afonso",
+    "Domingos Gonçalves Louro",
+    "Maria Moreira",
+    "Pedro Fernandes"
+   ],
+   "resumo": "Batismo de António, filho de Domingos Martins e de Isabel Gonçalves, no mesmo dia; tinha sido batizado em casa por necessidade e recebe agora os óleos.",
+   "texto": "Em o mesmo dia fiz os exorcismos e pus os santos óleos a António, filho legítimo do primeiro matrimónio de Domingos Martins e de sua mulher Isabel Gonçalves, o coal eu, o Padre Cura Pedro Fernandes, batizei em casa por necessidade; neto pela parte paterna de António Martins e de sua mulher Sabastiana Afonso, e pela materna neto de Domingos Gonçalves Louro e de sua mulher Maria Moreira, todos naturais deste lugar de Val d'Espinho, freguesia de Santa Maria Madalena, bispado de Lamego; e por verdade fiz este termo que assinei, dia, mês, era ut supra. O Cura Pedro Fernandes.",
+   "margem": "António, fi/lho de Domingos / Martins e de sua / mulher I/sabel Gonçalves",
+   "seguro": "alta",
+   "aviso": "O dia (24 de maio de 1752) vem dos assentos anteriores. O assento não nomeia padrinhos.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ff81e31f32914581ac85d6e02d2a94d1?isRepresentation=false&selectedFile=45528183",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1752,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    8
+   ],
+   "pessoas": [
+    "Domingos",
+    "Domingos Affonso",
+    "Maria Gonçalves",
+    "Maria Vaz",
+    "Estevam Affonso",
+    "Susana Gonçalves",
+    "Paulo Correa da Costa",
+    "Isabel Vaz",
+    "Jerónimo Fernandes"
+   ],
+   "resumo": "Batismo de Domingos, filho de Domingos Affonso e de Maria Gonçalves, a 11 de julho de 1752. Padrinho o abade de Quadrazais. Primeiro assento do novo cura, Jerónimo Fernandes.",
+   "texto": "Aos onze dias do mês de julho de mil e setecentos e cincoenta e dois anos, eu, o Padre Jerónimo Fernandes, Cura actual neste lugar de Val de Espinho, freguesia de Sancta Maria Magdalena, Cima Côa, bispado de Lamego, batizei solenemente a Domingos, filho legítimo de primeiro matrimónio de Domingos Affonso, natural das Casas do Ousendo, freguesia de Quadrazais, e de sua mulher Maria Gonçalves, natural deste lugar; neto pela parte paterna de Domingos Affonso, natural das Casas do Ousendo, e de sua mulher Maria Vaz, natural da Quinta da Torre, deste mesmo bispado; e pela materna de Estevam Affonso, deste mesmo lugar de Val de Espinho, e de Susana Gonçalves, natural de Vila Franca de Linhares, bispado de Coimbra. Foram padrinhos o Reverendo Doutor Paulo Correa da Costa, Abbade de Quadrazais, e Isabel Vaz, da Quinta da Torre, freguesia de Sam João da Vila do Sabugal. E por verdade fiz este termo que assinei, dia, mês, era ut supra. O Cura Jerónimo Fernandes.",
+   "margem": "Domingos, filho de / Domingos Affonso e / de Maria Gonçalves",
+   "seguro": "alta",
+   "aviso": "O pai e o avô paterno têm o mesmo nome. No topónimo \"Ousendo\", a quinta letra também se pode ler \"i\"; nos assentos seguintes do mesmo cura lê-se \"Ousendo\".",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ff81e31f32914581ac85d6e02d2a94d1?isRepresentation=false&selectedFile=45528181",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1752,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    8,
+    9
+   ],
+   "pessoas": [
+    "Francisco",
+    "Manoel André Soldado",
+    "Isabel Martins",
+    "Manoel André",
+    "Catherina João",
+    "Manoel Martins",
+    "Maria Gonçalves",
+    "Manoel Pires",
+    "Jerónimo Fernandes"
+   ],
+   "resumo": "Batismo de Francisco, filho de terceiro matrimónio de Manoel André Soldado e de Isabel Martins, natural de Aldeia do Bispo, a 6 de agosto de 1752.",
+   "texto": "Aos seis dias do mês de agosto de mil e setecentos e cincoenta e dois anos, na igreja deste lugar de Val de Espinho, freguesia de Sancta Maria Madalena, bispado de Lamego, batizei solenemente a Francisco, filho legítimo de terceiro matrimónio de Manoel André Soldado, natural deste mesmo lugar, e de sua mulher Isabel Martins, natural de Aldeia do Bispo; neto pela parte paterna de Manoel André, natural da Vila de Touro, bispado da Guarda, e de sua mulher Catherina João, natural do sobredito lugar de Val de Espinho; e pela materna neto de Manoel Martins, natural de Aldeia do Bispo, e de sua mulher Maria Gonçalves, natural do lugar de Rendo. Foram padrinhos Manoel Pires e sua mulher Maria Gonçalves, deste mesmo lugar. E por verdade fiz este termo que assinei, dia, mês, era ut supra. O Cura Jerónimo Fernandes.",
+   "margem": "Francisco, filho de / Manoel André Sol/dado, e de Isabel / Martins",
+   "seguro": "alta",
+   "aviso": "A avó materna e a madrinha têm o mesmo nome, Maria Gonçalves. A palavra \"neto\" está repetida na passagem de página.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ff81e31f32914581ac85d6e02d2a94d1?isRepresentation=false&selectedFile=45528181",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1752,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    9
+   ],
+   "pessoas": [
+    "Anna",
+    "Diogo Martins",
+    "Maria Gonçalves",
+    "Manoel Martins",
+    "Anna Affonso",
+    "Affonso Gonçalves Rato",
+    "Isabel Dias",
+    "Maria Affonso",
+    "Jerónimo Fernandes"
+   ],
+   "resumo": "Batismo de Anna, filha de Diogo Martins e de Maria Gonçalves, a 22 de agosto de 1752.",
+   "texto": "Aos vinte e dois dias do mês de agosto de mil e setecentos e cincoenta e dois anos, na igreja deste lugar de Val de Espinho, freguesia de Sancta Maria Magdalena, bispado de Lamego, batizei solenemente Anna, filha legítima de primeiro matrimónio de Diogo Martins, natural deste lugar, e de sua mulher Maria Gonçalves, natural do lugar das Casas do Ousendo, freguesia de Quadrazais; neto [sic] pela parte paterna de Manoel Martins e de sua mulher Anna Affonso, naturais deste sobredito lugar; e pela materna de Affonso Gonçalves Rato e de sua mulher Isabel Dias, naturais do sobredito lugar das Casas do Ousendo. Foram padrinhos Manoel Martins e sua mulher Maria Affonso, deste mesmo lugar. E por verdade fiz este termo que assinei, dia, mês, era ut supra. Cura Jerónimo Fernandes.",
+   "margem": "Anna, filha / de Diogo / Martins e / de Maria / Gonçalves",
+   "seguro": "alta",
+   "aviso": "O cura escreveu \"neto\", embora a batizada seja menina. O avô paterno e o padrinho têm o mesmo nome, Manoel Martins.",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ff81e31f32914581ac85d6e02d2a94d1?isRepresentation=false&selectedFile=45528180",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1752,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    10
+   ],
+   "pessoas": [
+    "Maria",
+    "Domingos Gonçalves da Reina",
+    "Maria Vaz",
+    "Domingos Gonçalves Meimam",
+    "Isabel Pires Reina",
+    "Manoel Vaz",
+    "Maria Affonso",
+    "João Domingues da Fonte",
+    "Maria Vicenta",
+    "Jerónimo Fernandes"
+   ],
+   "resumo": "Batismo de Maria, filha de Domingos Gonçalves da Reina e de Maria Vaz, a 18 de outubro de 1752. Padrinhos da vila de Val Verde, no reino de Castela.",
+   "texto": "Aos dezoito dias do mês de outubro de mil e setecentos e cincoenta e dois anos, eu, o Padre Jerónimo Fernandes, Cura actual neste lugar de Val de Espinho, freguesia de Sancta Maria Madalena, bispado de Lamego, batizei solenemente Maria, filha legítima de Domingos Gonçalves da Reina e de sua mulher Maria Vaz (ambos de primeiro matrimónio); neta pela parte paterna de Domingos Gonçalves Meimam e de sua mulher Isabel Pires Reina, e pela materna de Manoel Vaz e de sua mulher Maria Affonso, todos naturais e moradores neste sobredito lugar. Foram padrinhos João Domingues da Fonte e sua mulher Maria Vicenta, da vila de Val Verde, Reino de Castela. E por verdade fiz este termo que assinei, dia, mês, era ut supra. O Cura Jerónimo Fernandes.",
+   "margem": "Maria, filha / de / Domingos Gonçalves da / Reina, e de / Maria Vaz",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ff81e31f32914581ac85d6e02d2a94d1?isRepresentation=false&selectedFile=45528179",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  },
+  {
+   "ano": 1752,
+   "tipo": "batismo",
+   "numero": "",
+   "imagens": [
+    10
+   ],
+   "pessoas": [
+    "Anna",
+    "Joaquim Gonçalves",
+    "Anna Fernandes",
+    "Manoel Gonçalves de Andrade",
+    "Catherina João",
+    "João Fernandes",
+    "Maria Martins",
+    "Manoel Fernandes",
+    "Maria Fernandes",
+    "Jerónimo Fernandes"
+   ],
+   "resumo": "Batismo de Anna, filha de Joaquim Gonçalves e de Anna Fernandes, a 8 de novembro de 1752.",
+   "texto": "Aos outo dias do mês de novembro de mil e setecentos e cincoenta e dois, eu, Jerónimo Fernandes, Cura actual na freguesia deste lugar de Val de Espinho, batizei solenemente Anna, filha legítima de Joaquim Gonçalves e de sua mulher Anna Fernandes, ambos do primeiro matrimónio e naturais deste mesmo lugar; neta pela parte paterna de Manoel Gonçalves de Andrade, natural da Villa de Touro, bispado da Guarda, e de sua mulher Catherina João, natural deste lugar; e pela materna de João Fernandes, natural deste lugar, e de sua mulher Maria Martins, natural das Casas do Ousendo, freguesia de Quadrazais. Foram padrinhos Manoel Fernandes e sua mulher Maria Fernandes, ambos deste lugar. E por verdade fiz este termo que assinei, dia, mês, era ut supra. O Cura Jerónimo Fernandes.",
+   "margem": "Anna, filha / de Joaquim / Gonçalves e de Anna / Fernandes",
+   "seguro": "alta",
+   "aviso": "",
+   "url": "https://digitarq.arquivos.pt/fileViewer/ff81e31f32914581ac85d6e02d2a94d1?isRepresentation=false&selectedFile=45528179",
+   "por": "andreconde21",
+   "ia": "sim",
+   "conferido": "nenhum"
+  }
+ ]
+}
