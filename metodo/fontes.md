@@ -57,6 +57,19 @@ erros**. Trate um índice como pista, nunca como prova: vá sempre ver a imagem 
 assento. E respeite as condições do site — não se descarregam coleções inteiras nem se
 republicam as imagens deles.
 
+O FamilySearch tem ainda uma **pesquisa de texto completo**, à parte da pesquisa por
+nome: procura dentro de transcrições automáticas das páginas, mesmo em livros que ninguém
+indexou. Três conselhos:
+
+- filtre sempre pelo lugar, e procure frases curtas entre aspas, com a grafia antiga
+  («Joze», «Manoel»);
+- antes de aceitar um zero, procure no mesmo sítio uma coisa que tenha de lá estar, como
+  «baptizei». Se também der zero, o problema é a pesquisa ou o livro não estar transcrito;
+- a transcrição serve para encontrar a página. O que conta é a imagem.
+
+Há quem indique também o **GeneaPT**, um índice gratuito de registos paroquiais feito por
+um particular, com pesquisa por pais e avós. Ainda não o testei.
+
 ## Torre do Tombo
 
 O arquivo nacional, também online. Para lá dos registos paroquiais, tem:

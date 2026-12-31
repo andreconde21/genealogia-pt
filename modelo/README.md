@@ -71,10 +71,38 @@ erro de escrita fácil de fazer e difícil de ver).
 - nos documentos e nas histórias, os nomes abrem a ficha da pessoa
 - um ficheiro só, sem servidor, sem dependências
 
+## O que provar primeiro
+
+```bash
+python3 verificar.py familia.json
+```
+
+Avisa das datas impossíveis (uma mãe com dez anos, um filho nascido depois da morte do
+pai) e lista os **elos fracos**: por cada pessoa «provável» ou «hipótese», quantos
+antepassados ficam pendurados nela. Comece pelo topo da lista: é onde um documento vale mais.
+
+Com `--amostra 10` sorteia dez documentos para reler às cegas. Ver
+[como se faz](../prompts/4-auditar.md#medir-os-erros-em-vez-de-os-adivinhar).
+
+## Levar a árvore para outro programa
+
+```bash
+python3 gedcom.py familia.json familia.ged
+```
+
+GEDCOM é o formato que os programas e sites de genealogia leem. Quem pode estar vivo sai
+só como «Pessoa viva», e as hipóteses ficam de fora, porque numa árvore partilhada
+espalham-se como factos. `--com-vivos` e `--com-hipoteses` mudam isso.
+
+**Leia o ficheiro antes de o partilhar.** O programa esconde a ficha dos vivos e os
+documentos que os nomeiam, mas não sabe se escreveu o nome de um neto na nota do avô.
+
+Só sai quem está nas `pessoas`; as histórias e as transcrições não passam.
+
 ## O que não faz
 
 É de propósito o mínimo que serve. Não tem contas nem palavras-passe, mapas, linha do
-tempo, irmãos e colaterais, fotografias, nem exportação para GEDCOM.
+tempo, irmãos e colaterais, nem fotografias.
 
 Também não desenha linhas entre as pessoas: é uma árvore de ascendentes em colunas, e
 quem não tem pais conhecidos fica sem nada à sua frente, pelo que a coluna **não**

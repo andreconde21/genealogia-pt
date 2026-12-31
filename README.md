@@ -37,7 +37,7 @@ tenha de as decifrar outra vez. É a parte que mais vale a pena crescer, e os
 | [`metodo/`](metodo/) | [As regras](metodo/regras.md) que impedem a árvore de se encher de invenções, [onde estão os documentos](metodo/fontes.md) e [como perguntar à família](metodo/perguntar-a-familia.md) |
 | [`prompts/`](prompts/) | Os prompts que dou ao assistente, por fase do trabalho |
 | [`assistente/`](assistente/AGENTS.md) | Um ficheiro de instruções pronto a copiar para o seu projeto |
-| [`modelo/`](modelo/) | Um gerador de página em Python (só biblioteca padrão) e uma família de exemplo |
+| [`modelo/`](modelo/) | Um gerador de página em Python (só biblioteca padrão), uma família de exemplo, um verificador que diz o que provar primeiro e a exportação para GEDCOM |
 | [`transcricoes/`](transcricoes/) | **Assentos paroquiais já transcritos, para ninguém ter de os ler duas vezes** — [feitos por IA, a conferir](transcricoes/README.md) |
 | [`imagens/`](imagens/) | As capturas deste README, feitas com a família inventada |
 
@@ -155,6 +155,13 @@ correções às minhas, freguesias que eu nunca vou visitar. As regras estão em
 o que não se conseguiu ler, e diga se alguém conferiu com a imagem.
 
 Se encontrar um erro numa transcrição minha, abra um PR a corrigir. Era para isso.
+
+## Outros projetos
+
+- [genealogia-portuguesa](https://github.com/sipearba-byte/genealogia-portuguesa), uma
+  skill para o Claude, com guias muito completos por distrito e para a Madeira. Vieram de lá
+  as ideias dos elos fracos, da releitura às cegas por sorteio e da pesquisa de texto
+  completo. O código daqui foi escrito de novo.
 
 ## Licença
 
